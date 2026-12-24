@@ -1,0 +1,15 @@
+transformers==4.57.6
+accelerate
+einops
+pillow
+huggingface_hub
+pymupdf
+rank-bm25
+gradio
+numpy
+datasets
+pytest
+pandas
+pyarrow
+sentence-transformers
+pytesseract
