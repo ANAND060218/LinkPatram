@@ -8,13 +8,23 @@
 ## Submission materials
 
 - [Two-page technical report](LinkPatram_2Page_Report.pdf)
-- [Narrated evidence walkthrough](docs/demo-walkthrough.mp4) · 2 minutes 14 seconds
+- [Narrated animated walkthrough (1080p)](docs/demo-walkthrough.mp4) · 2 minutes 57 seconds · neural male voiceover
 - [Live interactive evidence demo](https://anand060218.github.io/LinkPatram/) · recorded cases
 - [Audit V4 predictions](audit_v4.py) with `python audit_v4.py`
 
 The public walkthrough uses recorded predictions. The local Evidence Studio can
 inspect uploaded PDFs using CPU text extraction. Patram inference runs in the
 Kaggle notebook. The [published walkthrough](https://anand060218.github.io/LinkPatram/) runs recorded cases in the browser.
+
+## Verified addition prototype
+
+The current pipeline includes an optional addition step for two-document sum
+questions. Patram reads two operands, the code checks each number against its
+cited page transcription, verifies matching units, and performs the sum with
+`Decimal`. Invalid operands return an error rather than an unsupported sum.
+This code passed local unit tests. It has **not** been rerun on GPU, so the
+published V4 result remains 11/12 exact answers. See `verified_math.py` and
+`test_verified_math.py`.
 
 ## Start here — current release
 
@@ -136,7 +146,7 @@ Evaluated on **BharatCrossRef-v2** (60 queries: 30 paired English–Tamil famili
 ## Launch the 4-View Evidence Explorer UI
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-ui.txt
 python ui_app.py
 ```
 
@@ -159,7 +169,7 @@ Open `http://127.0.0.1:8000` to explore:
 - `results/v2_frozen/` — Preserved V2 metrics and summary for transparent V2→V3 comparison.
 - `SUBMISSION_REPORT.md` — Detailed research findings and failure analysis.
 - `REPRODUCE.md` — Exact reproduction commands for CPU replay, UI launch, and GPU runs.
-- `test_core.py`, `test_engine.py`, `test_parser.py` — Unit tests (`python -m pytest -q`).
+- `test_core.py`, `test_engine.py`, `test_parser.py`, `test_reliability.py`, `test_v4_header.py` — 23 unit tests (`python -m pytest -q`).
 
 ## Models & Datasets
 - [bharatgenai/Patram1.5-7B](https://huggingface.co/bharatgenai/Patram1.5-7B)

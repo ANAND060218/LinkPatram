@@ -90,7 +90,7 @@ table(153,['Reader / condition','All evidence@2','Answer EM'],[
     ['Patram / raster, hybrid + graph','12/12 (100%)','11/12 (91.7%)']], [235,145,131])
 para(43,263,500,'Patram and Tesseract tie on retrieval in this small test. Only Patram was used for visual answering. Hybrid + graph had abstention F1 of 1.000 on two unanswerable controls. The full run took 1,107.5 seconds on Kaggle T4 × 2.',10.5,15)
 heading(343,'05','Failures and limits')
-y=para(43,357,500,'<b>Arithmetic.</b> ISRO-12 required adding 1,480.7 kg and 3,895 kg. The model returned 4,835.7 kg instead of 5,375.7 kg, despite retrieving both pages. A checked calculator is a next step.',10.5,15)
+y=para(43,357,500,'<b>Arithmetic.</b> ISRO-12 required adding 1,480.7 kg and 3,895 kg. The model returned 4,835.7 kg instead of 5,375.7 kg, despite retrieving both pages. A checked addition prototype is implemented; a fresh GPU result is pending.',10.5,15)
 y=para(43,y+10,500,'<b>Generalization.</b> The ISRO set has no explicit reference jumps. It cannot establish a graph benefit. The BharatCrossRef development and test splits share six pages. Its paired 95% bootstrap interval for the hybrid graph gain in complete evidence is 0.000 to 0.135.',10.5,15)
 para(43,y+10,500,'<b>Public benchmark.</b> On two MMLongBench-Doc documents, strict answer exact match was 0/11. Entity formatting, chart reading and a question requiring five pages contributed to failures. Citation format validity does not establish factual correctness.',10.5,15)
 heading(534,'06','Reproduce and inspect')

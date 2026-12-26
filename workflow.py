@@ -1,5 +1,5 @@
 """Resumable ingestion, cached embeddings, fixed-budget evaluation and answers."""
-import argparse,json,hashlib,time,os
+import argparse,json,hashlib,time,os,re
 from pathlib import Path
 import numpy as np
 from engine import enrich,Encoder,chunks,rank,save,identity
@@ -128,7 +128,10 @@ def retrieve(out,questions):
     save(Path(out)/"retrieval.json",records);report(out)
 def answer(out,pdfs):
     from patram_reader import PatramReader
+    from verified_math import add_cited_operands
     model=PatramReader()
+    indexed=json.loads((Path(out)/'pages.json').read_text(encoding='utf-8'))
+    page_texts={(p['doc'],p['page']):p.get('text','') for p in indexed}
     records=json.loads((Path(out)/"retrieval.json").read_text(encoding="utf-8"))
     target=Path(out)/"answers.json"; old=json.loads(target.read_text(encoding="utf-8")) if target.exists() else []
     expected={(r["system"],r["id"]):r for r in records}
@@ -160,6 +163,17 @@ def answer(out,pdfs):
             r["raw"]=raw
             a=decode(raw)
             r.update(validate_answer(a,r["retrieved"]),raw=raw)
+            if re.search(r'\b(add|sum|combined)\b',r['question'],re.I) and len({doc for doc,_ in r['retrieved']})==2:
+                math_prompt=('Read the two supplied page images. Return JSON only with '
+                             '{"operands":[{"value":"number exactly as printed","unit":"unit",'
+                             '"evidence_image":1},{"value":"number exactly as printed",'
+                             '"unit":"unit","evidence_image":2}]}. '
+                             'Use each value required by this question. Do not perform arithmetic. '
+                             'If either value is missing, return {"operands":[]}. '
+                             'Question: '+r['question'])
+                math_raw=model.read([image(Path(pdfs)/doc,p) for doc,p in r['retrieved']],math_prompt)
+                r['math_raw']=math_raw
+                r.update(add_cited_operands(decode(math_raw),r['retrieved'],page_texts))
         except Exception as e:r.update(error=str(e),status="ERROR")
         r["seconds"]=time.perf_counter()-t;old.append(r);save(target,old)
         if r["status"]!="ERROR":cached[key]=dict(r)
