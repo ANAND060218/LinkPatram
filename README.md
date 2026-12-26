@@ -19,6 +19,16 @@ Kaggle notebook. GitHub Pages deployment is configured in `.github/workflows/pag
 
 ## Start here — current release
 
+### One-command evaluation
+
+After installing `requirements-ui.txt`, run `python run_evaluation.py` to run
+unit tests and independently recompute the archived V3 and V4 metrics. Results
+are written to `runs_evaluation/summary.json`. This mode uses saved predictions.
+For fresh inference, use `python run_evaluation.py --full-gpu` on a configured
+GPU host. It runs V3 dataset pipelines with all three readers, then V4. Install
+`requirements.txt`, Tesseract OCR, obtain model access and configure the dataset
+PDFs first. See [REPRODUCE.md](REPRODUCE.md) for setup and limitations.
+
 ```bash
 pip install -r requirements-ui.txt
 python -m pytest -q

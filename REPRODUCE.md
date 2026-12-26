@@ -1,5 +1,23 @@
 # Reproducing LinkPatram
 
+## One-command evaluation
+
+From the repository root, after installing `requirements-ui.txt`, run
+`python run_evaluation.py`. This runs tests and recomputes V3/V4 metrics from
+saved predictions. A JSON summary is written to `runs_evaluation/summary.json`.
+This does not rerun the models.
+
+For a fresh pipeline run, install `requirements.txt` on a GPU host, install the
+Tesseract executable, enable Hugging Face model access and configure the
+`HF_TOKEN` environment variable. Restore the frozen PDFs and question files in
+`data/bharatcrossref_v2/` and `data/mmlong/` first. Run
+`python run_evaluation.py --full-gpu`. This runs all V3 reader ingestion and
+retrieval stages, Patram answering for both datasets, and the V4 GPU pipeline.
+It can take hours. The current prompts differ from historical V3 prompts, so
+fresh results may differ. V4 preparation needs internet access. Use
+`--gpu` for the V4 GPU run alone after the archived checks. Run
+`python run_evaluation.py --help` for output options.
+
 This guide separates **instant CPU replay / UI launch** (no GPU or Hugging Face token required) from **full GPU reproduction** on Kaggle T4 × 2.
 
 ## 1. Environment Setup (CPU)
