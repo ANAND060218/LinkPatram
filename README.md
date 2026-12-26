@@ -9,13 +9,12 @@
 
 - [Two-page technical report](LinkPatram_2Page_Report.pdf)
 - [Narrated evidence walkthrough](docs/demo-walkthrough.mp4) · 2 minutes 14 seconds
-- [Portable interactive evidence demo](docs/index.html) · download and open in a browser
-- [Submission checklist](SUBMIT_CHECKLIST.md)
+- [Live interactive evidence demo](https://anand060218.github.io/LinkPatram/) · recorded cases
 - [Audit V4 predictions](audit_v4.py) with `python audit_v4.py`
 
 The public walkthrough uses recorded predictions. The local Evidence Studio can
 inspect uploaded PDFs using CPU text extraction. Patram inference runs in the
-Kaggle notebook. GitHub Pages deployment is configured in `.github/workflows/pages.yml`.
+Kaggle notebook. The [published walkthrough](https://anand060218.github.io/LinkPatram/) runs recorded cases in the browser.
 
 ## Start here — current release
 
@@ -47,8 +46,7 @@ not a fresh GPU reproduction. New answer runs use validated image-index citation
 
 **New unseen test (GPU COMPLETE):** [Kaggle_V4_Unseen.ipynb](Kaggle_V4_Unseen.ipynb) ran on Kaggle GPU T4 × 2 (`1,107.51s`, commit `a8e2f5f`) over 14 frozen English questions and 20 pages from two unseen ISRO brochures (`aditya_l1.pdf`, `chandrayaan3.pdf`). On 120-dpi rasterized copies (no text layer), `raster_pymupdf` collapsed to **41.7% Hit@2 / 25.0% AllEv@2**, while **Patram 1.5–7B** (`hybrid_flat`, `hybrid_structural`, `compressed512`) achieved **100.0% Hit@2 & AllEv@2**, **91.7% Exact Match (11/12)**, **Abstention F1 = 1.000**, and **0 citation errors** across all 84 rows. Results are saved in [`results/v4_unseen_gpu/`](results/v4_unseen_gpu/). Rasterized copies are synthetic stress tests, not archival scans. See [benchmark protocol](benchmarks/unseen_v4/README.md).
 
-For the exact remaining submission work, see [NEXT_STEPS.md](NEXT_STEPS.md).  
-**Two-page technical report (PDF):** [LinkPatram_2Page_Report.pdf](LinkPatram_2Page_Report.pdf) (source: [report/LinkPatram_2Page_Report.html](report/LinkPatram_2Page_Report.html)).
+**Two-page technical report (PDF):** [LinkPatram_2Page_Report.pdf](LinkPatram_2Page_Report.pdf) (generator: [report/build_report.py](report/build_report.py)).
 
 ### Corpus & Evaluation Coverage (13 Full PDFs · 185 Pages · 93 Questions)
 
@@ -159,7 +157,7 @@ Open `http://127.0.0.1:8000` to explore:
 - `patram_reader.py` — Patram 1.5–7B multimodal adapter.
 - `results/v3/` — Frozen V3 metrics, summaries, fair reader comparison, and full raw predictions (zero invented citations).
 - `results/v2_frozen/` — Preserved V2 metrics and summary for transparent V2→V3 comparison.
-- `SUBMISSION_REPORT.md` — Draft 2-page hackathon report with verified numbers, recoveries, and failure analysis.
+- `SUBMISSION_REPORT.md` — Detailed research findings and failure analysis.
 - `REPRODUCE.md` — Exact reproduction commands for CPU replay, UI launch, and GPU runs.
 - `test_core.py`, `test_engine.py`, `test_parser.py` — Unit tests (`python -m pytest -q`).
 
