@@ -5,6 +5,18 @@
 
 > **Connect the pages. Recover the context. Verify the answer.**
 
+## Submission materials
+
+- [Two-page technical report](LinkPatram_2Page_Report.pdf)
+- [Narrated evidence walkthrough](docs/demo-walkthrough.mp4) · 2 minutes 14 seconds
+- [Portable interactive evidence demo](docs/index.html) · download and open in a browser
+- [Submission checklist](SUBMIT_CHECKLIST.md)
+- [Audit V4 predictions](audit_v4.py) with `python audit_v4.py`
+
+The public walkthrough uses recorded predictions. The local Evidence Studio can
+inspect uploaded PDFs using CPU text extraction. Patram inference runs in the
+Kaggle notebook. GitHub Pages deployment is configured in `.github/workflows/pages.yml`.
+
 ## Start here — current release
 
 ```bash

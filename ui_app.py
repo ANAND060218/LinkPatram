@@ -135,6 +135,7 @@ def api_bootstrap():
         "systems": SYSTEM_ORDER,
         "questions": enriched_questions,
         "summary_v3": summary,
+        "summary_v4": _load_json(ROOT / "results/v4_unseen_gpu/summary.json", {}),
         "v2_bcr_metrics": v2_metrics,
         "links_map": links_map,
         "mmlong_count": len({r["id"] for r in mml_answers}),
