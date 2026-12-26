@@ -496,8 +496,8 @@
 <!-- ==================== PAGE 2 ==================== -->
 <section class="page">
   <div class="running-hdr">
-    <span>LinkPatram &nbsp;•&nbsp; Experimental Results, Reader Comparison &amp; Failure Analysis</span>
-    <span>Version 3 Verified Audit (474 Predictions)</span>
+    <span>LinkPatram &nbsp;•&nbsp; Experimental Results, Unseen GPU Benchmark &amp; Failure Analysis</span>
+    <span>V3 (474 rows) + V4 Unseen GPU (84 rows)</span>
   </div>
 
   <div class="tbl-caption" style="margin-top:0;"><b>Table 2. BharatCrossRef-v2 Overall Results</b> (n = 60 queries: 30 paired EN–TA families, 52 answerable, 8 unanswerable; 132 pages across 9 official PDFs). V2 baseline values shown in parentheses for transparent comparison.</div>
@@ -687,11 +687,11 @@
 
   <div class="two-col-eq" style="margin-top:4pt;">
     <div>
-      <h2 style="margin-top:0;"><span class="num">04</span>MMLongBench-Doc &amp; Unseen CPU Check</h2>
+      <h2 style="margin-top:0;"><span class="num">04</span>MMLongBench-Doc &amp; Unseen V4 GPU</h2>
       <table>
         <thead>
           <tr>
-            <th>System (2 PDFs, 33 pgs)</th>
+            <th>Benchmark / Condition</th>
             <th class="r">Hit@2</th>
             <th class="r">AllEv@2</th>
             <th class="r">EM</th>
@@ -700,26 +700,47 @@
         </thead>
         <tbody>
           <tr class="hl">
-            <td><code>compressed512</code></td>
+            <td>MMLong <code>compressed512</code></td>
             <td class="r">90.9%</td>
             <td class="r">36.4%</td>
             <td class="r">0.0%</td>
             <td class="r"><b>0.800</b></td>
           </tr>
-          <tr class="last">
-            <td>All other 5 systems</td>
+          <tr>
+            <td>MMLong (other 5 systems)</td>
             <td class="r">72.7%</td>
             <td class="r">36.4%</td>
             <td class="r">0.0%</td>
             <td class="r">0.750</td>
           </tr>
+          <tr>
+            <td>V4 ISRO <code>raster_pymupdf</code></td>
+            <td class="r">41.7%</td>
+            <td class="r">25.0%</td>
+            <td class="r">—</td>
+            <td class="r">—</td>
+          </tr>
+          <tr>
+            <td>V4 ISRO <code>raster_tesseract</code></td>
+            <td class="r">100.0%</td>
+            <td class="r">100.0%</td>
+            <td class="r">—</td>
+            <td class="r">—</td>
+          </tr>
+          <tr class="hl last">
+            <td>V4 ISRO <code>raster_patram</code>*</td>
+            <td class="r"><b>100.0%</b></td>
+            <td class="r"><b>100.0%</b></td>
+            <td class="r"><b>91.7%</b></td>
+            <td class="r"><b>1.000</b></td>
+          </tr>
         </tbody>
       </table>
-      <p style="font-size:7.35pt;margin-top:3.5pt;">
-        Zero citation errors occurred on all 114 rows. Strict EM is <code>0.0%</code> for three concrete reasons: (1) title prefixes on entity names (e.g., <i>"Rear Adm. (Ret.) Tim Ziemer"</i> vs <i>"Tim Ziemer"</i>), (2) chart-reading errors (<code>MML-210</code>: 18 vs 21%, <code>MML-212</code>: 48 vs 92%), and (3) a 5-page question (<code>MML-235</code>) exceeding the 2-page budget.
+      <p style="font-size:7.15pt;margin-top:3.5pt;">
+        *<code>hybrid_flat</code>, <code>hybrid_structural</code>, and <code>compressed512</code> (11/12 EM, <b>0 errors</b> across 84 rows; <code>adaptive</code>: 83.3% EM, 0.800 Abs F1). Only miss: <code>ISRO-12</code> two-document mass sum (<code>4835.7 kg</code> vs <code>5375.7 kg</code>).
       </p>
-      <p style="font-size:7.35pt;margin-top:3pt;">
-        <b>Unseen V4 CPU Baseline (ISRO brochures, 20 pgs, 14 Qs):</b> Original digital PDF BM25 achieves <code>11/12</code> (91.7%) AllEv@2 vs <code>3/12</code> (25.0%) on 120-dpi rasterized copies (no text layer). GPU inference (<code>Kaggle_V4_Unseen.ipynb</code>) comparing PyMuPDF, Tesseract, and Patram is prepared and <b>pending</b>.
+      <p style="font-size:7.15pt;margin-top:2.5pt;">
+        <b>MMLongBench (0 errors, 114 rows):</b> Strict EM is <code>0.0%</code> due to title prefixes (<i>"Rear Adm. (Ret.) Tim Ziemer"</i> vs <i>"Tim Ziemer"</i>), chart-reading errors (<code>MML-210</code>, <code>MML-212</code>), and a 5-page query (<code>MML-235</code>) exceeding <code>k=2</code>.
       </p>
     </div>
 
@@ -735,12 +756,11 @@
 
   <!-- Figure 3: Runtime Summary Strip -->
   <div class="figure" style="margin:5pt 0 4pt 0;padding:4.5pt 8pt;">
-    <div style="display:flex;justify-content:space-between;align-items:center;font-size:7.1pt;flex-wrap:wrap;gap:6pt;">
-      <span><b>Measured Kaggle T4 × 2 Runtimes:</b></span>
-      <span>V2 Ingest (132 Patram pgs): <code>8,039.9s</code></span>
-      <span>Fair Embed (PyMuPDF/Tess): <code>114.7s / 67.1s</code></span>
-      <span>V3 Answer (MMLong): <code>374.3s</code></span>
-      <span>V3 Answer (BCR, deduped): <code>1,666.9s</code></span>
+    <div style="display:flex;justify-content:space-between;align-items:center;font-size:7.0pt;flex-wrap:wrap;gap:5pt;">
+      <span><b>Kaggle T4 × 2 Runtimes:</b></span>
+      <span>V2 Ingest (132p): <code>8,039.9s</code></span>
+      <span>V3 Answer (MML/BCR): <code>374.3s / 1,666.9s</code></span>
+      <span>V4 Unseen Total (20p): <code>1,107.5s</code> (Ingest <code>708.5s</code> · QA <code>224.1s</code>)</span>
     </div>
   </div>
 
@@ -755,7 +775,7 @@
   </div>
 
   <div class="footer">
-    <span>Verified against frozen V3 audit (<code>results/audit_v3.json</code>: 474 rows, 0 mismatches). Official rules: bharatgen.hackerearth.com</span>
+    <span>Verified: V3 audit (<code>results/audit_v3.json</code>: 474 rows, 0 mismatches) &amp; V4 unseen GPU (<code>results/v4_unseen_gpu/</code>: 84 rows, 0 errors).</span>
     <span>Page 2 of 2</span>
   </div>
 </section>

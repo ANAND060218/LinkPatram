@@ -1,0 +1,1922 @@
+[
+  {
+    "system": "flat",
+    "id": "ISRO-01",
+    "question": "According to the PSLV-C57 Characteristics table in the Aditya-L1 brochure, what is the vehicle height? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "44.4 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "family": "ISRO-01"
+  },
+  {
+    "system": "flat",
+    "id": "ISRO-02",
+    "question": "What is the Aditya-L1 spacecraft mass in the PSLV-C57 Mission Specifications table? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "1480.7 kg",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "aditya_l1.pdf",
+        3
+      ]
+    ],
+    "family": "ISRO-02"
+  },
+  {
+    "system": "flat",
+    "id": "ISRO-03",
+    "question": "What perigee altitude relative to the equatorial Earth radius is specified for PSLV-C57? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "235 km",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "family": "ISRO-03"
+  },
+  {
+    "system": "flat",
+    "id": "ISRO-04",
+    "question": "In the Aditya-L1 magnetometer description, how long is the deployable boom with a magnetic sensor at its tip? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        7
+      ]
+    ],
+    "gold_answer": "6 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        7
+      ],
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "family": "ISRO-04"
+  },
+  {
+    "system": "flat",
+    "id": "ISRO-05",
+    "question": "In the Chandrayaan-3 brochure, what is the mass in the Major Specifications of Rover? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "26 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "family": "ISRO-05"
+  },
+  {
+    "system": "flat",
+    "id": "ISRO-06",
+    "question": "What power is specified for the Chandrayaan-3 rover? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "50 W",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-06"
+  },
+  {
+    "system": "flat",
+    "id": "ISRO-07",
+    "question": "What is the Total PM Mass in the Chandrayaan-3 Major Specifications of Propulsion Module table? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "2145.01 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ],
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "family": "ISRO-07"
+  },
+  {
+    "system": "flat",
+    "id": "ISRO-08",
+    "question": "What mass including the rover is specified for the Chandrayaan-3 lander? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "1749.86 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-08"
+  },
+  {
+    "system": "flat",
+    "id": "ISRO-09",
+    "question": "What height is listed under LVM3-M4 Vehicle Characteristics in the Chandrayaan-3 brochure? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "43.5 m",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        8
+      ],
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "family": "ISRO-09"
+  },
+  {
+    "system": "flat",
+    "id": "ISRO-10",
+    "question": "What propellant mass is listed for the Chandrayaan-3 propulsion module? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "1696.39 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-10"
+  },
+  {
+    "system": "flat",
+    "id": "ISRO-11",
+    "question": "Using the vehicle-characteristics tables in both brochures, by how many metres is PSLV-C57 taller than LVM3-M4? Return the difference with its unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "0.9 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        2
+      ]
+    ],
+    "family": "ISRO-11"
+  },
+  {
+    "system": "flat",
+    "id": "ISRO-12",
+    "question": "Add the Aditya-L1 spacecraft mass in the PSLV-C57 Mission Specifications table to the LVM3-M4 payload mass printed beside its vehicle-configuration image. What is the combined mass? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "5375.7 kg",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "family": "ISRO-12"
+  },
+  {
+    "system": "flat",
+    "id": "ISRO-13",
+    "question": "What was the insurance premium paid for the Chandrayaan-3 rover, in rupees?",
+    "gold": [],
+    "gold_answer": "",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        4
+      ],
+      [
+        "chandrayaan3.pdf",
+        2
+      ]
+    ],
+    "family": "ISRO-13"
+  },
+  {
+    "system": "flat",
+    "id": "ISRO-14",
+    "question": "What is the manufacturer's serial number of the Aditya-L1 magnetometer sensor at the tip of the boom?",
+    "gold": [],
+    "gold_answer": "",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        7
+      ],
+      [
+        "aditya_l1.pdf",
+        3
+      ]
+    ],
+    "family": "ISRO-14"
+  },
+  {
+    "system": "structural",
+    "id": "ISRO-01",
+    "question": "According to the PSLV-C57 Characteristics table in the Aditya-L1 brochure, what is the vehicle height? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "44.4 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "family": "ISRO-01"
+  },
+  {
+    "system": "structural",
+    "id": "ISRO-02",
+    "question": "What is the Aditya-L1 spacecraft mass in the PSLV-C57 Mission Specifications table? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "1480.7 kg",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "aditya_l1.pdf",
+        3
+      ]
+    ],
+    "family": "ISRO-02"
+  },
+  {
+    "system": "structural",
+    "id": "ISRO-03",
+    "question": "What perigee altitude relative to the equatorial Earth radius is specified for PSLV-C57? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "235 km",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "family": "ISRO-03"
+  },
+  {
+    "system": "structural",
+    "id": "ISRO-04",
+    "question": "In the Aditya-L1 magnetometer description, how long is the deployable boom with a magnetic sensor at its tip? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        7
+      ]
+    ],
+    "gold_answer": "6 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        7
+      ],
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "family": "ISRO-04"
+  },
+  {
+    "system": "structural",
+    "id": "ISRO-05",
+    "question": "In the Chandrayaan-3 brochure, what is the mass in the Major Specifications of Rover? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "26 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "family": "ISRO-05"
+  },
+  {
+    "system": "structural",
+    "id": "ISRO-06",
+    "question": "What power is specified for the Chandrayaan-3 rover? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "50 W",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-06"
+  },
+  {
+    "system": "structural",
+    "id": "ISRO-07",
+    "question": "What is the Total PM Mass in the Chandrayaan-3 Major Specifications of Propulsion Module table? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "2145.01 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ],
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "family": "ISRO-07"
+  },
+  {
+    "system": "structural",
+    "id": "ISRO-08",
+    "question": "What mass including the rover is specified for the Chandrayaan-3 lander? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "1749.86 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-08"
+  },
+  {
+    "system": "structural",
+    "id": "ISRO-09",
+    "question": "What height is listed under LVM3-M4 Vehicle Characteristics in the Chandrayaan-3 brochure? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "43.5 m",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        8
+      ],
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "family": "ISRO-09"
+  },
+  {
+    "system": "structural",
+    "id": "ISRO-10",
+    "question": "What propellant mass is listed for the Chandrayaan-3 propulsion module? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "1696.39 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-10"
+  },
+  {
+    "system": "structural",
+    "id": "ISRO-11",
+    "question": "Using the vehicle-characteristics tables in both brochures, by how many metres is PSLV-C57 taller than LVM3-M4? Return the difference with its unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "0.9 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        2
+      ]
+    ],
+    "family": "ISRO-11"
+  },
+  {
+    "system": "structural",
+    "id": "ISRO-12",
+    "question": "Add the Aditya-L1 spacecraft mass in the PSLV-C57 Mission Specifications table to the LVM3-M4 payload mass printed beside its vehicle-configuration image. What is the combined mass? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "5375.7 kg",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "family": "ISRO-12"
+  },
+  {
+    "system": "structural",
+    "id": "ISRO-13",
+    "question": "What was the insurance premium paid for the Chandrayaan-3 rover, in rupees?",
+    "gold": [],
+    "gold_answer": "",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        4
+      ],
+      [
+        "chandrayaan3.pdf",
+        2
+      ]
+    ],
+    "family": "ISRO-13"
+  },
+  {
+    "system": "structural",
+    "id": "ISRO-14",
+    "question": "What is the manufacturer's serial number of the Aditya-L1 magnetometer sensor at the tip of the boom?",
+    "gold": [],
+    "gold_answer": "",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        7
+      ],
+      [
+        "aditya_l1.pdf",
+        3
+      ]
+    ],
+    "family": "ISRO-14"
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "ISRO-01",
+    "question": "According to the PSLV-C57 Characteristics table in the Aditya-L1 brochure, what is the vehicle height? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "44.4 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "aditya_l1.pdf",
+        1
+      ]
+    ],
+    "family": "ISRO-01"
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "ISRO-02",
+    "question": "What is the Aditya-L1 spacecraft mass in the PSLV-C57 Mission Specifications table? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "1480.7 kg",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "aditya_l1.pdf",
+        1
+      ]
+    ],
+    "family": "ISRO-02"
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "ISRO-03",
+    "question": "What perigee altitude relative to the equatorial Earth radius is specified for PSLV-C57? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "235 km",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "aditya_l1.pdf",
+        1
+      ]
+    ],
+    "family": "ISRO-03"
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "ISRO-04",
+    "question": "In the Aditya-L1 magnetometer description, how long is the deployable boom with a magnetic sensor at its tip? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        7
+      ]
+    ],
+    "gold_answer": "6 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        7
+      ],
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "family": "ISRO-04"
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "ISRO-05",
+    "question": "In the Chandrayaan-3 brochure, what is the mass in the Major Specifications of Rover? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "26 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "family": "ISRO-05"
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "ISRO-06",
+    "question": "What power is specified for the Chandrayaan-3 rover? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "50 W",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-06"
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "ISRO-07",
+    "question": "What is the Total PM Mass in the Chandrayaan-3 Major Specifications of Propulsion Module table? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "2145.01 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-07"
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "ISRO-08",
+    "question": "What mass including the rover is specified for the Chandrayaan-3 lander? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "1749.86 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-08"
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "ISRO-09",
+    "question": "What height is listed under LVM3-M4 Vehicle Characteristics in the Chandrayaan-3 brochure? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "43.5 m",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        8
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-09"
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "ISRO-10",
+    "question": "What propellant mass is listed for the Chandrayaan-3 propulsion module? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "1696.39 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        4
+      ],
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "family": "ISRO-10"
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "ISRO-11",
+    "question": "Using the vehicle-characteristics tables in both brochures, by how many metres is PSLV-C57 taller than LVM3-M4? Return the difference with its unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "0.9 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "family": "ISRO-11"
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "ISRO-12",
+    "question": "Add the Aditya-L1 spacecraft mass in the PSLV-C57 Mission Specifications table to the LVM3-M4 payload mass printed beside its vehicle-configuration image. What is the combined mass? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "5375.7 kg",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "family": "ISRO-12"
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "ISRO-13",
+    "question": "What was the insurance premium paid for the Chandrayaan-3 rover, in rupees?",
+    "gold": [],
+    "gold_answer": "",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        4
+      ],
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "family": "ISRO-13"
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "ISRO-14",
+    "question": "What is the manufacturer's serial number of the Aditya-L1 magnetometer sensor at the tip of the boom?",
+    "gold": [],
+    "gold_answer": "",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        7
+      ],
+      [
+        "aditya_l1.pdf",
+        3
+      ]
+    ],
+    "family": "ISRO-14"
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "ISRO-01",
+    "question": "According to the PSLV-C57 Characteristics table in the Aditya-L1 brochure, what is the vehicle height? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "44.4 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "aditya_l1.pdf",
+        1
+      ]
+    ],
+    "family": "ISRO-01"
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "ISRO-02",
+    "question": "What is the Aditya-L1 spacecraft mass in the PSLV-C57 Mission Specifications table? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "1480.7 kg",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "aditya_l1.pdf",
+        1
+      ]
+    ],
+    "family": "ISRO-02"
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "ISRO-03",
+    "question": "What perigee altitude relative to the equatorial Earth radius is specified for PSLV-C57? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "235 km",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "aditya_l1.pdf",
+        1
+      ]
+    ],
+    "family": "ISRO-03"
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "ISRO-04",
+    "question": "In the Aditya-L1 magnetometer description, how long is the deployable boom with a magnetic sensor at its tip? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        7
+      ]
+    ],
+    "gold_answer": "6 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        7
+      ],
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "family": "ISRO-04"
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "ISRO-05",
+    "question": "In the Chandrayaan-3 brochure, what is the mass in the Major Specifications of Rover? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "26 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "family": "ISRO-05"
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "ISRO-06",
+    "question": "What power is specified for the Chandrayaan-3 rover? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "50 W",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-06"
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "ISRO-07",
+    "question": "What is the Total PM Mass in the Chandrayaan-3 Major Specifications of Propulsion Module table? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "2145.01 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-07"
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "ISRO-08",
+    "question": "What mass including the rover is specified for the Chandrayaan-3 lander? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "1749.86 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-08"
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "ISRO-09",
+    "question": "What height is listed under LVM3-M4 Vehicle Characteristics in the Chandrayaan-3 brochure? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "43.5 m",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        8
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-09"
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "ISRO-10",
+    "question": "What propellant mass is listed for the Chandrayaan-3 propulsion module? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "1696.39 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        4
+      ],
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "family": "ISRO-10"
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "ISRO-11",
+    "question": "Using the vehicle-characteristics tables in both brochures, by how many metres is PSLV-C57 taller than LVM3-M4? Return the difference with its unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "0.9 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "family": "ISRO-11"
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "ISRO-12",
+    "question": "Add the Aditya-L1 spacecraft mass in the PSLV-C57 Mission Specifications table to the LVM3-M4 payload mass printed beside its vehicle-configuration image. What is the combined mass? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "5375.7 kg",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "family": "ISRO-12"
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "ISRO-13",
+    "question": "What was the insurance premium paid for the Chandrayaan-3 rover, in rupees?",
+    "gold": [],
+    "gold_answer": "",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        4
+      ],
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "family": "ISRO-13"
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "ISRO-14",
+    "question": "What is the manufacturer's serial number of the Aditya-L1 magnetometer sensor at the tip of the boom?",
+    "gold": [],
+    "gold_answer": "",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        7
+      ],
+      [
+        "aditya_l1.pdf",
+        3
+      ]
+    ],
+    "family": "ISRO-14"
+  },
+  {
+    "system": "adaptive",
+    "id": "ISRO-01",
+    "question": "According to the PSLV-C57 Characteristics table in the Aditya-L1 brochure, what is the vehicle height? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "44.4 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "aditya_l1.pdf",
+        1
+      ]
+    ],
+    "family": "ISRO-01"
+  },
+  {
+    "system": "adaptive",
+    "id": "ISRO-02",
+    "question": "What is the Aditya-L1 spacecraft mass in the PSLV-C57 Mission Specifications table? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "1480.7 kg",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "aditya_l1.pdf",
+        3
+      ]
+    ],
+    "family": "ISRO-02"
+  },
+  {
+    "system": "adaptive",
+    "id": "ISRO-03",
+    "question": "What perigee altitude relative to the equatorial Earth radius is specified for PSLV-C57? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "235 km",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "aditya_l1.pdf",
+        1
+      ]
+    ],
+    "family": "ISRO-03"
+  },
+  {
+    "system": "adaptive",
+    "id": "ISRO-04",
+    "question": "In the Aditya-L1 magnetometer description, how long is the deployable boom with a magnetic sensor at its tip? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        7
+      ]
+    ],
+    "gold_answer": "6 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        7
+      ],
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "family": "ISRO-04"
+  },
+  {
+    "system": "adaptive",
+    "id": "ISRO-05",
+    "question": "In the Chandrayaan-3 brochure, what is the mass in the Major Specifications of Rover? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "26 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "family": "ISRO-05"
+  },
+  {
+    "system": "adaptive",
+    "id": "ISRO-06",
+    "question": "What power is specified for the Chandrayaan-3 rover? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "50 W",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-06"
+  },
+  {
+    "system": "adaptive",
+    "id": "ISRO-07",
+    "question": "What is the Total PM Mass in the Chandrayaan-3 Major Specifications of Propulsion Module table? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "2145.01 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ],
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "family": "ISRO-07"
+  },
+  {
+    "system": "adaptive",
+    "id": "ISRO-08",
+    "question": "What mass including the rover is specified for the Chandrayaan-3 lander? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "1749.86 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-08"
+  },
+  {
+    "system": "adaptive",
+    "id": "ISRO-09",
+    "question": "What height is listed under LVM3-M4 Vehicle Characteristics in the Chandrayaan-3 brochure? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "43.5 m",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        8
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-09"
+  },
+  {
+    "system": "adaptive",
+    "id": "ISRO-10",
+    "question": "What propellant mass is listed for the Chandrayaan-3 propulsion module? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "1696.39 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-10"
+  },
+  {
+    "system": "adaptive",
+    "id": "ISRO-11",
+    "question": "Using the vehicle-characteristics tables in both brochures, by how many metres is PSLV-C57 taller than LVM3-M4? Return the difference with its unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "0.9 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "family": "ISRO-11"
+  },
+  {
+    "system": "adaptive",
+    "id": "ISRO-12",
+    "question": "Add the Aditya-L1 spacecraft mass in the PSLV-C57 Mission Specifications table to the LVM3-M4 payload mass printed beside its vehicle-configuration image. What is the combined mass? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "5375.7 kg",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "family": "ISRO-12"
+  },
+  {
+    "system": "adaptive",
+    "id": "ISRO-13",
+    "question": "What was the insurance premium paid for the Chandrayaan-3 rover, in rupees?",
+    "gold": [],
+    "gold_answer": "",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        4
+      ],
+      [
+        "chandrayaan3.pdf",
+        2
+      ]
+    ],
+    "family": "ISRO-13"
+  },
+  {
+    "system": "adaptive",
+    "id": "ISRO-14",
+    "question": "What is the manufacturer's serial number of the Aditya-L1 magnetometer sensor at the tip of the boom?",
+    "gold": [],
+    "gold_answer": "",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        7
+      ],
+      [
+        "aditya_l1.pdf",
+        3
+      ]
+    ],
+    "family": "ISRO-14"
+  },
+  {
+    "system": "compressed512",
+    "id": "ISRO-01",
+    "question": "According to the PSLV-C57 Characteristics table in the Aditya-L1 brochure, what is the vehicle height? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "44.4 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "aditya_l1.pdf",
+        1
+      ]
+    ],
+    "family": "ISRO-01"
+  },
+  {
+    "system": "compressed512",
+    "id": "ISRO-02",
+    "question": "What is the Aditya-L1 spacecraft mass in the PSLV-C57 Mission Specifications table? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "1480.7 kg",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "aditya_l1.pdf",
+        1
+      ]
+    ],
+    "family": "ISRO-02"
+  },
+  {
+    "system": "compressed512",
+    "id": "ISRO-03",
+    "question": "What perigee altitude relative to the equatorial Earth radius is specified for PSLV-C57? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "235 km",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "aditya_l1.pdf",
+        1
+      ]
+    ],
+    "family": "ISRO-03"
+  },
+  {
+    "system": "compressed512",
+    "id": "ISRO-04",
+    "question": "In the Aditya-L1 magnetometer description, how long is the deployable boom with a magnetic sensor at its tip? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        7
+      ]
+    ],
+    "gold_answer": "6 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        7
+      ],
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "family": "ISRO-04"
+  },
+  {
+    "system": "compressed512",
+    "id": "ISRO-05",
+    "question": "In the Chandrayaan-3 brochure, what is the mass in the Major Specifications of Rover? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "26 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "family": "ISRO-05"
+  },
+  {
+    "system": "compressed512",
+    "id": "ISRO-06",
+    "question": "What power is specified for the Chandrayaan-3 rover? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "50 W",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-06"
+  },
+  {
+    "system": "compressed512",
+    "id": "ISRO-07",
+    "question": "What is the Total PM Mass in the Chandrayaan-3 Major Specifications of Propulsion Module table? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "2145.01 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-07"
+  },
+  {
+    "system": "compressed512",
+    "id": "ISRO-08",
+    "question": "What mass including the rover is specified for the Chandrayaan-3 lander? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ]
+    ],
+    "gold_answer": "1749.86 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        6
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-08"
+  },
+  {
+    "system": "compressed512",
+    "id": "ISRO-09",
+    "question": "What height is listed under LVM3-M4 Vehicle Characteristics in the Chandrayaan-3 brochure? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "43.5 m",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        8
+      ],
+      [
+        "chandrayaan3.pdf",
+        4
+      ]
+    ],
+    "family": "ISRO-09"
+  },
+  {
+    "system": "compressed512",
+    "id": "ISRO-10",
+    "question": "What propellant mass is listed for the Chandrayaan-3 propulsion module? Include the unit.",
+    "gold": [
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "1696.39 kg",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        4
+      ],
+      [
+        "chandrayaan3.pdf",
+        5
+      ]
+    ],
+    "family": "ISRO-10"
+  },
+  {
+    "system": "compressed512",
+    "id": "ISRO-11",
+    "question": "Using the vehicle-characteristics tables in both brochures, by how many metres is PSLV-C57 taller than LVM3-M4? Return the difference with its unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "0.9 m",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "family": "ISRO-11"
+  },
+  {
+    "system": "compressed512",
+    "id": "ISRO-12",
+    "question": "Add the Aditya-L1 spacecraft mass in the PSLV-C57 Mission Specifications table to the LVM3-M4 payload mass printed beside its vehicle-configuration image. What is the combined mass? Include the unit.",
+    "gold": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "gold_answer": "5375.7 kg",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        2
+      ],
+      [
+        "chandrayaan3.pdf",
+        8
+      ]
+    ],
+    "family": "ISRO-12"
+  },
+  {
+    "system": "compressed512",
+    "id": "ISRO-13",
+    "question": "What was the insurance premium paid for the Chandrayaan-3 rover, in rupees?",
+    "gold": [],
+    "gold_answer": "",
+    "retrieved": [
+      [
+        "chandrayaan3.pdf",
+        4
+      ],
+      [
+        "chandrayaan3.pdf",
+        1
+      ]
+    ],
+    "family": "ISRO-13"
+  },
+  {
+    "system": "compressed512",
+    "id": "ISRO-14",
+    "question": "What is the manufacturer's serial number of the Aditya-L1 magnetometer sensor at the tip of the boom?",
+    "gold": [],
+    "gold_answer": "",
+    "retrieved": [
+      [
+        "aditya_l1.pdf",
+        7
+      ],
+      [
+        "aditya_l1.pdf",
+        2
+      ]
+    ],
+    "family": "ISRO-14"
+  }
+]

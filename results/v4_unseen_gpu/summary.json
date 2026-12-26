@@ -1,0 +1,178 @@
+{
+  "digital_pymupdf": {
+    "adaptive": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 1.0
+    },
+    "compressed512": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 1.0
+    },
+    "flat": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 0.9166666666666666
+    },
+    "hybrid_flat": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 1.0
+    },
+    "hybrid_structural": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 1.0
+    },
+    "structural": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 0.9166666666666666
+    }
+  },
+  "raster_pymupdf": {
+    "adaptive": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 0.4166666666666667,
+      "all_evidence2": 0.25
+    },
+    "compressed512": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 0.4166666666666667,
+      "all_evidence2": 0.25
+    },
+    "flat": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 0.4166666666666667,
+      "all_evidence2": 0.25
+    },
+    "hybrid_flat": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 0.4166666666666667,
+      "all_evidence2": 0.25
+    },
+    "hybrid_structural": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 0.4166666666666667,
+      "all_evidence2": 0.25
+    },
+    "structural": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 0.4166666666666667,
+      "all_evidence2": 0.25
+    }
+  },
+  "raster_tesseract": {
+    "adaptive": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 1.0
+    },
+    "compressed512": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 1.0
+    },
+    "flat": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 1.0
+    },
+    "hybrid_flat": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 1.0
+    },
+    "hybrid_structural": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 1.0
+    },
+    "structural": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 1.0
+    }
+  },
+  "raster_patram": {
+    "adaptive": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 1.0,
+      "exact_match": 0.8333333333333334,
+      "numeric_match": 0.8333333333333334,
+      "errors": 0,
+      "abstention_f1": 0.8
+    },
+    "compressed512": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 1.0,
+      "exact_match": 0.9166666666666666,
+      "numeric_match": 0.9166666666666666,
+      "errors": 0,
+      "abstention_f1": 1.0
+    },
+    "flat": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 0.9166666666666666,
+      "exact_match": 0.75,
+      "numeric_match": 0.75,
+      "errors": 0,
+      "abstention_f1": 0.6666666666666666
+    },
+    "hybrid_flat": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 1.0,
+      "exact_match": 0.9166666666666666,
+      "numeric_match": 0.9166666666666666,
+      "errors": 0,
+      "abstention_f1": 1.0
+    },
+    "hybrid_structural": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 1.0,
+      "exact_match": 0.9166666666666666,
+      "numeric_match": 0.9166666666666666,
+      "errors": 0,
+      "abstention_f1": 1.0
+    },
+    "structural": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 0.9166666666666666,
+      "exact_match": 0.75,
+      "numeric_match": 0.75,
+      "errors": 0,
+      "abstention_f1": 0.6666666666666666
+    }
+  }
+}

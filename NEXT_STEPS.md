@@ -13,27 +13,23 @@ cannot be inferred from retrieval accuracy or guaranteed in advance.
 - Redesigned Evidence Studio with original PDF inspection and honest mode labels.
 - 14 frozen unseen questions, 2 ISRO brochures, 20 pages, source SHA-256 checks.
 - CPU unseen run: original-PDF BM25 AllEvidence@2 11/12; rasterized PDF 3/12
-  from tie ordering with no extracted text. This is retrieval only, not answer accuracy.
-- Separate GPU notebook and one-command runner; no old notebook input needed.
+  from tie ordering with no extracted text.
+- **V4 unseen GPU run COMPLETE** (`1,107.51s`, T4 x2, commit `a8e2f5f`):
+  `raster_pymupdf` 41.7% Hit@2 / 25.0% AllEv@2; `raster_tesseract` 100.0% AllEv@2;
+  `raster_patram` (`hybrid_flat`, `hybrid_structural`, `compressed512`) **100.0%
+  Hit@2 & AllEv@2, 91.7% EM (11/12), 1.000 Abstention F1, 0 errors** across 84 rows.
+  Saved in `results/v4_unseen_gpu/`.
+- `LinkPatram_2Page_Report.pdf` built and updated with verified V3 + V4 GPU results.
 
-## Next actions, in order
+## Remaining final actions (in order)
 
-1. Import `Kaggle_V4_Unseen.ipynb` into a NEW Kaggle notebook. Select T4 x2,
-   Internet ON, and enable the existing HF_TOKEN secret. Run all; preserve output
-   and download `LinkPatram-V4-Unseen-results.zip`. GPU results are pending until
-   the saved run actually completes. Inspect errors and publish results even if weak.
-2. Have a human review the 14 labels and the two missing-answer controls. Record
-   any correction before further inference; if results have been inspected, label
-   a corrected rerun as development rather than silently replacing held-out results.
+1. **DONE:** `Kaggle_V4_Unseen.ipynb` GPU run finished and archived in `results/v4_unseen_gpu/`.
+2. Have a human quickly review the 14 ISRO labels and the 2 missing-answer controls.
 3. Record a video under 3 minutes: problem (20s), RBI page 7 -> 12 baseline vs graph
-   (45s), Tamil page 12 -> 34 (35s), abstention + new upload (35s), evaluation and
+   (45s), Tamil page 12 -> 34 (35s), abstention + live upload (35s), V3/V4 results &
    limitations (30s), reproduction and impact (15s). Use the live studio, not slides alone.
-4. Export a write-up of at most two pages. Include the strongest verified gain,
-   fixed budget, baselines, small-sample limits, zero MMLongBench EM, and new GPU
-   results only after verification. `SUBMISSION_REPORT.md` is a long source draft,
-   not a verified two-page PDF.
-5. Test the public repository from a fresh checkout, confirm video/repository links
-   are accessible, and submit on HackerEarth before its displayed deadline.
+4. Submit **GitHub URL + video link + `LinkPatram_2Page_Report.pdf`** on HackerEarth
+   before the displayed deadline (do NOT put `http://127.0.0.1` as a public URL).
 
 ## Best route to stronger judging
 

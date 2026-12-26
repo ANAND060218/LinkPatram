@@ -23,11 +23,7 @@ The 2026-12-26 audit recomputed headline metrics and checked raw citation mappin
 for all 474 V3 predictions: **no mismatches**. This verifies stored artifacts,
 not a fresh GPU reproduction. New answer runs use validated image-index citations.
 
-**New unseen test:** import [Kaggle_V4_Unseen.ipynb](Kaggle_V4_Unseen.ipynb), select
-T4 x2, Internet, and existing HF_TOKEN. It runs 14 frozen English questions over
-20 pages from two ISRO brochures unseen in the earlier project evaluations.
-The local CPU run is complete; GPU results are **pending**. Rasterized copies are
-synthetic stress tests, not archival scans. See [benchmark protocol](benchmarks/unseen_v4/README.md).
+**New unseen test (GPU COMPLETE):** [Kaggle_V4_Unseen.ipynb](Kaggle_V4_Unseen.ipynb) ran on Kaggle GPU T4 × 2 (`1,107.51s`, commit `a8e2f5f`) over 14 frozen English questions and 20 pages from two unseen ISRO brochures (`aditya_l1.pdf`, `chandrayaan3.pdf`). On 120-dpi rasterized copies (no text layer), `raster_pymupdf` collapsed to **41.7% Hit@2 / 25.0% AllEv@2**, while **Patram 1.5–7B** (`hybrid_flat`, `hybrid_structural`, `compressed512`) achieved **100.0% Hit@2 & AllEv@2**, **91.7% Exact Match (11/12)**, **Abstention F1 = 1.000**, and **0 citation errors** across all 84 rows. Results are saved in [`results/v4_unseen_gpu/`](results/v4_unseen_gpu/). Rasterized copies are synthetic stress tests, not archival scans. See [benchmark protocol](benchmarks/unseen_v4/README.md).
 
 For the exact remaining submission work, see [NEXT_STEPS.md](NEXT_STEPS.md).  
 **Two-page technical report (PDF):** [LinkPatram_2Page_Report.pdf](LinkPatram_2Page_Report.pdf) (source: [report/LinkPatram_2Page_Report.html](report/LinkPatram_2Page_Report.html)).
@@ -38,8 +34,19 @@ For the exact remaining submission work, see [NEXT_STEPS.md](NEXT_STEPS.md).
 |---|---|---:|---:|---:|---|
 | **BharatCrossRef-v2** | `budget_speech_2025_26.pdf` (60), `receipt_budget_annex7_2026.pdf` (24), `rbi_msme_master_direction_2026.pdf` (15), `pmkisan_guidelines.pdf` (12), `key_to_budget_2026.pdf` (10), `budget_stat4a.pdf` (7), `budget_stat7.pdf` (2), `budget_stat2a.pdf` (1), `budget_stat2b.pdf` (1) | 9 | 132 | 60 (30 EN+TA pairs) | **V3 GPU Complete** (0 errors) |
 | **MMLongBench-Doc** | `05-03-18-political-release.pdf` (17), `0b85477387a9d0cc33fca0f4becaa0e5.pdf` (16) | 2 | 33 | 19 (11 answerable) | **V3 GPU Complete** (0 errors) |
-| **Unseen V4 (ISRO)** | `aditya_l1.pdf` (8), `chandrayaan3.pdf` (12) | 2 | 20 | 14 (12 answerable) | **CPU Complete** / GPU pending |
-| **Total** | — | **13** | **185** | **93** | — |
+| **Unseen V4 (ISRO)** | `aditya_l1.pdf` (8), `chandrayaan3.pdf` (12) | 2 | 20 | 14 (12 answerable) | **V4 GPU Complete** (0 errors) |
+| **Total** | — | **13** | **185** | **93** | **All Runs Complete** |
+
+### 6. Unseen V4 GPU Results (ISRO Brochures, 20 pages, 14 queries, 12 answerable; 1,107.5s on T4 × 2)
+
+| Condition | `flat` (BM25) Hit@2 / AllEv@2 | `hybrid_structural` Hit@2 / AllEv@2 | `compressed512` Hit@2 / AllEv@2 | Patram Visual QA (EM / Abs F1 / Err) |
+|---|---|---|---|---|
+| **Digital PyMuPDF** | 100.0% / 91.7% | **100.0% / 100.0%** | **100.0% / 100.0%** | — |
+| **Raster PyMuPDF** *(no text layer)* | 41.7% / 25.0% | 41.7% / 25.0% | 41.7% / 25.0% | — |
+| **Raster Tesseract** | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% | — |
+| **Raster Patram 1.5–7B** | 100.0% / 91.7% | **100.0% / 100.0%** | **100.0% / 100.0%** | **91.7% (11/12) / 1.000 / 0** |
+
+*Only miss on `hybrid_flat`/`hybrid_structural`/`compressed512`: `ISRO-12` (cross-document mass addition: `4835.7 kg` predicted vs `5375.7 kg` gold). `adaptive` scored 10/12 (83.3% EM, 0.800 Abs F1, 0 errors).*
 
 A document's question context may live on page 7 or 12, while the required answer is buried in an annexure 22–26 pages later (page 33 or 34). LinkPatram parses pages with **Patram 1.5–7B**, embeds them with **Param2-Embedding-1.4B**, builds an explicit **same-document cross-reference graph**, and feeds the structurally paired page images back into Patram for grounded, citation-verified visual answering in **English and Tamil**.
 

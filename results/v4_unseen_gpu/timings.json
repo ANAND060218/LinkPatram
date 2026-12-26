@@ -1,0 +1,15 @@
+{
+  "ingest --reader pymupdf --pdfs /kaggle/working/LinkPatram_V4_Unseen/data/unseen_v4/pdfs --out /kaggle/working/LinkPatram_V4_Unseen/runs_v4/unseen_gpu/digital_pymupdf": 0.568,
+  "embed --out /kaggle/working/LinkPatram_V4_Unseen/runs_v4/unseen_gpu/digital_pymupdf --questions /kaggle/working/LinkPatram_V4_Unseen/data/unseen_v4/questions.json": 63.653,
+  "retrieve --out /kaggle/working/LinkPatram_V4_Unseen/runs_v4/unseen_gpu/digital_pymupdf --questions /kaggle/working/LinkPatram_V4_Unseen/data/unseen_v4/questions.json": 0.49,
+  "ingest --reader pymupdf --pdfs /kaggle/working/LinkPatram_V4_Unseen/data/unseen_v4/rasterized --out /kaggle/working/LinkPatram_V4_Unseen/runs_v4/unseen_gpu/raster_pymupdf": 0.436,
+  "embed --out /kaggle/working/LinkPatram_V4_Unseen/runs_v4/unseen_gpu/raster_pymupdf --questions /kaggle/working/LinkPatram_V4_Unseen/data/unseen_v4/questions.json": 17.05,
+  "retrieve --out /kaggle/working/LinkPatram_V4_Unseen/runs_v4/unseen_gpu/raster_pymupdf --questions /kaggle/working/LinkPatram_V4_Unseen/data/unseen_v4/questions.json": 0.284,
+  "ingest --reader tesseract --pdfs /kaggle/working/LinkPatram_V4_Unseen/data/unseen_v4/rasterized --out /kaggle/working/LinkPatram_V4_Unseen/runs_v4/unseen_gpu/raster_tesseract": 18.6,
+  "embed --out /kaggle/working/LinkPatram_V4_Unseen/runs_v4/unseen_gpu/raster_tesseract --questions /kaggle/working/LinkPatram_V4_Unseen/data/unseen_v4/questions.json": 18.843,
+  "retrieve --out /kaggle/working/LinkPatram_V4_Unseen/runs_v4/unseen_gpu/raster_tesseract --questions /kaggle/working/LinkPatram_V4_Unseen/data/unseen_v4/questions.json": 0.446,
+  "ingest --reader patram --pdfs /kaggle/working/LinkPatram_V4_Unseen/data/unseen_v4/rasterized --out /kaggle/working/LinkPatram_V4_Unseen/runs_v4/unseen_gpu/raster_patram": 708.488,
+  "embed --out /kaggle/working/LinkPatram_V4_Unseen/runs_v4/unseen_gpu/raster_patram --questions /kaggle/working/LinkPatram_V4_Unseen/data/unseen_v4/questions.json": 20.379,
+  "retrieve --out /kaggle/working/LinkPatram_V4_Unseen/runs_v4/unseen_gpu/raster_patram --questions /kaggle/working/LinkPatram_V4_Unseen/data/unseen_v4/questions.json": 0.44,
+  "answer --out /kaggle/working/LinkPatram_V4_Unseen/runs_v4/unseen_gpu/raster_patram --pdfs /kaggle/working/LinkPatram_V4_Unseen/data/unseen_v4/rasterized": 224.148
+}
