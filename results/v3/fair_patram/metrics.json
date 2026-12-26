@@ -1,0 +1,38 @@
+{
+  "adaptive": {
+    "queries": 60,
+    "answerable": 52,
+    "hit2": 0.9423076923076923,
+    "all_evidence2": 0.6923076923076923
+  },
+  "compressed512": {
+    "queries": 60,
+    "answerable": 52,
+    "hit2": 0.9423076923076923,
+    "all_evidence2": 0.6346153846153846
+  },
+  "flat": {
+    "queries": 60,
+    "answerable": 52,
+    "hit2": 0.6923076923076923,
+    "all_evidence2": 0.36538461538461536
+  },
+  "hybrid_flat": {
+    "queries": 60,
+    "answerable": 52,
+    "hit2": 0.9423076923076923,
+    "all_evidence2": 0.5769230769230769
+  },
+  "hybrid_structural": {
+    "queries": 60,
+    "answerable": 52,
+    "hit2": 0.9423076923076923,
+    "all_evidence2": 0.6346153846153846
+  },
+  "structural": {
+    "queries": 60,
+    "answerable": 52,
+    "hit2": 0.6923076923076923,
+    "all_evidence2": 0.38461538461538464
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LinkPatram · Document evidence studio</title><link rel="stylesheet" href="/static/studio.css"></head>
+<body>
+<a class="skip" href="#workspace">Skip to workspace</a>
+<aside class="sidebar">
+  <a class="brand" href="/" aria-label="LinkPatram home"><span class="mark">lp<span>↗</span></span><span>LinkPatram<small>DOCUMENT EVIDENCE STUDIO</small></span></a>
+  <div class="nav-label">WORKSPACE</div>
+  <nav aria-label="Workspace views">
+    <button data-view="ask" class="active"><span>01</span> Evidence desk <i>↗</i></button>
+    <button data-view="compare"><span>02</span> Compare methods</button>
+    <button data-view="eval"><span>03</span> Evaluation notebook</button>
+    <button data-view="live"><span>04</span> Try your document</button>
+  </nav>
+  <div class="sidebar-note"><span class="dot"></span> Built with BharatGen<p>Patram reads the pages.<br>Param2 finds the context.<br>You inspect the evidence.</p></div>
+  <div class="sidebar-foot">Patram Innovision · Track 02<br><a href="https://github.com/ANAND060218/LinkPatram" target="_blank" rel="noopener">Source & reproduction ↗</a></div>
+</aside>
+<div class="shell">
+  <header><span>RESEARCH WORKSPACE <b>/</b> <span id="breadcrumb">Evidence desk</span></span><span class="recorded"><span class="dot"></span> Recorded V3 · 2-page budget</span></header>
+  <main id="workspace">
+    <div class="intro"><div><p class="eyebrow">READ BETWEEN THE PAGES</p><h1>The answer has a context.</h1><p class="lede">Follow the reference. Put the evidence together.</p></div><div class="edition">FIELD NOTES <strong>03</strong> English / தமிழ்</div></div>
+    <div id="notice" class="notice" role="status">Loading recorded evaluation…</div>
+    <div id="replay-controls" hidden>
+      <div class="case-strip"><span>START WITH A CASE</span><button data-case="BCR-XR-07-en">An annexure, five pages away <b>↗</b></button><button data-case="BCR-XR-04-ta">A Tamil question. A 22-page jump. <b>↗</b></button><button data-case="BCR-UA-01-en">Knowing when to abstain <b>↗</b></button></div>
+      <div class="filters"><label>LANGUAGE<select id="language"><option value="all">English + Tamil</option><option value="en">English</option><option value="ta">தமிழ்</option></select></label><label>QUESTION TYPE<select id="category"><option value="all">All categories</option></select></label><label>METHOD<select id="system"></select></label><label class="search-label">SEARCH THE 60 RECORDED QUESTIONS<input id="search" placeholder="Search a topic, question or ID…" type="search"></label></div>
+      <label class="question-label">RECORDED QUESTION<select id="question"></select></label>
+    </div>
+    <section id="view-ask" aria-label="Evidence desk"></section>
+    <section id="view-compare" aria-label="Method comparison" hidden></section>
+    <section id="view-eval" aria-label="Evaluation notebook" hidden></section>
+    <section id="view-live" aria-label="Try your document" hidden>
+      <div class="section-heading"><div><p class="eyebrow">YOUR DOCUMENT, YOUR EVIDENCE</p><h2>Look inside a new PDF.</h2></div><span class="pill">Live CPU analysis</span></div>
+      <div class="live-layout"><form id="upload-form" class="paper"><h3>Bring a document</h3><p class="muted">Inspect its text and explicit cross-references locally. This mode uses PyMuPDF; Patram answer generation runs in the GPU notebook.</p><label class="upload-area">Choose a PDF <span>Up to 25 MB · first 80 pages analyzed</span><input id="pdf" type="file" accept="application/pdf,.pdf" required></label><label>OPTIONAL QUESTION<input id="live-question" placeholder="What is described in Annexure I?"></label><button class="primary" id="analyze" type="submit">Inspect document <span>↗</span></button></form><div class="paper live-explainer"><span class="large-index">04</span><h3>See what the document supports.</h3><p>A link is created only when a reference resolves to one target in the same document. Ambiguous references stay unresolved.</p><hr><p>Scanned pages need visual reading. A blank text layer is reported explicitly here. Use <code>Kaggle_V4_Unseen.ipynb</code> for the Patram pipeline.</p></div></div>
+      <div id="live-output" aria-live="polite"></div>
+    </section>
+    <footer><span>Connect the pages. Recover the context. Verify the answer.</span><span>LinkPatram / Evidence before confidence.</span></footer>
+  </main>
+</div>
+<dialog id="page-dialog"><div class="dialog-head"><span id="page-title"></span><button id="close-dialog" aria-label="Close enlarged page">Close ×</button></div><img id="large-page" alt="Enlarged source page"></dialog>
+<script src="/static/studio.js" defer></script>
+</body></html>

@@ -84,4 +84,4 @@ def rank(pages,q,k=3,structured=True,vectors=None,qvector=None,dimensions=None,a
     return [pages[i] for i in selected]
 def save(path,obj):
     p=Path(path);p.parent.mkdir(parents=True,exist_ok=True)
-    t=p.with_suffix(p.suffix+".tmp");t.write_text(json.dumps(obj,ensure_ascii=False,indent=2));t.replace(p)
+    t=p.with_suffix(p.suffix+".tmp");t.write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding="utf-8");t.replace(p)

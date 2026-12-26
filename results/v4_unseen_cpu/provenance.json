@@ -1,0 +1,28 @@
+{
+  "question_sha256": "eba552129d62c6619f610d09d40c628cdcf1364c7023517026795c19fbb8f2e7",
+  "code_commit": "aeaa0607ef758a90627c1d918d5ec5bebb2dce71",
+  "python": "3.13.3",
+  "patram_revision": "main",
+  "embedding_revision": "main",
+  "gpu": false,
+  "data_manifest": [
+    {
+      "file": "aditya_l1.pdf",
+      "url": "https://www.isro.gov.in/media_isro/pdf/AdityaL1_Mission_Brochure.pdf",
+      "sha256": "5966f7628807bb088cce637621ef1b4294b3f1a650df31efd1ce45f0236d663a",
+      "pages": 8,
+      "original_text_chars": 5393,
+      "raster_sha256": "12756e5f0b3dc6d9f9ecba3938770a90e119aaed3d3912f0bd24f2ee398ecc38",
+      "condition": "120 dpi rasterization of born-digital original; NOT an archival scan"
+    },
+    {
+      "file": "chandrayaan3.pdf",
+      "url": "https://www.sac.gov.in/SAC_Industry_Portal/images/prg/Chandrayaan-3.pdf",
+      "sha256": "beb2594932a966f3cee6f4e73f8a6c4d547185a331323341ec9de62a1d7c7854",
+      "pages": 12,
+      "original_text_chars": 6730,
+      "raster_sha256": "d6e81efeb560be0e85779c2070233742cba3db7663c2c5f28488f35782c5ef3e",
+      "condition": "120 dpi rasterization of born-digital original; NOT an archival scan"
+    }
+  ]
+}

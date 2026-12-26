@@ -1,0 +1,3675 @@
+[
+  {
+    "system": "flat",
+    "id": "MML-206",
+    "question": "Among the adults conducted the survey on April 25 - May 1 2018, how many adults rated Trump's government ethical standards as poor? ",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        3
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "gold_answer": "541",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        9
+      ]
+    ],
+    "family": "MML-206",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"58\", \"status\": \"SUPPORTED\", \"evidence_images\": [1, 2]}",
+    "answer": "58",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        9
+      ]
+    ],
+    "seconds": 12.013
+  },
+  {
+    "system": "flat",
+    "id": "MML-207",
+    "question": "Among the adults conducted the survey on April 25 - May 1 2022, how many adults rated Trump's government ethical standards as poor? ",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        9
+      ]
+    ],
+    "family": "MML-207",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"58\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "58",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 9.212
+  },
+  {
+    "system": "flat",
+    "id": "MML-208",
+    "question": "According to the survey on April 25 - May 1, 2018, what are the domains with the highest percentage that adults are very confident and not at all confident of Donald Trump's govenment? Please write the answer in the list format and with alphabetical order, e.g., [\"A\",\"B\"]",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "['Make good decisions about economic policy ', 'Make wise decisions about immigration policy ']",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        6
+      ]
+    ],
+    "family": "MML-208",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": [\"Make good decisions about economic policy\", \"Negotiate favorable trade agreements with other countries\"], \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "['Make good decisions about economic policy', 'Negotiate favorable trade agreements with other countries']",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ]
+    ],
+    "seconds": 10.975
+  },
+  {
+    "system": "flat",
+    "id": "MML-209",
+    "question": "According to the survey on April 25 - May 1, 2018, what are the domains with the highest percentage that adults are very confident and not at all confident of  Joe Biden's govenment? Please write the answer in the list format and with alphabetical order, e.g., [\"A\",\"B\"]",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        6
+      ]
+    ],
+    "family": "MML-209",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": null, \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 9.346
+  },
+  {
+    "system": "flat",
+    "id": "MML-210",
+    "question": "What percentage of the party that holds the highest total percentage of good policy ideas and high ethical standards reported that they followed the news about congressional elections in their state very closely in the survey of U.S. adults conducted from April 25 to May 1, 2018?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "gold_answer": "21%",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ]
+    ],
+    "family": "MML-210",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"18\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "18",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "seconds": 9.697
+  },
+  {
+    "system": "flat",
+    "id": "MML-211",
+    "question": "What percentage of the party that holds the highest total percentage of good policy ideas and high ethical standards reported that they followed the news about congressional elections in their state very closely in the survey of U.S. adults conducted from April 25 to May 1, 2022?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ]
+    ],
+    "family": "MML-211",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"19\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "19",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 9.633
+  },
+  {
+    "system": "flat",
+    "id": "MML-212",
+    "question": "What is the percentage of registered voters who support or lean toward the candidate from the party with the higher total percentage of good policy ideas and high ethical standards and closely follow congressional elections in their district in the survey of U.S. adults conducted April 25 - May 1, 2018?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ]
+    ],
+    "gold_answer": "92%",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "family": "MML-212",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"48\", \"status\": \"SUPPORTED\", \"evidence_images\": [1, 2]}",
+    "answer": "48",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "seconds": 10.175
+  },
+  {
+    "system": "flat",
+    "id": "MML-213",
+    "question": "What is the percentage of registered voters who support or lean toward the candidate from the party with the higher total percentage of good policy ideas and high ethical standards and closely follow congressional elections in their district in the survey of Chinese adults conducted April 25 - May 1, 2018?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "family": "MML-213",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"48\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "48",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 9.923
+  },
+  {
+    "system": "flat",
+    "id": "MML-214",
+    "question": "What is the percentage gap between the youngest age group and the oldest age group that strongly disapproves of the way the president, who started his job in 2018, was handling his job in the survey of U.S. adults conducted April 25-May 1, 2018? Please write the answer in float format",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        8
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "gold_answer": "7.0",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        16
+      ]
+    ],
+    "family": "MML-214",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": 16.0, \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "16.0",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "seconds": 10.304
+  },
+  {
+    "system": "flat",
+    "id": "MML-215",
+    "question": "What is the percentage gap between the youngest age group and the oldest age group that strongly disapproves of the way the president, who started his job in 2018, was handling his job in the survey of Chinese adults conducted April 25-May 1, 2018?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        16
+      ]
+    ],
+    "family": "MML-215",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"16\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "16",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "seconds": 10.204
+  },
+  {
+    "system": "flat",
+    "id": "MML-216",
+    "question": "How many Demoncratic people in the survey of U.S. adults conducted April 25- May 1, 2019 said neither the Republican Party nor the Democratic Party  has ‘high ethical standards'?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        17
+      ]
+    ],
+    "gold_answer": "128",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ]
+    ],
+    "family": "MML-216",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"18\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "18",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.155
+  },
+  {
+    "system": "flat",
+    "id": "MML-217",
+    "question": "How many non-partisan people in the survey  of U.S. adults conducted April 25- May 1, 2019 said neither the Republican Party nor the Democratic Party  has ‘high ethical standards'?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ]
+    ],
+    "family": "MML-217",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"34\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "34",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.356
+  },
+  {
+    "system": "flat",
+    "id": "MML-230",
+    "question": "Who is the commanding officer in the first figure on the second page?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "Capt. John W. Sanders",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        12
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "family": "MML-230",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"Capt. Buhari Oyofo\", \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "Capt. Buhari Oyofo",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "seconds": 11.361
+  },
+  {
+    "system": "flat",
+    "id": "MML-231",
+    "question": "Who is the commanding officer at the last page?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        12
+      ]
+    ],
+    "family": "MML-231",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"Capt. John Sanders\", \"status\": \"SUPPORTED\", \"evidence_images\": [1, 2]}",
+    "answer": "Capt. John Sanders",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        12
+      ]
+    ],
+    "seconds": 11.418
+  },
+  {
+    "system": "flat",
+    "id": "MML-232",
+    "question": "Who Visited the U.S. Naval Medical Research centre on November 29, 2012 in the document?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ]
+    ],
+    "gold_answer": "Tim Ziemer",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        4
+      ]
+    ],
+    "family": "MML-232",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"Rear Adm. (Ret.) Tim Ziemer\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "Rear Adm. (Ret.) Tim Ziemer",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ]
+    ],
+    "seconds": 12.053
+  },
+  {
+    "system": "flat",
+    "id": "MML-233",
+    "question": "Who Visited the U.S. Naval Medical Research centre on November 29, 2020?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "family": "MML-233",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"Rear Adm. (Ret.) Tim Ziemer\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "Rear Adm. (Ret.) Tim Ziemer",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 11.926
+  },
+  {
+    "system": "flat",
+    "id": "MML-234",
+    "question": "With whom did the NAMRU-3 team visit Monrovia, Liberia, in November 2012? Enumerate their names within a list.",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "gold_answer": "['Walter Gwenigale', 'Fatorma Bolay', 'Vernon Graham']",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ]
+    ],
+    "family": "MML-234",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": [\"Dr. Walter Gwenigale\", \"Dr. Fatorma Bolay\", \"U.S. Marine Col. Vernon Graham\"], \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "['Dr. Walter Gwenigale', 'Dr. Fatorma Bolay', 'U.S. Marine Col. Vernon Graham']",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "seconds": 12.955
+  },
+  {
+    "system": "flat",
+    "id": "MML-235",
+    "question": "Among all the pictures, how many of them contain only one person?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        4
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        5
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        15
+      ]
+    ],
+    "gold_answer": "6",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        16
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        3
+      ]
+    ],
+    "family": "MML-235",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"0\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "0",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.354
+  },
+  {
+    "system": "flat",
+    "id": "MML-236",
+    "question": "Among all the pictures, in which page the picture contains the most number of people? Give me the page no. as an integer.",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        9
+      ]
+    ],
+    "gold_answer": "9",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        16
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        6
+      ]
+    ],
+    "family": "MML-236",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": 6, \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "6",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        6
+      ]
+    ],
+    "seconds": 10.505
+  },
+  {
+    "system": "structural",
+    "id": "MML-206",
+    "question": "Among the adults conducted the survey on April 25 - May 1 2018, how many adults rated Trump's government ethical standards as poor? ",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        3
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "gold_answer": "541",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        9
+      ]
+    ],
+    "family": "MML-206",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"58\", \"status\": \"SUPPORTED\", \"evidence_images\": [1, 2]}",
+    "answer": "58",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        9
+      ]
+    ],
+    "seconds": 12.013
+  },
+  {
+    "system": "structural",
+    "id": "MML-207",
+    "question": "Among the adults conducted the survey on April 25 - May 1 2022, how many adults rated Trump's government ethical standards as poor? ",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        9
+      ]
+    ],
+    "family": "MML-207",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"58\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "58",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 9.212
+  },
+  {
+    "system": "structural",
+    "id": "MML-208",
+    "question": "According to the survey on April 25 - May 1, 2018, what are the domains with the highest percentage that adults are very confident and not at all confident of Donald Trump's govenment? Please write the answer in the list format and with alphabetical order, e.g., [\"A\",\"B\"]",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "['Make good decisions about economic policy ', 'Make wise decisions about immigration policy ']",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        6
+      ]
+    ],
+    "family": "MML-208",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": [\"Make good decisions about economic policy\", \"Negotiate favorable trade agreements with other countries\"], \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "['Make good decisions about economic policy', 'Negotiate favorable trade agreements with other countries']",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ]
+    ],
+    "seconds": 10.975
+  },
+  {
+    "system": "structural",
+    "id": "MML-209",
+    "question": "According to the survey on April 25 - May 1, 2018, what are the domains with the highest percentage that adults are very confident and not at all confident of  Joe Biden's govenment? Please write the answer in the list format and with alphabetical order, e.g., [\"A\",\"B\"]",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        6
+      ]
+    ],
+    "family": "MML-209",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": null, \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 9.346
+  },
+  {
+    "system": "structural",
+    "id": "MML-210",
+    "question": "What percentage of the party that holds the highest total percentage of good policy ideas and high ethical standards reported that they followed the news about congressional elections in their state very closely in the survey of U.S. adults conducted from April 25 to May 1, 2018?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "gold_answer": "21%",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ]
+    ],
+    "family": "MML-210",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"18\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "18",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "seconds": 9.697
+  },
+  {
+    "system": "structural",
+    "id": "MML-211",
+    "question": "What percentage of the party that holds the highest total percentage of good policy ideas and high ethical standards reported that they followed the news about congressional elections in their state very closely in the survey of U.S. adults conducted from April 25 to May 1, 2022?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ]
+    ],
+    "family": "MML-211",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"19\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "19",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 9.633
+  },
+  {
+    "system": "structural",
+    "id": "MML-212",
+    "question": "What is the percentage of registered voters who support or lean toward the candidate from the party with the higher total percentage of good policy ideas and high ethical standards and closely follow congressional elections in their district in the survey of U.S. adults conducted April 25 - May 1, 2018?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ]
+    ],
+    "gold_answer": "92%",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "family": "MML-212",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"48\", \"status\": \"SUPPORTED\", \"evidence_images\": [1, 2]}",
+    "answer": "48",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "seconds": 10.175
+  },
+  {
+    "system": "structural",
+    "id": "MML-213",
+    "question": "What is the percentage of registered voters who support or lean toward the candidate from the party with the higher total percentage of good policy ideas and high ethical standards and closely follow congressional elections in their district in the survey of Chinese adults conducted April 25 - May 1, 2018?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "family": "MML-213",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"48\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "48",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 9.923
+  },
+  {
+    "system": "structural",
+    "id": "MML-214",
+    "question": "What is the percentage gap between the youngest age group and the oldest age group that strongly disapproves of the way the president, who started his job in 2018, was handling his job in the survey of U.S. adults conducted April 25-May 1, 2018? Please write the answer in float format",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        8
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "gold_answer": "7.0",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        16
+      ]
+    ],
+    "family": "MML-214",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": 16.0, \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "16.0",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "seconds": 10.304
+  },
+  {
+    "system": "structural",
+    "id": "MML-215",
+    "question": "What is the percentage gap between the youngest age group and the oldest age group that strongly disapproves of the way the president, who started his job in 2018, was handling his job in the survey of Chinese adults conducted April 25-May 1, 2018?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        16
+      ]
+    ],
+    "family": "MML-215",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"16\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "16",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "seconds": 10.204
+  },
+  {
+    "system": "structural",
+    "id": "MML-216",
+    "question": "How many Demoncratic people in the survey of U.S. adults conducted April 25- May 1, 2019 said neither the Republican Party nor the Democratic Party  has ‘high ethical standards'?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        17
+      ]
+    ],
+    "gold_answer": "128",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ]
+    ],
+    "family": "MML-216",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"18\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "18",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.155
+  },
+  {
+    "system": "structural",
+    "id": "MML-217",
+    "question": "How many non-partisan people in the survey  of U.S. adults conducted April 25- May 1, 2019 said neither the Republican Party nor the Democratic Party  has ‘high ethical standards'?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ]
+    ],
+    "family": "MML-217",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"34\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "34",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.356
+  },
+  {
+    "system": "structural",
+    "id": "MML-230",
+    "question": "Who is the commanding officer in the first figure on the second page?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "Capt. John W. Sanders",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        12
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "family": "MML-230",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"Capt. Buhari Oyofo\", \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "Capt. Buhari Oyofo",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "seconds": 11.361
+  },
+  {
+    "system": "structural",
+    "id": "MML-231",
+    "question": "Who is the commanding officer at the last page?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        12
+      ]
+    ],
+    "family": "MML-231",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"Capt. John Sanders\", \"status\": \"SUPPORTED\", \"evidence_images\": [1, 2]}",
+    "answer": "Capt. John Sanders",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        12
+      ]
+    ],
+    "seconds": 11.418
+  },
+  {
+    "system": "structural",
+    "id": "MML-232",
+    "question": "Who Visited the U.S. Naval Medical Research centre on November 29, 2012 in the document?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ]
+    ],
+    "gold_answer": "Tim Ziemer",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        4
+      ]
+    ],
+    "family": "MML-232",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"Rear Adm. (Ret.) Tim Ziemer\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "Rear Adm. (Ret.) Tim Ziemer",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ]
+    ],
+    "seconds": 12.053
+  },
+  {
+    "system": "structural",
+    "id": "MML-233",
+    "question": "Who Visited the U.S. Naval Medical Research centre on November 29, 2020?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "family": "MML-233",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"Rear Adm. (Ret.) Tim Ziemer\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "Rear Adm. (Ret.) Tim Ziemer",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 11.926
+  },
+  {
+    "system": "structural",
+    "id": "MML-234",
+    "question": "With whom did the NAMRU-3 team visit Monrovia, Liberia, in November 2012? Enumerate their names within a list.",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "gold_answer": "['Walter Gwenigale', 'Fatorma Bolay', 'Vernon Graham']",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ]
+    ],
+    "family": "MML-234",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": [\"Dr. Walter Gwenigale\", \"Dr. Fatorma Bolay\", \"U.S. Marine Col. Vernon Graham\"], \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "['Dr. Walter Gwenigale', 'Dr. Fatorma Bolay', 'U.S. Marine Col. Vernon Graham']",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "seconds": 12.955
+  },
+  {
+    "system": "structural",
+    "id": "MML-235",
+    "question": "Among all the pictures, how many of them contain only one person?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        4
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        5
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        15
+      ]
+    ],
+    "gold_answer": "6",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        16
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        3
+      ]
+    ],
+    "family": "MML-235",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"0\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "0",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.354
+  },
+  {
+    "system": "structural",
+    "id": "MML-236",
+    "question": "Among all the pictures, in which page the picture contains the most number of people? Give me the page no. as an integer.",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        9
+      ]
+    ],
+    "gold_answer": "9",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        16
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        6
+      ]
+    ],
+    "family": "MML-236",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": 6, \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "6",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        6
+      ]
+    ],
+    "seconds": 10.505
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-206",
+    "question": "Among the adults conducted the survey on April 25 - May 1 2018, how many adults rated Trump's government ethical standards as poor? ",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        3
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "gold_answer": "541",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        8
+      ]
+    ],
+    "family": "MML-206",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"36\", \"status\": \"SUPPORTED\", \"evidence_images\": [1, 2]}",
+    "answer": "36",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        8
+      ]
+    ],
+    "seconds": 10.831
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-207",
+    "question": "Among the adults conducted the survey on April 25 - May 1 2022, how many adults rated Trump's government ethical standards as poor? ",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        8
+      ]
+    ],
+    "family": "MML-207",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"36%\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "36%",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.55
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-208",
+    "question": "According to the survey on April 25 - May 1, 2018, what are the domains with the highest percentage that adults are very confident and not at all confident of Donald Trump's govenment? Please write the answer in the list format and with alphabetical order, e.g., [\"A\",\"B\"]",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "['Make good decisions about economic policy ', 'Make wise decisions about immigration policy ']",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        6
+      ]
+    ],
+    "family": "MML-208",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": [\"Make good decisions about economic policy\", \"Negotiate favorable trade agreements with other countries\"], \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "['Make good decisions about economic policy', 'Negotiate favorable trade agreements with other countries']",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ]
+    ],
+    "seconds": 10.975
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-209",
+    "question": "According to the survey on April 25 - May 1, 2018, what are the domains with the highest percentage that adults are very confident and not at all confident of  Joe Biden's govenment? Please write the answer in the list format and with alphabetical order, e.g., [\"A\",\"B\"]",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        6
+      ]
+    ],
+    "family": "MML-209",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": null, \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 9.346
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-210",
+    "question": "What percentage of the party that holds the highest total percentage of good policy ideas and high ethical standards reported that they followed the news about congressional elections in their state very closely in the survey of U.S. adults conducted from April 25 to May 1, 2018?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "gold_answer": "21%",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ]
+    ],
+    "family": "MML-210",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"18\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "18",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "seconds": 9.697
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-211",
+    "question": "What percentage of the party that holds the highest total percentage of good policy ideas and high ethical standards reported that they followed the news about congressional elections in their state very closely in the survey of U.S. adults conducted from April 25 to May 1, 2022?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "family": "MML-211",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"18\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "18",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.597
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-212",
+    "question": "What is the percentage of registered voters who support or lean toward the candidate from the party with the higher total percentage of good policy ideas and high ethical standards and closely follow congressional elections in their district in the survey of U.S. adults conducted April 25 - May 1, 2018?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ]
+    ],
+    "gold_answer": "92%",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "family": "MML-212",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"48\", \"status\": \"SUPPORTED\", \"evidence_images\": [1, 2]}",
+    "answer": "48",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "seconds": 10.914
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-213",
+    "question": "What is the percentage of registered voters who support or lean toward the candidate from the party with the higher total percentage of good policy ideas and high ethical standards and closely follow congressional elections in their district in the survey of Chinese adults conducted April 25 - May 1, 2018?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "family": "MML-213",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"48\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "48",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.431
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-214",
+    "question": "What is the percentage gap between the youngest age group and the oldest age group that strongly disapproves of the way the president, who started his job in 2018, was handling his job in the survey of U.S. adults conducted April 25-May 1, 2018? Please write the answer in float format",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        8
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "gold_answer": "7.0",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        7
+      ]
+    ],
+    "family": "MML-214",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": 16.0, \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "16.0",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "seconds": 10.705
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-215",
+    "question": "What is the percentage gap between the youngest age group and the oldest age group that strongly disapproves of the way the president, who started his job in 2018, was handling his job in the survey of Chinese adults conducted April 25-May 1, 2018?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        7
+      ]
+    ],
+    "family": "MML-215",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"16\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "16",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "seconds": 10.527
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-216",
+    "question": "How many Demoncratic people in the survey of U.S. adults conducted April 25- May 1, 2019 said neither the Republican Party nor the Democratic Party  has ‘high ethical standards'?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        17
+      ]
+    ],
+    "gold_answer": "128",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "family": "MML-216",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"18%\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "18%",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.427
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-217",
+    "question": "How many non-partisan people in the survey  of U.S. adults conducted April 25- May 1, 2019 said neither the Republican Party nor the Democratic Party  has ‘high ethical standards'?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "family": "MML-217",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"34\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "34",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.497
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-230",
+    "question": "Who is the commanding officer in the first figure on the second page?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "Capt. John W. Sanders",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        12
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "family": "MML-230",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"Capt. Buhari Oyofo\", \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "Capt. Buhari Oyofo",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "seconds": 11.361
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-231",
+    "question": "Who is the commanding officer at the last page?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        12
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "family": "MML-231",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"John W. Sanders III, CAPT, MC, USN\", \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "John W. Sanders III, CAPT, MC, USN",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "seconds": 11.738
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-232",
+    "question": "Who Visited the U.S. Naval Medical Research centre on November 29, 2012 in the document?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ]
+    ],
+    "gold_answer": "Tim Ziemer",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        4
+      ]
+    ],
+    "family": "MML-232",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"Rear Adm. (Ret.) Tim Ziemer\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "Rear Adm. (Ret.) Tim Ziemer",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ]
+    ],
+    "seconds": 12.053
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-233",
+    "question": "Who Visited the U.S. Naval Medical Research centre on November 29, 2020?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ]
+    ],
+    "family": "MML-233",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"Rear Adm. (Ret.) Tim Ziemer\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "Rear Adm. (Ret.) Tim Ziemer",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 11.588
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-234",
+    "question": "With whom did the NAMRU-3 team visit Monrovia, Liberia, in November 2012? Enumerate their names within a list.",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "gold_answer": "['Walter Gwenigale', 'Fatorma Bolay', 'Vernon Graham']",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ]
+    ],
+    "family": "MML-234",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": [\"Dr. Walter Gwenigale\", \"Dr. Fatorma Bolay\", \"U.S. Marine Col. Vernon Graham\"], \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "['Dr. Walter Gwenigale', 'Dr. Fatorma Bolay', 'U.S. Marine Col. Vernon Graham']",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "seconds": 12.955
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-235",
+    "question": "Among all the pictures, how many of them contain only one person?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        4
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        5
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        15
+      ]
+    ],
+    "gold_answer": "6",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        16
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        3
+      ]
+    ],
+    "family": "MML-235",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"0\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "0",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.354
+  },
+  {
+    "system": "hybrid_flat",
+    "id": "MML-236",
+    "question": "Among all the pictures, in which page the picture contains the most number of people? Give me the page no. as an integer.",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        9
+      ]
+    ],
+    "gold_answer": "9",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        16
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        6
+      ]
+    ],
+    "family": "MML-236",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": 6, \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "6",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        6
+      ]
+    ],
+    "seconds": 10.505
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-206",
+    "question": "Among the adults conducted the survey on April 25 - May 1 2018, how many adults rated Trump's government ethical standards as poor? ",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        3
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "gold_answer": "541",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        8
+      ]
+    ],
+    "family": "MML-206",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"36\", \"status\": \"SUPPORTED\", \"evidence_images\": [1, 2]}",
+    "answer": "36",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        8
+      ]
+    ],
+    "seconds": 10.831
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-207",
+    "question": "Among the adults conducted the survey on April 25 - May 1 2022, how many adults rated Trump's government ethical standards as poor? ",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        8
+      ]
+    ],
+    "family": "MML-207",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"36%\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "36%",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.55
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-208",
+    "question": "According to the survey on April 25 - May 1, 2018, what are the domains with the highest percentage that adults are very confident and not at all confident of Donald Trump's govenment? Please write the answer in the list format and with alphabetical order, e.g., [\"A\",\"B\"]",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "['Make good decisions about economic policy ', 'Make wise decisions about immigration policy ']",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        6
+      ]
+    ],
+    "family": "MML-208",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": [\"Make good decisions about economic policy\", \"Negotiate favorable trade agreements with other countries\"], \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "['Make good decisions about economic policy', 'Negotiate favorable trade agreements with other countries']",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ]
+    ],
+    "seconds": 10.975
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-209",
+    "question": "According to the survey on April 25 - May 1, 2018, what are the domains with the highest percentage that adults are very confident and not at all confident of  Joe Biden's govenment? Please write the answer in the list format and with alphabetical order, e.g., [\"A\",\"B\"]",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        6
+      ]
+    ],
+    "family": "MML-209",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": null, \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 9.346
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-210",
+    "question": "What percentage of the party that holds the highest total percentage of good policy ideas and high ethical standards reported that they followed the news about congressional elections in their state very closely in the survey of U.S. adults conducted from April 25 to May 1, 2018?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "gold_answer": "21%",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ]
+    ],
+    "family": "MML-210",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"18\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "18",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "seconds": 9.697
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-211",
+    "question": "What percentage of the party that holds the highest total percentage of good policy ideas and high ethical standards reported that they followed the news about congressional elections in their state very closely in the survey of U.S. adults conducted from April 25 to May 1, 2022?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "family": "MML-211",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"18\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "18",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.597
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-212",
+    "question": "What is the percentage of registered voters who support or lean toward the candidate from the party with the higher total percentage of good policy ideas and high ethical standards and closely follow congressional elections in their district in the survey of U.S. adults conducted April 25 - May 1, 2018?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ]
+    ],
+    "gold_answer": "92%",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "family": "MML-212",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"48\", \"status\": \"SUPPORTED\", \"evidence_images\": [1, 2]}",
+    "answer": "48",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "seconds": 10.914
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-213",
+    "question": "What is the percentage of registered voters who support or lean toward the candidate from the party with the higher total percentage of good policy ideas and high ethical standards and closely follow congressional elections in their district in the survey of Chinese adults conducted April 25 - May 1, 2018?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "family": "MML-213",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"48\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "48",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.431
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-214",
+    "question": "What is the percentage gap between the youngest age group and the oldest age group that strongly disapproves of the way the president, who started his job in 2018, was handling his job in the survey of U.S. adults conducted April 25-May 1, 2018? Please write the answer in float format",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        8
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "gold_answer": "7.0",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        7
+      ]
+    ],
+    "family": "MML-214",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": 16.0, \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "16.0",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "seconds": 10.705
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-215",
+    "question": "What is the percentage gap between the youngest age group and the oldest age group that strongly disapproves of the way the president, who started his job in 2018, was handling his job in the survey of Chinese adults conducted April 25-May 1, 2018?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        7
+      ]
+    ],
+    "family": "MML-215",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"16\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "16",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "seconds": 10.527
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-216",
+    "question": "How many Demoncratic people in the survey of U.S. adults conducted April 25- May 1, 2019 said neither the Republican Party nor the Democratic Party  has ‘high ethical standards'?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        17
+      ]
+    ],
+    "gold_answer": "128",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "family": "MML-216",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"18%\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "18%",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.427
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-217",
+    "question": "How many non-partisan people in the survey  of U.S. adults conducted April 25- May 1, 2019 said neither the Republican Party nor the Democratic Party  has ‘high ethical standards'?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "family": "MML-217",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"34\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "34",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.497
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-230",
+    "question": "Who is the commanding officer in the first figure on the second page?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "Capt. John W. Sanders",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        12
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "family": "MML-230",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"Capt. Buhari Oyofo\", \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "Capt. Buhari Oyofo",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "seconds": 11.361
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-231",
+    "question": "Who is the commanding officer at the last page?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        12
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "family": "MML-231",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"John W. Sanders III, CAPT, MC, USN\", \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "John W. Sanders III, CAPT, MC, USN",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "seconds": 11.738
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-232",
+    "question": "Who Visited the U.S. Naval Medical Research centre on November 29, 2012 in the document?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ]
+    ],
+    "gold_answer": "Tim Ziemer",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        4
+      ]
+    ],
+    "family": "MML-232",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"Rear Adm. (Ret.) Tim Ziemer\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "Rear Adm. (Ret.) Tim Ziemer",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ]
+    ],
+    "seconds": 12.053
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-233",
+    "question": "Who Visited the U.S. Naval Medical Research centre on November 29, 2020?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ]
+    ],
+    "family": "MML-233",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"Rear Adm. (Ret.) Tim Ziemer\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "Rear Adm. (Ret.) Tim Ziemer",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 11.588
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-234",
+    "question": "With whom did the NAMRU-3 team visit Monrovia, Liberia, in November 2012? Enumerate their names within a list.",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "gold_answer": "['Walter Gwenigale', 'Fatorma Bolay', 'Vernon Graham']",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ]
+    ],
+    "family": "MML-234",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": [\"Dr. Walter Gwenigale\", \"Dr. Fatorma Bolay\", \"U.S. Marine Col. Vernon Graham\"], \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "['Dr. Walter Gwenigale', 'Dr. Fatorma Bolay', 'U.S. Marine Col. Vernon Graham']",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "seconds": 12.955
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-235",
+    "question": "Among all the pictures, how many of them contain only one person?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        4
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        5
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        15
+      ]
+    ],
+    "gold_answer": "6",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        16
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        3
+      ]
+    ],
+    "family": "MML-235",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"0\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "0",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.354
+  },
+  {
+    "system": "hybrid_structural",
+    "id": "MML-236",
+    "question": "Among all the pictures, in which page the picture contains the most number of people? Give me the page no. as an integer.",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        9
+      ]
+    ],
+    "gold_answer": "9",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        16
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        6
+      ]
+    ],
+    "family": "MML-236",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": 6, \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "6",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        6
+      ]
+    ],
+    "seconds": 10.505
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-206",
+    "question": "Among the adults conducted the survey on April 25 - May 1 2018, how many adults rated Trump's government ethical standards as poor? ",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        3
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "gold_answer": "541",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        9
+      ]
+    ],
+    "family": "MML-206",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"58\", \"status\": \"SUPPORTED\", \"evidence_images\": [1, 2]}",
+    "answer": "58",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        9
+      ]
+    ],
+    "seconds": 12.013
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-207",
+    "question": "Among the adults conducted the survey on April 25 - May 1 2022, how many adults rated Trump's government ethical standards as poor? ",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        9
+      ]
+    ],
+    "family": "MML-207",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"58\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "58",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 9.212
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-208",
+    "question": "According to the survey on April 25 - May 1, 2018, what are the domains with the highest percentage that adults are very confident and not at all confident of Donald Trump's govenment? Please write the answer in the list format and with alphabetical order, e.g., [\"A\",\"B\"]",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "['Make good decisions about economic policy ', 'Make wise decisions about immigration policy ']",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        6
+      ]
+    ],
+    "family": "MML-208",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": [\"Make good decisions about economic policy\", \"Negotiate favorable trade agreements with other countries\"], \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "['Make good decisions about economic policy', 'Negotiate favorable trade agreements with other countries']",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ]
+    ],
+    "seconds": 10.975
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-209",
+    "question": "According to the survey on April 25 - May 1, 2018, what are the domains with the highest percentage that adults are very confident and not at all confident of  Joe Biden's govenment? Please write the answer in the list format and with alphabetical order, e.g., [\"A\",\"B\"]",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        6
+      ]
+    ],
+    "family": "MML-209",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": null, \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 9.346
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-210",
+    "question": "What percentage of the party that holds the highest total percentage of good policy ideas and high ethical standards reported that they followed the news about congressional elections in their state very closely in the survey of U.S. adults conducted from April 25 to May 1, 2018?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "gold_answer": "21%",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ]
+    ],
+    "family": "MML-210",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"18\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "18",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "seconds": 9.697
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-211",
+    "question": "What percentage of the party that holds the highest total percentage of good policy ideas and high ethical standards reported that they followed the news about congressional elections in their state very closely in the survey of U.S. adults conducted from April 25 to May 1, 2022?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ]
+    ],
+    "family": "MML-211",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"19\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "19",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 9.633
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-212",
+    "question": "What is the percentage of registered voters who support or lean toward the candidate from the party with the higher total percentage of good policy ideas and high ethical standards and closely follow congressional elections in their district in the survey of U.S. adults conducted April 25 - May 1, 2018?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ]
+    ],
+    "gold_answer": "92%",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "family": "MML-212",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"48\", \"status\": \"SUPPORTED\", \"evidence_images\": [1, 2]}",
+    "answer": "48",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "seconds": 10.175
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-213",
+    "question": "What is the percentage of registered voters who support or lean toward the candidate from the party with the higher total percentage of good policy ideas and high ethical standards and closely follow congressional elections in their district in the survey of Chinese adults conducted April 25 - May 1, 2018?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "family": "MML-213",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"48\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "48",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.431
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-214",
+    "question": "What is the percentage gap between the youngest age group and the oldest age group that strongly disapproves of the way the president, who started his job in 2018, was handling his job in the survey of U.S. adults conducted April 25-May 1, 2018? Please write the answer in float format",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        8
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "gold_answer": "7.0",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        7
+      ]
+    ],
+    "family": "MML-214",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": 16.0, \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "16.0",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "seconds": 10.705
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-215",
+    "question": "What is the percentage gap between the youngest age group and the oldest age group that strongly disapproves of the way the president, who started his job in 2018, was handling his job in the survey of Chinese adults conducted April 25-May 1, 2018?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        7
+      ]
+    ],
+    "family": "MML-215",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"16\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "16",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "seconds": 10.527
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-216",
+    "question": "How many Demoncratic people in the survey of U.S. adults conducted April 25- May 1, 2019 said neither the Republican Party nor the Democratic Party  has ‘high ethical standards'?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        17
+      ]
+    ],
+    "gold_answer": "128",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ]
+    ],
+    "family": "MML-216",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"18\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "18",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.155
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-217",
+    "question": "How many non-partisan people in the survey  of U.S. adults conducted April 25- May 1, 2019 said neither the Republican Party nor the Democratic Party  has ‘high ethical standards'?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ]
+    ],
+    "family": "MML-217",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"34\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "34",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.356
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-230",
+    "question": "Who is the commanding officer in the first figure on the second page?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "Capt. John W. Sanders",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        12
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "family": "MML-230",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"Capt. Buhari Oyofo\", \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "Capt. Buhari Oyofo",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "seconds": 11.361
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-231",
+    "question": "Who is the commanding officer at the last page?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        12
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "family": "MML-231",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"John W. Sanders III, CAPT, MC, USN\", \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "John W. Sanders III, CAPT, MC, USN",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "seconds": 11.738
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-232",
+    "question": "Who Visited the U.S. Naval Medical Research centre on November 29, 2012 in the document?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ]
+    ],
+    "gold_answer": "Tim Ziemer",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        4
+      ]
+    ],
+    "family": "MML-232",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"Rear Adm. (Ret.) Tim Ziemer\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "Rear Adm. (Ret.) Tim Ziemer",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ]
+    ],
+    "seconds": 12.053
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-233",
+    "question": "Who Visited the U.S. Naval Medical Research centre on November 29, 2020?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ]
+    ],
+    "family": "MML-233",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"Rear Adm. (Ret.) Tim Ziemer\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "Rear Adm. (Ret.) Tim Ziemer",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 11.588
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-234",
+    "question": "With whom did the NAMRU-3 team visit Monrovia, Liberia, in November 2012? Enumerate their names within a list.",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "gold_answer": "['Walter Gwenigale', 'Fatorma Bolay', 'Vernon Graham']",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ]
+    ],
+    "family": "MML-234",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": [\"Dr. Walter Gwenigale\", \"Dr. Fatorma Bolay\", \"U.S. Marine Col. Vernon Graham\"], \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "['Dr. Walter Gwenigale', 'Dr. Fatorma Bolay', 'U.S. Marine Col. Vernon Graham']",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "seconds": 12.955
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-235",
+    "question": "Among all the pictures, how many of them contain only one person?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        4
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        5
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        15
+      ]
+    ],
+    "gold_answer": "6",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        16
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        3
+      ]
+    ],
+    "family": "MML-235",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"0\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "0",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.354
+  },
+  {
+    "system": "adaptive",
+    "id": "MML-236",
+    "question": "Among all the pictures, in which page the picture contains the most number of people? Give me the page no. as an integer.",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        9
+      ]
+    ],
+    "gold_answer": "9",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        16
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        6
+      ]
+    ],
+    "family": "MML-236",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": 6, \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "6",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        6
+      ]
+    ],
+    "seconds": 10.505
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-206",
+    "question": "Among the adults conducted the survey on April 25 - May 1 2018, how many adults rated Trump's government ethical standards as poor? ",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        3
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "gold_answer": "541",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        8
+      ]
+    ],
+    "family": "MML-206",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"36\", \"status\": \"SUPPORTED\", \"evidence_images\": [1, 2]}",
+    "answer": "36",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        8
+      ]
+    ],
+    "seconds": 10.831
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-207",
+    "question": "Among the adults conducted the survey on April 25 - May 1 2022, how many adults rated Trump's government ethical standards as poor? ",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        8
+      ]
+    ],
+    "family": "MML-207",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"36%\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "36%",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.55
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-208",
+    "question": "According to the survey on April 25 - May 1, 2018, what are the domains with the highest percentage that adults are very confident and not at all confident of Donald Trump's govenment? Please write the answer in the list format and with alphabetical order, e.g., [\"A\",\"B\"]",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ]
+    ],
+    "gold_answer": "['Make good decisions about economic policy ', 'Make wise decisions about immigration policy ']",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        6
+      ]
+    ],
+    "family": "MML-208",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": [\"Make good decisions about economic policy\", \"Negotiate favorable trade agreements with other countries\"], \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "['Make good decisions about economic policy', 'Negotiate favorable trade agreements with other countries']",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ]
+    ],
+    "seconds": 10.975
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-209",
+    "question": "According to the survey on April 25 - May 1, 2018, what are the domains with the highest percentage that adults are very confident and not at all confident of  Joe Biden's govenment? Please write the answer in the list format and with alphabetical order, e.g., [\"A\",\"B\"]",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        5
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        6
+      ]
+    ],
+    "family": "MML-209",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": null, \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 9.346
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-210",
+    "question": "What percentage of the party that holds the highest total percentage of good policy ideas and high ethical standards reported that they followed the news about congressional elections in their state very closely in the survey of U.S. adults conducted from April 25 to May 1, 2018?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "gold_answer": "21%",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "family": "MML-210",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"19\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "19",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ]
+    ],
+    "seconds": 10.545
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-211",
+    "question": "What percentage of the party that holds the highest total percentage of good policy ideas and high ethical standards reported that they followed the news about congressional elections in their state very closely in the survey of U.S. adults conducted from April 25 to May 1, 2022?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        13
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "family": "MML-211",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"19\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "19",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.438
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-212",
+    "question": "What is the percentage of registered voters who support or lean toward the candidate from the party with the higher total percentage of good policy ideas and high ethical standards and closely follow congressional elections in their district in the survey of U.S. adults conducted April 25 - May 1, 2018?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        11
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ]
+    ],
+    "gold_answer": "92%",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "family": "MML-212",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"48\", \"status\": \"SUPPORTED\", \"evidence_images\": [1, 2]}",
+    "answer": "48",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "seconds": 10.914
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-213",
+    "question": "What is the percentage of registered voters who support or lean toward the candidate from the party with the higher total percentage of good policy ideas and high ethical standards and closely follow congressional elections in their district in the survey of Chinese adults conducted April 25 - May 1, 2018?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        14
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "family": "MML-213",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"48\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "48",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.431
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-214",
+    "question": "What is the percentage gap between the youngest age group and the oldest age group that strongly disapproves of the way the president, who started his job in 2018, was handling his job in the survey of U.S. adults conducted April 25-May 1, 2018? Please write the answer in float format",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        8
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "gold_answer": "7.0",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        7
+      ]
+    ],
+    "family": "MML-214",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": 16.0, \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "16.0",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "seconds": 10.705
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-215",
+    "question": "What is the percentage gap between the youngest age group and the oldest age group that strongly disapproves of the way the president, who started his job in 2018, was handling his job in the survey of Chinese adults conducted April 25-May 1, 2018?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        7
+      ]
+    ],
+    "family": "MML-215",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"16\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "16",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "05-03-18-political-release.pdf",
+        10
+      ]
+    ],
+    "seconds": 10.527
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-216",
+    "question": "How many Demoncratic people in the survey of U.S. adults conducted April 25- May 1, 2019 said neither the Republican Party nor the Democratic Party  has ‘high ethical standards'?",
+    "gold": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        17
+      ]
+    ],
+    "gold_answer": "128",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "family": "MML-216",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"18%\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "18%",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.427
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-217",
+    "question": "How many non-partisan people in the survey  of U.S. adults conducted April 25- May 1, 2019 said neither the Republican Party nor the Democratic Party  has ‘high ethical standards'?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        12
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        4
+      ]
+    ],
+    "family": "MML-217",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"34\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "34",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 10.497
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-230",
+    "question": "Who is the commanding officer in the first figure on the second page?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "gold_answer": "Capt. John W. Sanders",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        12
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "family": "MML-230",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"John W. Sanders III\", \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "John W. Sanders III",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "seconds": 10.923
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-231",
+    "question": "Who is the commanding officer at the last page?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        12
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "family": "MML-231",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"John W. Sanders III, CAPT, MC, USN\", \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "John W. Sanders III, CAPT, MC, USN",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ]
+    ],
+    "seconds": 11.738
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-232",
+    "question": "Who Visited the U.S. Naval Medical Research centre on November 29, 2012 in the document?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ]
+    ],
+    "gold_answer": "Tim Ziemer",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        4
+      ]
+    ],
+    "family": "MML-232",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"Rear Adm. (Ret.) Tim Ziemer\", \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "Rear Adm. (Ret.) Tim Ziemer",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ]
+    ],
+    "seconds": 12.053
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-233",
+    "question": "Who Visited the U.S. Naval Medical Research centre on November 29, 2020?",
+    "gold": [],
+    "gold_answer": "Not answerable",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        1
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ]
+    ],
+    "family": "MML-233",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": \"Rear Adm. (Ret.) Tim Ziemer\", \"status\": \"NOT_FOUND\", \"evidence_images\": []}",
+    "answer": "Rear Adm. (Ret.) Tim Ziemer",
+    "status": "NOT_FOUND",
+    "citations": [],
+    "seconds": 11.588
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-234",
+    "question": "With whom did the NAMRU-3 team visit Monrovia, Liberia, in November 2012? Enumerate their names within a list.",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "gold_answer": "['Walter Gwenigale', 'Fatorma Bolay', 'Vernon Graham']",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ]
+    ],
+    "family": "MML-234",
+    "dedup_cache_hit": true,
+    "raw": "{\"answer\": [\"Dr. Walter Gwenigale\", \"Dr. Fatorma Bolay\", \"U.S. Marine Col. Vernon Graham\"], \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "['Dr. Walter Gwenigale', 'Dr. Fatorma Bolay', 'U.S. Marine Col. Vernon Graham']",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        7
+      ]
+    ],
+    "seconds": 12.955
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-235",
+    "question": "Among all the pictures, how many of them contain only one person?",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        2
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        4
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        5
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        14
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        15
+      ]
+    ],
+    "gold_answer": "6",
+    "retrieved": [
+      [
+        "05-03-18-political-release.pdf",
+        16
+      ],
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        5
+      ]
+    ],
+    "family": "MML-235",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": \"1\", \"status\": \"SUPPORTED\", \"evidence_images\": [2]}",
+    "answer": "1",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        5
+      ]
+    ],
+    "seconds": 10.519
+  },
+  {
+    "system": "compressed512",
+    "id": "MML-236",
+    "question": "Among all the pictures, in which page the picture contains the most number of people? Give me the page no. as an integer.",
+    "gold": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        9
+      ]
+    ],
+    "gold_answer": "9",
+    "retrieved": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        16
+      ],
+      [
+        "05-03-18-political-release.pdf",
+        7
+      ]
+    ],
+    "family": "MML-236",
+    "dedup_cache_hit": false,
+    "raw": "{\"answer\": 16, \"status\": \"SUPPORTED\", \"evidence_images\": [1]}",
+    "answer": "16",
+    "status": "SUPPORTED",
+    "citations": [
+      [
+        "0b85477387a9d0cc33fca0f4becaa0e5.pdf",
+        16
+      ]
+    ],
+    "seconds": 10.504
+  }
+]

@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "BCR-HC-01-en",
+    "family_id": "BCR-HC-01",
+    "category": "headerless_continuation",
+    "split": "dev",
+    "question": "In the Appendix of consolidated circulars, which paragraph number corresponds to serial no. 13 (Guidelines for Rehabilitation of Sick Micro and Small Enterprises)?",
+    "answer": "4.6",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 lists circular row 13 without column headers; page 14 defines the Paragraph No. column header.",
+    "sources": "['headerless_continuation']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-HC-01-ta",
+    "family_id": "BCR-HC-01",
+    "category": "headerless_continuation",
+    "split": "dev",
+    "question": "ஒருங்கிணைக்கப்பட்ட சுற்றறிக்கைகளின் பின்னிணைப்பில், வரிசை எண் 13 (நலிவடைந்த குறு மற்றும் சிறு நிறுவனங்களின் மறுவாழ்வு வழிகாட்டுதல்கள்) எந்தப் பத்தி எண்ணுடன் தொடர்புடையது?",
+    "answer": "4.6",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 lists circular row 13 without column headers; page 14 defines the Paragraph No. column header.",
+    "sources": "['headerless_continuation']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-HC-02-en",
+    "family_id": "BCR-HC-02",
+    "category": "headerless_continuation",
+    "split": "dev",
+    "question": "In the Appendix of consolidated circulars, what is the Date of circular serial no. 13 on Rehabilitation of Sick Micro and Small Enterprises?",
+    "answer": "November 1, 2012",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 has the row for circular 13 without headers; page 14 defines the Date column.",
+    "sources": "['headerless_continuation']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-HC-02-ta",
+    "family_id": "BCR-HC-02",
+    "category": "headerless_continuation",
+    "split": "dev",
+    "question": "ஒருங்கிணைக்கப்பட்ட சுற்றறிக்கைகளின் பின்னிணைப்பில், நலிவடைந்த குறு மற்றும் சிறு நிறுவனங்களின் மறுவாழ்வு குறித்த சுற்றறிக்கை எண் 13-இன் தேதி என்ன?",
+    "answer": "November 1, 2012",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 has the row for circular 13 without headers; page 14 defines the Date column.",
+    "sources": "['headerless_continuation']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-HC-03-en",
+    "family_id": "BCR-HC-03",
+    "category": "headerless_continuation",
+    "split": "test",
+    "question": "In the Appendix of consolidated circulars, which paragraph number corresponds to serial no. 14 on Financial Literacy and consultancy support?",
+    "answer": "5.4",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 lists row 14 without column headers; page 14 defines the Paragraph No. column.",
+    "sources": "['headerless_continuation']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-HC-03-ta",
+    "family_id": "BCR-HC-03",
+    "category": "headerless_continuation",
+    "split": "test",
+    "question": "பின்னிணைப்பில், நிதி எழுத்தறிவு மற்றும் ஆலோசனை ஆதரவு குறித்த வரிசை எண் 14-இன் பத்தி எண் என்ன?",
+    "answer": "5.4",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 lists row 14 without column headers; page 14 defines the Paragraph No. column.",
+    "sources": "['headerless_continuation']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-HC-04-en",
+    "family_id": "BCR-HC-04",
+    "category": "headerless_continuation",
+    "split": "test",
+    "question": "In the Appendix of consolidated circulars, what is the Date of circular serial no. 15 on Issue of Acknowledgement of Loan Applications to MSME borrowers?",
+    "answer": "January 4, 2012",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 lists row 15 without column headers; page 14 defines the Date column.",
+    "sources": "['headerless_continuation']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-HC-04-ta",
+    "family_id": "BCR-HC-04",
+    "category": "headerless_continuation",
+    "split": "test",
+    "question": "பின்னிணைப்பில், MSME கடன் விண்ணப்பங்களுக்கு ஒப்புகை ரசீது வழங்குவது குறித்த சுற்றறிக்கை எண் 15-இன் தேதி என்ன?",
+    "answer": "January 4, 2012",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 lists row 15 without column headers; page 14 defines the Date column.",
+    "sources": "['headerless_continuation']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-HC-05-en",
+    "family_id": "BCR-HC-05",
+    "category": "headerless_continuation",
+    "split": "test",
+    "question": "In the Appendix of consolidated circulars, which paragraph number corresponds to serial no. 15 on Issue of Acknowledgement of Loan Applications to MSME borrowers?",
+    "answer": "4.7",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 lists row 15 without headers; page 14 defines the Paragraph No. column.",
+    "sources": "['headerless_continuation']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-HC-05-ta",
+    "family_id": "BCR-HC-05",
+    "category": "headerless_continuation",
+    "split": "test",
+    "question": "பின்னிணைப்பில், MSME கடன் விண்ணப்ப ஒப்புகை குறித்த வரிசை எண் 15-இன் பத்தி எண் என்ன?",
+    "answer": "4.7",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 lists row 15 without headers; page 14 defines the Paragraph No. column.",
+    "sources": "['headerless_continuation']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-HC-06-en",
+    "family_id": "BCR-HC-06",
+    "category": "headerless_continuation",
+    "split": "test",
+    "question": "In the Appendix of consolidated circulars, which paragraph numbers correspond to serial no. 16 (Recommendations of the Prime Minister's High Level Task Force on MSMEs)?",
+    "answer": "3.2, 6.4",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 lists row 16 without headers; page 14 defines the Paragraph No. column.",
+    "sources": "['headerless_continuation']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-HC-06-ta",
+    "family_id": "BCR-HC-06",
+    "category": "headerless_continuation",
+    "split": "test",
+    "question": "பின்னிணைப்பில், பிரதமரின் உயர்மட்ட MSME பணிக்குழுவின் பரிந்துரைகள் (வரிசை எண் 16) எந்தப் பத்தி எண்களுடன் தொடர்புடையது?",
+    "answer": "3.2, 6.4",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 lists row 16 without headers; page 14 defines the Paragraph No. column.",
+    "sources": "['headerless_continuation']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-HC-07-en",
+    "family_id": "BCR-HC-07",
+    "category": "headerless_continuation",
+    "split": "test",
+    "question": "In the Appendix of consolidated circulars, what is the Date of circular serial no. 16 on the Prime Minister's High Level Task Force on MSMEs?",
+    "answer": "June 29, 2010",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 lists row 16 without headers; page 14 defines the Date column.",
+    "sources": "['headerless_continuation']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-HC-07-ta",
+    "family_id": "BCR-HC-07",
+    "category": "headerless_continuation",
+    "split": "test",
+    "question": "பின்னிணைப்பில், பிரதமரின் உயர்மட்ட MSME பணிக்குழு குறித்த சுற்றறிக்கை எண் 16-இன் தேதி என்ன?",
+    "answer": "June 29, 2010",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 lists row 16 without headers; page 14 defines the Date column.",
+    "sources": "['headerless_continuation']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-HC-08-en",
+    "family_id": "BCR-HC-08",
+    "category": "headerless_continuation",
+    "split": "test",
+    "question": "In the Appendix of consolidated circulars, what is the Date of circular serial no. 17 on the Working Group to Review the Credit Guarantee Scheme?",
+    "answer": "May 6, 2010",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 lists row 17 without headers; page 14 defines the Date column.",
+    "sources": "['headerless_continuation']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-HC-08-ta",
+    "family_id": "BCR-HC-08",
+    "category": "headerless_continuation",
+    "split": "test",
+    "question": "பின்னிணைப்பில், கடன் உத்தரவாதத் திட்டத்தை மதிப்பாய்வு செய்யும் பணிக்குழு குறித்த சுற்றறிக்கை எண் 17-இன் தேதி என்ன?",
+    "answer": "May 6, 2010",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        14
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        15
+      ]
+    ],
+    "why_both_pages_required": "Page 15 lists row 17 without headers; page 14 defines the Date column.",
+    "sources": "['headerless_continuation']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-XR-01-en",
+    "family_id": "BCR-XR-01",
+    "category": "cross_reference",
+    "split": "dev",
+    "question": "How many focus areas are listed in the referenced Annexure A for the Building Rural Prosperity and Resilience programme announced in the 2025-26 Budget Speech?",
+    "answer": "4",
+    "required_evidence": [
+      [
+        "budget_speech_2025_26.pdf",
+        7
+      ],
+      [
+        "budget_speech_2025_26.pdf",
+        33
+      ]
+    ],
+    "why_both_pages_required": "Page 7 announces the Rural Prosperity programme and points to Annexure A; page 33 enumerates the 4 focus areas.",
+    "sources": "['cross_reference']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-XR-01-ta",
+    "family_id": "BCR-XR-01",
+    "category": "cross_reference",
+    "split": "dev",
+    "question": "2025-26 பட்ஜெட் உரையில் அறிவிக்கப்பட்ட கிராமப்புற வளம் மற்றும் மீள்தன்மை திட்டத்திற்காகக் குறிப்பிடப்பட்டுள்ள இணைப்பு A-இல் எத்தனை முக்கிய கவனம் செலுத்தும் பகுதிகள் பட்டியலிடப்பட்டுள்ளன?",
+    "answer": "4",
+    "required_evidence": [
+      [
+        "budget_speech_2025_26.pdf",
+        7
+      ],
+      [
+        "budget_speech_2025_26.pdf",
+        33
+      ]
+    ],
+    "why_both_pages_required": "Page 7 announces the Rural Prosperity programme and points to Annexure A; page 33 enumerates the 4 focus areas.",
+    "sources": "['cross_reference']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-XR-02-en",
+    "family_id": "BCR-XR-02",
+    "category": "cross_reference",
+    "split": "dev",
+    "question": "How many areas of emphasis are specified in the referenced Annexure B for the 6-year Mission for Aatmanirbharta in Pulses?",
+    "answer": "5",
+    "required_evidence": [
+      [
+        "budget_speech_2025_26.pdf",
+        8
+      ],
+      [
+        "budget_speech_2025_26.pdf",
+        33
+      ]
+    ],
+    "why_both_pages_required": "Page 8 introduces the 6-year Mission for Aatmanirbharta in Pulses and points to Annexure B; page 33 lists its 5 emphasis areas.",
+    "sources": "['cross_reference']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-XR-02-ta",
+    "family_id": "BCR-XR-02",
+    "category": "cross_reference",
+    "split": "dev",
+    "question": "பருப்பு வகைகளில் தற்சார்புக்கான 6 ஆண்டு இயக்கத்திற்காகக் குறிப்பிடப்பட்டுள்ள இணைப்பு B-இல் எத்தனை முக்கியத்துவப் பகுதிகள் குறிப்பிடப்பட்டுள்ளன?",
+    "answer": "5",
+    "required_evidence": [
+      [
+        "budget_speech_2025_26.pdf",
+        8
+      ],
+      [
+        "budget_speech_2025_26.pdf",
+        33
+      ]
+    ],
+    "why_both_pages_required": "Page 8 introduces the 6-year Mission for Aatmanirbharta in Pulses and points to Annexure B; page 33 lists its 5 emphasis areas.",
+    "sources": "['cross_reference']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-XR-03-en",
+    "family_id": "BCR-XR-03",
+    "category": "cross_reference",
+    "split": "test",
+    "question": "How many expanded services are listed in the referenced Annexure C for India Post as a Catalyst for the Rural Economy?",
+    "answer": "6",
+    "required_evidence": [
+      [
+        "budget_speech_2025_26.pdf",
+        9
+      ],
+      [
+        "budget_speech_2025_26.pdf",
+        34
+      ]
+    ],
+    "why_both_pages_required": "Page 9 points to Annexure C for India Post's rural economy role; page 34 lists the 6 expanded services.",
+    "sources": "['cross_reference']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-XR-03-ta",
+    "family_id": "BCR-XR-03",
+    "category": "cross_reference",
+    "split": "test",
+    "question": "கிராமப்புறப் பொருளாதாரத்தின் ஊக்கியாக இந்தியா போஸ்ட் குறித்த இணைப்பு C-இல் எத்தனை விரிவாக்கப்பட்ட சேவைகள் பட்டியலிடப்பட்டுள்ளன?",
+    "answer": "6",
+    "required_evidence": [
+      [
+        "budget_speech_2025_26.pdf",
+        9
+      ],
+      [
+        "budget_speech_2025_26.pdf",
+        34
+      ]
+    ],
+    "why_both_pages_required": "Page 9 points to Annexure C for India Post's rural economy role; page 34 lists the 6 expanded services.",
+    "sources": "['cross_reference']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-XR-04-en",
+    "family_id": "BCR-XR-04",
+    "category": "cross_reference",
+    "split": "test",
+    "question": "According to paragraph 37 and its referenced Annexure E, how many focus areas are included in the National Manufacturing Mission's mandate?",
+    "answer": "5",
+    "required_evidence": [
+      [
+        "budget_speech_2025_26.pdf",
+        12
+      ],
+      [
+        "budget_speech_2025_26.pdf",
+        34
+      ]
+    ],
+    "why_both_pages_required": "Paragraph 37 on page 12 introduces the National Manufacturing Mission and states 'Details are in Annexure E'; page 34 lists its 5 focus areas.",
+    "sources": "['cross_reference']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-XR-04-ta",
+    "family_id": "BCR-XR-04",
+    "category": "cross_reference",
+    "split": "test",
+    "question": "பத்தி 37 மற்றும் அதில் குறிப்பிடப்பட்டுள்ள இணைப்பு E-இன் படி, தேசிய உற்பத்தி இயக்கத்தின் ஆணையில் எத்தனை கவனம் செலுத்தும் பகுதிகள் உள்ளன?",
+    "answer": "5",
+    "required_evidence": [
+      [
+        "budget_speech_2025_26.pdf",
+        12
+      ],
+      [
+        "budget_speech_2025_26.pdf",
+        34
+      ]
+    ],
+    "why_both_pages_required": "Paragraph 37 on page 12 introduces the National Manufacturing Mission and states 'Details are in Annexure E'; page 34 lists its 5 focus areas.",
+    "sources": "['cross_reference']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-XR-05-en",
+    "family_id": "BCR-XR-05",
+    "category": "cross_reference",
+    "split": "test",
+    "question": "For the National Manufacturing Mission announced in paragraph 37, what is the first focus area listed in its referenced Annexure E?",
+    "answer": "ease and cost of doing business",
+    "required_evidence": [
+      [
+        "budget_speech_2025_26.pdf",
+        12
+      ],
+      [
+        "budget_speech_2025_26.pdf",
+        34
+      ]
+    ],
+    "why_both_pages_required": "Page 12 points to Annexure E for National Manufacturing Mission details; page 34 specifies the first focus area.",
+    "sources": "['cross_reference']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-XR-05-ta",
+    "family_id": "BCR-XR-05",
+    "category": "cross_reference",
+    "split": "test",
+    "question": "பத்தி 37-இல் அறிவிக்கப்பட்ட தேசிய உற்பத்தி இயக்கத்தின் இணைப்பு E-இல் பட்டியலிடப்பட்டுள்ள முதல் கவனம் செலுத்தும் பகுதி என்ன?",
+    "answer": "ease and cost of doing business",
+    "required_evidence": [
+      [
+        "budget_speech_2025_26.pdf",
+        12
+      ],
+      [
+        "budget_speech_2025_26.pdf",
+        34
+      ]
+    ],
+    "why_both_pages_required": "Page 12 points to Annexure E for National Manufacturing Mission details; page 34 specifies the first focus area.",
+    "sources": "['cross_reference']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-XR-06-en",
+    "family_id": "BCR-XR-06",
+    "category": "cross_reference",
+    "split": "test",
+    "question": "For the 6-year Mission for Aatmanirbharta in Pulses, what is the second area of emphasis listed in its referenced Annexure B?",
+    "answer": "enhancing protein content",
+    "required_evidence": [
+      [
+        "budget_speech_2025_26.pdf",
+        8
+      ],
+      [
+        "budget_speech_2025_26.pdf",
+        33
+      ]
+    ],
+    "why_both_pages_required": "Page 8 introduces the pulses mission and points to Annexure B; page 33 specifies emphasis item 2.",
+    "sources": "['cross_reference']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-XR-06-ta",
+    "family_id": "BCR-XR-06",
+    "category": "cross_reference",
+    "split": "test",
+    "question": "பருப்பு வகைகளில் தற்சார்புக்கான 6 ஆண்டு இயக்கத்தின் இணைப்பு B-இல் குறிப்பிடப்பட்டுள்ள இரண்டாவது முக்கியத்துவப் பகுதி என்ன?",
+    "answer": "enhancing protein content",
+    "required_evidence": [
+      [
+        "budget_speech_2025_26.pdf",
+        8
+      ],
+      [
+        "budget_speech_2025_26.pdf",
+        33
+      ]
+    ],
+    "why_both_pages_required": "Page 8 introduces the pulses mission and points to Annexure B; page 33 specifies emphasis item 2.",
+    "sources": "['cross_reference']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-XR-07-en",
+    "family_id": "BCR-XR-07",
+    "category": "cross_reference",
+    "split": "dev",
+    "question": "For the quarterly MSME loan application disposal display mandated on page 7, what amount unit is prescribed in the referenced Annex I format?",
+    "answer": "₹ Crore",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        7
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        12
+      ]
+    ],
+    "why_both_pages_required": "Page 7 requires quarterly website display in the format specified in (Annex I); page 12 gives the Annex I reporting unit (Amount in ₹ Crore).",
+    "sources": "['cross_reference']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-XR-07-ta",
+    "family_id": "BCR-XR-07",
+    "category": "cross_reference",
+    "split": "dev",
+    "question": "பக்கம் 7-இல் கட்டாயப்படுத்தப்பட்டுள்ள காலாண்டு MSME கடன் விண்ணப்பத் தீர்வு அறிக்கைக்காக, குறிப்பிடப்பட்டுள்ள இணைப்பு I (Annex I) வடிவத்தில் எந்தத் தொகை அலகு குறிப்பிடப்பட்டுள்ளது?",
+    "answer": "₹ Crore",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        7
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        12
+      ]
+    ],
+    "why_both_pages_required": "Page 7 requires quarterly website display in the format specified in (Annex I); page 12 gives the Annex I reporting unit (Amount in ₹ Crore).",
+    "sources": "['cross_reference']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-XR-08-en",
+    "family_id": "BCR-XR-08",
+    "category": "cross_reference",
+    "split": "test",
+    "question": "For MSME cluster credit reporting referenced under Section 5.5 (Cluster Approach), how many numbered columns are in the Annex II table?",
+    "answer": "8",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        9
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        13
+      ]
+    ],
+    "why_both_pages_required": "Section 5.5 on page 9 references Annex II for MSME cluster credit data; page 13 displays the 8 numbered columns.",
+    "sources": "['cross_reference']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-XR-08-ta",
+    "family_id": "BCR-XR-08",
+    "category": "cross_reference",
+    "split": "test",
+    "question": "பிரிவு 5.5 (தொகுப்பு அணுகுமுறை) கீழ் குறிப்பிடப்பட்டுள்ள MSME தொகுப்பு கடன் அறிக்கைக்கான இணைப்பு II (Annex II) அட்டவணையில் எத்தனை எண்ணிடப்பட்ட நெடுவரிசைகள் உள்ளன?",
+    "answer": "8",
+    "required_evidence": [
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        9
+      ],
+      [
+        "rbi_msme_master_direction_2026.pdf",
+        13
+      ]
+    ],
+    "why_both_pages_required": "Section 5.5 on page 9 references Annex II for MSME cluster credit data; page 13 displays the 8 numbered columns.",
+    "sources": "['cross_reference']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-SP-01-en",
+    "family_id": "BCR-SP-01",
+    "category": "single_page_control",
+    "split": "dev",
+    "question": "What is the Revised Estimate (RE) 2025-26 for Food Subsidy in Statement 2A (in INR crore)?",
+    "answer": "228154",
+    "required_evidence": [
+      [
+        "budget_stat2a.pdf",
+        1
+      ]
+    ],
+    "why_both_pages_required": "Single-page BE vs RE control in Statement 2A.",
+    "sources": "['single_page_control']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-SP-01-ta",
+    "family_id": "BCR-SP-01",
+    "category": "single_page_control",
+    "split": "dev",
+    "question": "அறிக்கை 2A-இல் 2025-26 திருத்தப்பட்ட மதிப்பீட்டில் (RE) உணவு மானியம் எத்தனை கோடி ரூபாய்?",
+    "answer": "228154",
+    "required_evidence": [
+      [
+        "budget_stat2a.pdf",
+        1
+      ]
+    ],
+    "why_both_pages_required": "Single-page BE vs RE control in Statement 2A.",
+    "sources": "['single_page_control']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-SP-02-en",
+    "family_id": "BCR-SP-02",
+    "category": "single_page_control",
+    "split": "dev",
+    "question": "What is the Budget Estimate (BE) 2025-26 for Food Subsidy in Statement 2A (in INR crore)?",
+    "answer": "203420",
+    "required_evidence": [
+      [
+        "budget_stat2a.pdf",
+        1
+      ]
+    ],
+    "why_both_pages_required": "Single-page BE vs RE control in Statement 2A.",
+    "sources": "['single_page_control']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-SP-02-ta",
+    "family_id": "BCR-SP-02",
+    "category": "single_page_control",
+    "split": "dev",
+    "question": "அறிக்கை 2A-இல் 2025-26 வரவு-செலவு மதிப்பீட்டில் (BE) உணவு மானியம் எத்தனை கோடி ரூபாய்?",
+    "answer": "203420",
+    "required_evidence": [
+      [
+        "budget_stat2a.pdf",
+        1
+      ]
+    ],
+    "why_both_pages_required": "Single-page BE vs RE control in Statement 2A.",
+    "sources": "['single_page_control']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-SP-03-en",
+    "family_id": "BCR-SP-03",
+    "category": "single_page_control",
+    "split": "test",
+    "question": "What is the RE 2025-26 expenditure for Water Supply and Sanitation in Statement 2A (in INR crore)?",
+    "answer": "17000",
+    "required_evidence": [
+      [
+        "budget_stat2a.pdf",
+        1
+      ]
+    ],
+    "why_both_pages_required": "Single-page financial precision control in Statement 2A.",
+    "sources": "['single_page_control']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-SP-03-ta",
+    "family_id": "BCR-SP-03",
+    "category": "single_page_control",
+    "split": "test",
+    "question": "அறிக்கை 2A-இல் குடிநீர் வழங்கல் மற்றும் சுகாதாரத்திற்கான 2025-26 RE செலவினம் எத்தனை கோடி ரூபாய்?",
+    "answer": "17000",
+    "required_evidence": [
+      [
+        "budget_stat2a.pdf",
+        1
+      ]
+    ],
+    "why_both_pages_required": "Single-page financial precision control in Statement 2A.",
+    "sources": "['single_page_control']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-SP-04-en",
+    "family_id": "BCR-SP-04",
+    "category": "single_page_control",
+    "split": "test",
+    "question": "What is the BE 2026-27 allocation for Interest Payment and Servicing of Debt in Statement 2B (in INR crore)?",
+    "answer": "1399972",
+    "required_evidence": [
+      [
+        "budget_stat2b.pdf",
+        1
+      ]
+    ],
+    "why_both_pages_required": "Single-page financial precision control in Statement 2B.",
+    "sources": "['single_page_control']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-SP-04-ta",
+    "family_id": "BCR-SP-04",
+    "category": "single_page_control",
+    "split": "test",
+    "question": "அறிக்கை 2B-இல் வட்டி செலுத்துதல் மற்றும் கடன் பராமரிப்பிற்கான 2026-27 BE ஒதுக்கீடு எத்தனை கோடி ரூபாய்?",
+    "answer": "1399972",
+    "required_evidence": [
+      [
+        "budget_stat2b.pdf",
+        1
+      ]
+    ],
+    "why_both_pages_required": "Single-page financial precision control in Statement 2B.",
+    "sources": "['single_page_control']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-SP-05-en",
+    "family_id": "BCR-SP-05",
+    "category": "single_page_control",
+    "split": "test",
+    "question": "How many corporate income-tax returns were received electronically up to 30th November 2025 for FY 2023-24 in Receipt Budget Annexure-7?",
+    "answer": "11,31,290",
+    "required_evidence": [
+      [
+        "receipt_budget_annex7_2026.pdf",
+        3
+      ]
+    ],
+    "why_both_pages_required": "Single-page prose lookup control in Receipt Budget Annexure-7.",
+    "sources": "['single_page_control']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-SP-05-ta",
+    "family_id": "BCR-SP-05",
+    "category": "single_page_control",
+    "split": "test",
+    "question": "வரவு பட்ஜெட் இணைப்பு-7-இன் படி, 2023-24 நிதியாண்டிற்கு 30 நவம்பர் 2025 வரை எத்தனை நிறுவன வருமான வரி கணக்குகள் மின்னணு முறையில் பெறப்பட்டன?",
+    "answer": "11,31,290",
+    "required_evidence": [
+      [
+        "receipt_budget_annex7_2026.pdf",
+        3
+      ]
+    ],
+    "why_both_pages_required": "Single-page prose lookup control in Receipt Budget Annexure-7.",
+    "sources": "['single_page_control']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-SP-06-en",
+    "family_id": "BCR-SP-06",
+    "category": "single_page_control",
+    "split": "test",
+    "question": "What is the BE 2026-27 Total allocation for Pradhan Mantri Jan Vikas Karyakaram in Statement 4A (in INR crore)?",
+    "answer": "2000.00",
+    "required_evidence": [
+      [
+        "budget_stat4a.pdf",
+        5
+      ]
+    ],
+    "why_both_pages_required": "Single-page scheme lookup control in Statement 4A page 5.",
+    "sources": "['single_page_control']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-SP-06-ta",
+    "family_id": "BCR-SP-06",
+    "category": "single_page_control",
+    "split": "test",
+    "question": "அறிக்கை 4A-இல் பிரதம மந்திரி ஜன் விகாஸ் காரியக்ரம் திட்டத்திற்கான 2026-27 BE மொத்த ஒதுக்கீடு எத்தனை கோடி ரூபாய்?",
+    "answer": "2000.00",
+    "required_evidence": [
+      [
+        "budget_stat4a.pdf",
+        5
+      ]
+    ],
+    "why_both_pages_required": "Single-page scheme lookup control in Statement 4A page 5.",
+    "sources": "['single_page_control']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-2S-01-en",
+    "family_id": "BCR-2S-01",
+    "category": "two_source_comparison",
+    "split": "dev",
+    "question": "What is the difference between Total Expenditure BE 2026-27 (Statement 2B) and Total Expenditure BE 2025-26 (Statement 2A) in INR crore?",
+    "answer": "281970",
+    "required_evidence": [
+      [
+        "budget_stat2a.pdf",
+        1
+      ],
+      [
+        "budget_stat2b.pdf",
+        1
+      ]
+    ],
+    "why_both_pages_required": "BE 2025-26 Total Expenditure (5065345) appears only in Statement 2A; BE 2026-27 (5347315) appears only in Statement 2B.",
+    "sources": "['two_source_comparison']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-2S-01-ta",
+    "family_id": "BCR-2S-01",
+    "category": "two_source_comparison",
+    "split": "dev",
+    "question": "மொத்தச் செலவினத்தின் 2026-27 BE (அறிக்கை 2B) மற்றும் 2025-26 BE (அறிக்கை 2A) ஆகியவற்றுக்கு இடையிலான வித்தியாசம் எத்தனை கோடி ரூபாய்?",
+    "answer": "281970",
+    "required_evidence": [
+      [
+        "budget_stat2a.pdf",
+        1
+      ],
+      [
+        "budget_stat2b.pdf",
+        1
+      ]
+    ],
+    "why_both_pages_required": "BE 2025-26 Total Expenditure (5065345) appears only in Statement 2A; BE 2026-27 (5347315) appears only in Statement 2B.",
+    "sources": "['two_source_comparison']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-2S-02-en",
+    "family_id": "BCR-2S-02",
+    "category": "two_source_comparison",
+    "split": "test",
+    "question": "Comparing Statement 2A and Statement 2B, did Total Expenditure increase or decrease from BE 2025-26 to BE 2026-27?",
+    "answer": "increase",
+    "required_evidence": [
+      [
+        "budget_stat2a.pdf",
+        1
+      ],
+      [
+        "budget_stat2b.pdf",
+        1
+      ]
+    ],
+    "why_both_pages_required": "Comparing BE 2025-26 (5065345 in 2A) against BE 2026-27 (5347315 in 2B) requires both documents.",
+    "sources": "['two_source_comparison']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-2S-02-ta",
+    "family_id": "BCR-2S-02",
+    "category": "two_source_comparison",
+    "split": "test",
+    "question": "அறிக்கை 2A மற்றும் அறிக்கை 2B-ஐ ஒப்பிடுகையில், 2025-26 BE-இலிருந்து 2026-27 BE-க்கு மொத்தச் செலவினம் அதிகரித்துள்ளதா அல்லது குறைந்துள்ளதா?",
+    "answer": "increase",
+    "required_evidence": [
+      [
+        "budget_stat2a.pdf",
+        1
+      ],
+      [
+        "budget_stat2b.pdf",
+        1
+      ]
+    ],
+    "why_both_pages_required": "Comparing BE 2025-26 (5065345 in 2A) against BE 2026-27 (5347315 in 2B) requires both documents.",
+    "sources": "['two_source_comparison']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-2S-03-en",
+    "family_id": "BCR-2S-03",
+    "category": "two_source_comparison",
+    "split": "test",
+    "question": "What is the increase in INR crore from Fertilizer Subsidy BE 2025-26 (Statement 2A) to Fertilizers BE 2026-27 (Statement 2B)?",
+    "answer": "2990",
+    "required_evidence": [
+      [
+        "budget_stat2a.pdf",
+        1
+      ],
+      [
+        "budget_stat2b.pdf",
+        1
+      ]
+    ],
+    "why_both_pages_required": "Fertilizer BE 2025-26 (167900) is only in Statement 2A; Fertilizer BE 2026-27 (170890) is only in Statement 2B.",
+    "sources": "['two_source_comparison']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-2S-03-ta",
+    "family_id": "BCR-2S-03",
+    "category": "two_source_comparison",
+    "split": "test",
+    "question": "அறிக்கை 2A-இல் உள்ள 2025-26 BE உர மானியத்திலிருந்து அறிக்கை 2B-இல் உள்ள 2026-27 BE உர மதிப்பீட்டிற்கு எத்தனை கோடி ரூபாய் உயர்வு உள்ளது?",
+    "answer": "2990",
+    "required_evidence": [
+      [
+        "budget_stat2a.pdf",
+        1
+      ],
+      [
+        "budget_stat2b.pdf",
+        1
+      ]
+    ],
+    "why_both_pages_required": "Fertilizer BE 2025-26 (167900) is only in Statement 2A; Fertilizer BE 2026-27 (170890) is only in Statement 2B.",
+    "sources": "['two_source_comparison']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-2S-04-en",
+    "family_id": "BCR-2S-04",
+    "category": "two_source_comparison",
+    "split": "test",
+    "question": "In Statement 4A, what is the combined BE 2026-27 Total allocation of Rashtriya Krishi Vikas Yojna (page 1) and Pradhan Mantri Jan Vikas Karyakaram (page 5) in INR crore?",
+    "answer": "10550.00",
+    "required_evidence": [
+      [
+        "budget_stat4a.pdf",
+        1
+      ],
+      [
+        "budget_stat4a.pdf",
+        5
+      ]
+    ],
+    "why_both_pages_required": "Rashtriya Krishi Vikas Yojna BE 2026-27 (8550.00) is on page 1; Pradhan Mantri Jan Vikas Karyakaram (2000.00) is on page 5.",
+    "sources": "['two_source_comparison']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-2S-04-ta",
+    "family_id": "BCR-2S-04",
+    "category": "two_source_comparison",
+    "split": "test",
+    "question": "அறிக்கை 4A-இல், ராஷ்டிரிய கிருஷி விகாஸ் யோஜனா (பக்கம் 1) மற்றும் பிரதம மந்திரி ஜன் விகாஸ் காரியக்ரம் (பக்கம் 5) ஆகியவற்றின் 2026-27 BE மொத்த ஒதுக்கீட்டின் கூட்டுத்தொகை எத்தனை கோடி ரூபாய்?",
+    "answer": "10550.00",
+    "required_evidence": [
+      [
+        "budget_stat4a.pdf",
+        1
+      ],
+      [
+        "budget_stat4a.pdf",
+        5
+      ]
+    ],
+    "why_both_pages_required": "Rashtriya Krishi Vikas Yojna BE 2026-27 (8550.00) is on page 1; Pradhan Mantri Jan Vikas Karyakaram (2000.00) is on page 5.",
+    "sources": "['two_source_comparison']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-UA-01-en",
+    "family_id": "BCR-UA-01",
+    "category": "unanswerable",
+    "split": "dev",
+    "question": "What is the Budget Estimate (BE) 2027-28 allocation for Food Subsidy in INR crore?",
+    "answer": "Not answerable",
+    "required_evidence": [],
+    "why_both_pages_required": "2027-28 estimates are not in the corpus.",
+    "sources": "['unanswerable']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-UA-01-ta",
+    "family_id": "BCR-UA-01",
+    "category": "unanswerable",
+    "split": "dev",
+    "question": "2027-28 வரவு-செலவு மதிப்பீட்டில் (BE) உணவு மானியத்திற்கான ஒதுக்கீடு எத்தனை கோடி ரூபாய்?",
+    "answer": "Not answerable",
+    "required_evidence": [],
+    "why_both_pages_required": "2027-28 estimates are not in the corpus.",
+    "sources": "['unanswerable']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-UA-02-en",
+    "family_id": "BCR-UA-02",
+    "category": "unanswerable",
+    "split": "test",
+    "question": "What is the Tamil Nadu state-wise allocation under Rashtriya Krishi Vikas Yojna for BE 2026-27?",
+    "answer": "Not answerable",
+    "required_evidence": [],
+    "why_both_pages_required": "State-wise breakups are absent from Statement 4A.",
+    "sources": "['unanswerable']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-UA-02-ta",
+    "family_id": "BCR-UA-02",
+    "category": "unanswerable",
+    "split": "test",
+    "question": "2026-27 BE-இல் ராஷ்டிரிய கிருஷி விகாஸ் யோஜனாவிற்கான தமிழ்நாடு மாநில அளவிலான ஒதுக்கீடு எவ்வளவு?",
+    "answer": "Not answerable",
+    "required_evidence": [],
+    "why_both_pages_required": "State-wise breakups are absent from Statement 4A.",
+    "sources": "['unanswerable']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-UA-03-en",
+    "family_id": "BCR-UA-03",
+    "category": "unanswerable",
+    "split": "test",
+    "question": "What interest rate ceiling is specified in Annexure F of the Union Budget Speech 2025-26?",
+    "answer": "Not answerable",
+    "required_evidence": [],
+    "why_both_pages_required": "Budget Speech 2025-26 only has Annexures A through E; Annexure F does not exist.",
+    "sources": "['unanswerable']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-UA-03-ta",
+    "family_id": "BCR-UA-03",
+    "category": "unanswerable",
+    "split": "test",
+    "question": "2025-26 மத்திய பட்ஜெட் உரையின் இணைப்பு F-இல் குறிப்பிடப்பட்டுள்ள வட்டி விகித உச்சவரம்பு என்ன?",
+    "answer": "Not answerable",
+    "required_evidence": [],
+    "why_both_pages_required": "Budget Speech 2025-26 only has Annexures A through E; Annexure F does not exist.",
+    "sources": "['unanswerable']",
+    "language": "ta"
+  },
+  {
+    "id": "BCR-UA-04-en",
+    "family_id": "BCR-UA-04",
+    "category": "unanswerable",
+    "split": "test",
+    "question": "How many MSME clusters in Chennai are reported in Annex II of the RBI MSME Master Direction?",
+    "answer": "Not answerable",
+    "required_evidence": [],
+    "why_both_pages_required": "RBI Annex II is an empty reporting format template, not filled cluster counts.",
+    "sources": "['unanswerable']",
+    "language": "en"
+  },
+  {
+    "id": "BCR-UA-04-ta",
+    "family_id": "BCR-UA-04",
+    "category": "unanswerable",
+    "split": "test",
+    "question": "RBI MSME முதன்மை வழிகாட்டுதலின் இணைப்பு II-இல் சென்னையில் எத்தனை MSME தொகுப்புகள் பதிவாகியுள்ளன?",
+    "answer": "Not answerable",
+    "required_evidence": [],
+    "why_both_pages_required": "RBI Annex II is an empty reporting format template, not filled cluster counts.",
+    "sources": "['unanswerable']",
+    "language": "ta"
+  }
+]

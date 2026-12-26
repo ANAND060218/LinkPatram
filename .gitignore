@@ -1,6 +1,16 @@
 .env
+.env.*
+.venv/
+*.log
+kaggle.json
+runs/
+runs_v4/
+dist/
 __pycache__/
 .pytest_cache/
 data/
 models/
 *.zip
+*.npz
+runs_v2_frozen/
+runs_v3/

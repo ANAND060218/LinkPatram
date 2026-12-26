@@ -1,0 +1,62 @@
+{
+  "adaptive": {
+    "queries": 60,
+    "answerable": 52,
+    "hit2": 0.9423,
+    "all_evidence2": 0.6923,
+    "exact_match": 0.6154,
+    "strict_numeric_match": 0.6154,
+    "abstention_f1": 0.6,
+    "errors": 0
+  },
+  "compressed512": {
+    "queries": 60,
+    "answerable": 52,
+    "hit2": 0.9423,
+    "all_evidence2": 0.6346,
+    "exact_match": 0.6154,
+    "strict_numeric_match": 0.6154,
+    "abstention_f1": 0.5455,
+    "errors": 0
+  },
+  "flat": {
+    "queries": 60,
+    "answerable": 52,
+    "hit2": 0.6923,
+    "all_evidence2": 0.3654,
+    "exact_match": 0.3269,
+    "strict_numeric_match": 0.3269,
+    "abstention_f1": 0.4118,
+    "errors": 0
+  },
+  "hybrid_flat": {
+    "queries": 60,
+    "answerable": 52,
+    "hit2": 0.9423,
+    "all_evidence2": 0.5769,
+    "exact_match": 0.5962,
+    "strict_numeric_match": 0.5962,
+    "abstention_f1": 0.5455,
+    "errors": 0
+  },
+  "hybrid_structural": {
+    "queries": 60,
+    "answerable": 52,
+    "hit2": 0.9423,
+    "all_evidence2": 0.6346,
+    "exact_match": 0.6346,
+    "strict_numeric_match": 0.6346,
+    "abstention_f1": 0.5714,
+    "errors": 0
+  },
+  "structural": {
+    "queries": 60,
+    "answerable": 52,
+    "hit2": 0.6923,
+    "all_evidence2": 0.3846,
+    "exact_match": 0.3462,
+    "strict_numeric_match": 0.3462,
+    "abstention_f1": 0.4242,
+    "errors": 0
+  }
+}

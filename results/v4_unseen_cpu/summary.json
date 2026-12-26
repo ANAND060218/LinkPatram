@@ -1,0 +1,30 @@
+{
+  "digital_pymupdf": {
+    "flat": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 0.9166666666666666
+    },
+    "structural": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 1.0,
+      "all_evidence2": 0.9166666666666666
+    }
+  },
+  "raster_pymupdf": {
+    "flat": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 0.4166666666666667,
+      "all_evidence2": 0.25
+    },
+    "structural": {
+      "queries": 14,
+      "answerable": 12,
+      "hit2": 0.4166666666666667,
+      "all_evidence2": 0.25
+    }
+  }
+}

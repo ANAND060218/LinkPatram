@@ -1,0 +1,116 @@
+{
+  "source_pages": "runs_v2_frozen\\bharatcrossref_patram\\pages.json",
+  "total_pages": 132,
+  "v3_inherited_pages": 0,
+  "v4_inherited_pages": 2,
+  "inheritance_events": [
+    {
+      "doc": "budget_speech_2025_26.pdf",
+      "page": 53,
+      "origin_page": 52,
+      "inherited_headers": [
+        "No",
+        "Section of the Act",
+        "Present TDS /TCS Threshold (Rs)",
+        "Proposed TDS /TC Threshold (Rs)"
+      ],
+      "origin_cols": 4,
+      "curr_raw_cols": 5,
+      "curr_effective_cols": 4,
+      "prev_last_row_num": 10,
+      "curr_first_row_num": 11,
+      "row_sequence_continuous": true,
+      "first_data_preview": "| 11. | 194J - Fee for professional or technical services | 30,000/- | 50,000/- | |"
+    },
+    {
+      "doc": "rbi_msme_master_direction_2026.pdf",
+      "page": 15,
+      "origin_page": 14,
+      "inherited_headers": [
+        "Sl. No.",
+        "Circular No.",
+        "Date",
+        "Subject",
+        "Paragraph No."
+      ],
+      "origin_cols": 5,
+      "curr_raw_cols": 5,
+      "curr_effective_cols": 5,
+      "prev_last_row_num": 12,
+      "curr_first_row_num": 13,
+      "row_sequence_continuous": true,
+      "first_data_preview": "| 13 | RPCD.CO.MSME&NFS.B<br>C.40/06.02.31/2012-2013 | November 1, 2012 | Guidelines for Rehabilitation<br>of Sick Micro"
+    }
+  ],
+  "bm25_cpu_ablation": {
+    "bm25_raw_no_links": {
+      "all": {
+        "n": 52,
+        "hit2": 0.6923,
+        "all_evidence2": 0.3654,
+        "hit_count": 36,
+        "all_ev_count": 19
+      },
+      "headerless_continuation": {
+        "n": 16,
+        "hit2": 0.5,
+        "all_evidence2": 0.0,
+        "hit_count": 8,
+        "all_ev_count": 0
+      },
+      "cross_reference": {
+        "n": 16,
+        "hit2": 0.6875,
+        "all_evidence2": 0.375,
+        "hit_count": 11,
+        "all_ev_count": 6
+      }
+    },
+    "bm25_v4_header_only": {
+      "all": {
+        "n": 52,
+        "hit2": 0.7308,
+        "all_evidence2": 0.3654,
+        "hit_count": 38,
+        "all_ev_count": 19
+      },
+      "headerless_continuation": {
+        "n": 16,
+        "hit2": 0.625,
+        "all_evidence2": 0.0,
+        "hit_count": 10,
+        "all_ev_count": 0
+      },
+      "cross_reference": {
+        "n": 16,
+        "hit2": 0.6875,
+        "all_evidence2": 0.375,
+        "hit_count": 11,
+        "all_ev_count": 6
+      }
+    },
+    "bm25_v4_header_and_links": {
+      "all": {
+        "n": 52,
+        "hit2": 0.7308,
+        "all_evidence2": 0.3846,
+        "hit_count": 38,
+        "all_ev_count": 20
+      },
+      "headerless_continuation": {
+        "n": 16,
+        "hit2": 0.625,
+        "all_evidence2": 0.0,
+        "hit_count": 10,
+        "all_ev_count": 0
+      },
+      "cross_reference": {
+        "n": 16,
+        "hit2": 0.6875,
+        "all_evidence2": 0.4375,
+        "hit_count": 11,
+        "all_ev_count": 7
+      }
+    }
+  }
+}

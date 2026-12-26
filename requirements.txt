@@ -1,3 +1,4 @@
+-r requirements-ui.txt
 transformers==4.57.6
 accelerate
 einops

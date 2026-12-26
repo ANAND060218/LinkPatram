@@ -12,17 +12,26 @@ def extract(folder):
             for i,page in enumerate(doc):
                 out.append(dict(doc=path.name,page=i+1,text=page.get_text(),reader="pymupdf"))
     return out
+def _norm_anchor(s):
+    s=re.sub(r"[\-\u2010-\u2015]+"," ",s.strip().lower())
+    s=re.sub(r"^annex\b","annexure",s)
+    return re.sub(r"\s+"," ",s)
 def graph(pages):
+    atom=r"(?:Annexure|Annex|Appendix|Section|Table|Schedule)\s*[\-\u2010-\u2015]?\s*(?:[IVXLCDM]+|\d+(?:\.\d+)*|[A-Z])"
+    hdr_re=re.compile(rf"^\s*(?:[#*_\-\s]*)({atom})\b(?:\s*[:.\-\u2010-\u2015]|\s*$|\s+[A-Z])",re.I)
+    ref_re=re.compile(rf"\b(?:see|refer(?:\s+to)?|specified\s+in|given\s+(?:in|at)|details?\s+(?:in|at)|listed\s+in|shown\s+in|as\s+per|vide|in|at)\s+\(?({atom})\b\)?",re.I)
     anchors={}
     for p in pages:
         for line in p["text"].splitlines():
-            m=re.match(r"\s*((?:Annexure|Appendix|Section|Table|Schedule)\s+[\dIVX]+(?:\.\d+)*)\b",line,re.I)
-            if m:anchors.setdefault((p["doc"],m[1].lower()),set()).add((p["doc"],p["page"]))
+            if len(line.strip())>120:continue
+            m=hdr_re.match(line)
+            if m:anchors.setdefault((p["doc"],_norm_anchor(m.group(1))),set()).add((p["doc"],p["page"]))
     edges={}
     for p in pages:
-        for a in re.findall(r"(?:see|refer to|specified in)\s+((?:Annexure|Appendix|Section|Table|Schedule)\s+[\dIVX]+(?:\.\d+)*)",p["text"],re.I):
-            targets=anchors.get((p["doc"],a.lower()),set())
-            if len(targets)==1:edges.setdefault((p["doc"],p["page"]),set()).update(targets)
+        src=(p["doc"],p["page"])
+        for a in ref_re.findall(p["text"]):
+            targets={t for t in anchors.get((p["doc"],_norm_anchor(a)),set()) if t!=src}
+            if len(targets)==1:edges.setdefault(src,set()).update(targets)
     return edges
 def search(pages,question,k=3,expand=True):
     from rank_bm25 import BM25Okapi
@@ -60,5 +69,5 @@ def main():
         Path(args.index).parent.mkdir(parents=True,exist_ok=True)
         Path(args.index).write_text(json.dumps(extract(args.input),ensure_ascii=False))
     else:
-        print(json.dumps(search(json.loads(Path(args.index).read_text()),args.question),ensure_ascii=False,indent=2))
+        print(json.dumps(search(json.loads(Path(args.index).read_text(encoding="utf-8")),args.question),ensure_ascii=False,indent=2))
 if __name__=="__main__":main()

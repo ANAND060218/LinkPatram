@@ -1,0 +1,6 @@
+{
+  "ingest --reader pymupdf --pdfs C:\\Users\\anand\\Desktop\\LinkPatram\\extracted_v3\\LinkPatram\\data\\unseen_v4\\pdfs --out C:\\Users\\anand\\Desktop\\LinkPatram\\extracted_v3\\LinkPatram\\runs_v4\\unseen_cpu\\digital_pymupdf": 2.747,
+  "retrieve --out C:\\Users\\anand\\Desktop\\LinkPatram\\extracted_v3\\LinkPatram\\runs_v4\\unseen_cpu\\digital_pymupdf --questions C:\\Users\\anand\\Desktop\\LinkPatram\\extracted_v3\\LinkPatram\\data\\unseen_v4\\questions.json": 1.867,
+  "ingest --reader pymupdf --pdfs C:\\Users\\anand\\Desktop\\LinkPatram\\extracted_v3\\LinkPatram\\data\\unseen_v4\\rasterized --out C:\\Users\\anand\\Desktop\\LinkPatram\\extracted_v3\\LinkPatram\\runs_v4\\unseen_cpu\\raster_pymupdf": 2.137,
+  "retrieve --out C:\\Users\\anand\\Desktop\\LinkPatram\\extracted_v3\\LinkPatram\\runs_v4\\unseen_cpu\\raster_pymupdf --questions C:\\Users\\anand\\Desktop\\LinkPatram\\extracted_v3\\LinkPatram\\data\\unseen_v4\\questions.json": 1.932
+}
