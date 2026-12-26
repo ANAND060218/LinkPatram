@@ -68,9 +68,18 @@ for x in (163,288,414):text(x,348,'›','Helvetica',15,ACC)
 para(43,414,500,'The index stores page text and document links. Hybrid ranking combines lexical and semantic retrieval. A graph step can replace the second result with a resolved reference. Patram reads the selected page images and returns 1-based image citations. The application validates their range.',10.5,15)
 heading(502,'03','Evidence from BharatCrossRef-v2')
 para(43,514,500,'60 English and Tamil questions across 9 public PDFs. Of these, 52 are answerable. All methods receive at most two evidence pages. Complete evidence requires every labelled page.',10.5,15)
-table(570,['Method','Hit@2','All evidence@2','Exact match'],[
-    ['BM25','69.2%','36.5%','32.7%'],['Hybrid baseline','94.2%','57.7%','59.6%'],
-    ['Hybrid + graph','94.2%','63.5%','63.5%'],['Adaptive + graph','94.2%','69.2%','61.5%']], [165,95,130,121])
+text(43,567,'ALL EVIDENCE@2',size=8,color=GREEN)
+text(426,567,'EXACT MATCH',size=8,color=MUTED)
+for i,(label,value,em) in enumerate([
+        ('BM25',36.5,32.7),('Hybrid baseline',57.7,59.6),
+        ('Hybrid + graph',63.5,63.5),('Adaptive + graph',69.2,61.5)]):
+    y=582+i*27
+    text(43,y+12,label,size=9,color=INK)
+    box(165,y+3,217,12,'#E0E5DA')
+    box(165,y+3,217*value/100,12,GREEN if i>=2 else '#718878')
+    text(165+217*value/100+5,y+12,f'{value:.1f}%',size=8,color=INK)
+    text(442,y+12,f'{em:.1f}%',size=9,color=INK)
+text(165,698,'Bar scale  0–100%',size=7,color=MUTED)
 para(43,706,500,'For 16 cross-reference queries, adaptive retrieval found all evidence in 14 cases, compared with 8 for the hybrid baseline. Tamil AllEvidence@2 reached 19/26 with adaptive retrieval.',10,14,MUTED)
 c.showPage()
 top(2,'RESULTS')
