@@ -178,7 +178,7 @@ Open `http://127.0.0.1:8000` to explore:
 - `results/v2_frozen/` — Preserved V2 metrics and summary for transparent V2→V3 comparison.
 - `SUBMISSION_REPORT.md` — Detailed research findings and failure analysis.
 - `REPRODUCE.md` — Exact reproduction commands for CPU replay, UI launch, and GPU runs.
-- `test_core.py`, `test_engine.py`, `test_parser.py`, `test_reliability.py`, `test_v4_header.py`, `test_verified_math.py` — 27 unit tests (`python -m pytest -q`).
+- `test_core.py`, `test_engine.py`, `test_parser.py`, `test_reliability.py`, `test_v4_header.py`, `test_verified_math.py`, `test_scripts.py` — 31 unit tests (`python -m pytest -q`).
 
 ## Models & Datasets
 - [bharatgenai/Patram1.5-7B](https://huggingface.co/bharatgenai/Patram1.5-7B)

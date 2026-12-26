@@ -589,13 +589,19 @@
         <h1 class="serif" style="font-size:74px;">LinkPatram</h1>
         <p class="sub" style="margin-top:12px;font-size:25px;">Connect the pages. Recover the context. Verify the answer.</p>
 
-        <div class="card" style="margin-top:34px;padding:24px 28px;background:#1c2d25;color:#eef2ea;font-family:Consolas,monospace;font-size:21px;line-height:1.65;">
+        <div class="card" style="margin-top:22px;padding:20px 24px;background:#1c2d25;color:#eef2ea;font-family:Consolas,monospace;font-size:20px;line-height:1.55;">
           <div style="color:#8da696;"># Recompute all archived metrics locally</div>
           <div><span style="color:#e7c2ae;">$</span> <span id="s8-cmd"></span></div>
-          <div id="s8-out" style="color:#9ad5a8;margin-top:8px;opacity:0;">✓ 23 passed · V3 &amp; V4 audits: 0 mismatches</div>
+          <div id="s8-out" style="color:#9ad5a8;margin-top:6px;opacity:0;">✓ 31 passed · V3 &amp; V4 audits: 0 mismatches</div>
         </div>
 
-        <div style="margin-top:32px;display:flex;flex-direction:column;gap:12px;font-size:20px;">
+        <div id="s8-proto" class="card" style="margin-top:16px;padding:16px 20px;background:var(--terra-soft);border-left:5px solid var(--terra);font-size:15px;line-height:1.4;opacity:0;">
+          <div style="font-family:Consolas,monospace;font-size:12px;font-weight:700;color:var(--terra);letter-spacing:1.1px;margin-bottom:4px;">NEW PROTOTYPES · UNIT-TESTED (GPU RERUN PENDING)</div>
+          <div><b>Cited addition:</b> <code>1,480.7 + 3,895 = 5,375.7 kg</code> · strict boundary &amp; unit checks</div>
+          <div><b>11-script routing:</b> Devanagari, Bengali, Gujarati, Tamil, Telugu, Kannada, Malayalam &amp; more <i>(measured: EN + TA)</i></div>
+        </div>
+
+        <div style="margin-top:20px;display:flex;flex-direction:column;gap:8px;font-size:19px;">
           <div><b style="color:var(--green);">GitHub:</b> <span style="font-family:Consolas,monospace;color:var(--ink);">github.com/ANAND060218/LinkPatram</span></div>
           <div><b style="color:var(--green);">Interactive Demo:</b> <span style="font-family:Consolas,monospace;color:var(--ink);">anand060218.github.io/LinkPatram</span></div>
           <div style="color:var(--muted);font-size:17px;margin-top:6px;">Built with BharatGen <b>Patram 1.5–7B</b> &amp; <b>Param2-Embedding-1.4B</b></div>
@@ -815,9 +821,10 @@ window.renderAt = function(t) {
       const z = 1.0 + 0.06 * easeInOut(u);
       document.getElementById("s8-shot").style.transform = `scale(${z}) translateY(${-38 * easeInOut(u)}px)`;
       const cmd = "python run_evaluation.py";
-      const chars = Math.floor(clamp((u - 0.24) / 0.18) * cmd.length);
+      const chars = Math.floor(clamp((u - 0.16) / 0.16) * cmd.length);
       document.getElementById("s8-cmd").textContent = cmd.slice(0, chars);
-      document.getElementById("s8-out").style.opacity = easeOut((u - 0.46) / 0.08);
+      document.getElementById("s8-out").style.opacity = easeOut((u - 0.34) / 0.08);
+      document.getElementById("s8-proto").style.opacity = easeOut((u - 0.44) / 0.10);
     }
   }
 };

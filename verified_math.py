@@ -1,4 +1,5 @@
 """Calculate an addition from two model-read operands and cited page images."""
+import re
 from decimal import Decimal, InvalidOperation
 
 
@@ -27,7 +28,8 @@ def add_cited_operands(value, retrieved, page_texts):
             raise ValueError('Operand is not finite')
         source = page_texts.get(tuple(retrieved[index - 1]), '')
         normalized = ''.join(source.replace(',', '').split())
-        if not source or raw.replace(',', '').strip() not in normalized:
+        target = raw.replace(',', '').strip()
+        if not source or not re.search(rf'(?<![\d.]){re.escape(target)}(?![\d.])', normalized):
             raise ValueError('Operand is absent from its cited page transcription')
         numbers.append(number)
         indices.append(index)

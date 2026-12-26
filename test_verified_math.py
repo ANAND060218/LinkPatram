@@ -21,6 +21,10 @@ def test_cited_addition():
                   {'value': '3896', 'unit': 'kg', 'evidence_image': 2}]},
     {'operands': [{'value': '1480.7', 'unit': 'kg', 'evidence_image': 1},
                   {'value': '3895', 'unit': 'g', 'evidence_image': 2}]},
+    {'operands': [{'value': '1480', 'unit': 'kg', 'evidence_image': 1},
+                  {'value': '3895', 'unit': 'kg', 'evidence_image': 2}]},
+    {'operands': [{'value': '389', 'unit': 'kg', 'evidence_image': 2},
+                  {'value': '1480.7', 'unit': 'kg', 'evidence_image': 1}]},
 ])
 def test_rejects_unverified_addition(bad):
     with pytest.raises(ValueError):
