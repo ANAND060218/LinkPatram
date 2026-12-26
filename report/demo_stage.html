@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>LinkPatram Motion Demo Stage</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #f4f3ee;
+    --paper: #fffefa;
+    --ink: #1b2d25;
+    --green: #244b3c;
+    --green-mid: #3a6b56;
+    --green-soft: #e6ece4;
+    --sage: #cad6c5;
+    --terra: #ad5c37;
+    --terra-soft: #f5e9e2;
+    --muted: #5a6a61;
+    --line: #d4dad0;
+    --bad: #9e352b;
+    --bad-soft: #f7e4e2;
+  }
+  html, body {
+    width: 1920px; height: 1080px; overflow: hidden;
+    background: var(--bg); color: var(--ink);
+    font-family: "Segoe UI", "Nirmala UI", system-ui, sans-serif;
+  }
+  #stage {
+    position: relative; width: 1920px; height: 1080px; overflow: hidden;
+    background:
+      radial-gradient(circle at 82% 18%, rgba(173,92,55,0.06), transparent 42%),
+      radial-gradient(circle at 14% 85%, rgba(36,75,60,0.08), transparent 46%),
+      linear-gradient(180deg, #f7f6f1 0%, #f1f0e9 100%);
+  }
+  #grid-bg {
+    position: absolute; inset: -40px; pointer-events: none; opacity: 0.35;
+    background-image:
+      linear-gradient(to right, rgba(36,75,60,0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(36,75,60,0.08) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  /* Persistent Editorial Chrome */
+  .topbar {
+    position: absolute; left: 0; right: 0; top: 0; height: 74px;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 72px; z-index: 40;
+    border-bottom: 1.5px solid var(--line);
+    background: rgba(244,243,238,0.88);
+  }
+  .brand-mini { display: flex; align-items: center; gap: 14px; font-weight: 700; font-size: 21px; letter-spacing: -0.3px; color: var(--green); }
+  .brand-mark {
+    width: 38px; height: 38px; border-radius: 6px; background: var(--green); color: #fffefa;
+    display: grid; place-items: center; font-family: Georgia, serif; font-style: italic; font-size: 22px;
+  }
+  .chapter-pill {
+    font-family: Consolas, monospace; font-size: 15px; font-weight: 700; letter-spacing: 1.6px;
+    text-transform: uppercase; color: var(--muted);
+  }
+  .chapter-pill b { color: var(--terra); margin-right: 10px; }
+  .progress-track {
+    position: absolute; left: 0; right: 0; bottom: -2px; height: 4px; background: rgba(36,75,60,0.12);
+  }
+  .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--green), var(--terra)); }
+
+  .footer-bar {
+    position: absolute; left: 72px; right: 72px; bottom: 26px; height: 34px; z-index: 40;
+    display: flex; align-items: center; justify-content: space-between;
+    border-top: 1px solid var(--line); padding-top: 10px;
+    font-size: 15px; color: var(--muted); font-family: Consolas, monospace;
+  }
+
+  /* Scenes */
+  .scene {
+    position: absolute; left: 0; right: 0; top: 74px; bottom: 60px;
+    padding: 46px 76px 26px 76px;
+    opacity: 0; pointer-events: none; will-change: opacity, transform;
+  }
+  h1.serif {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 700; color: var(--ink); letter-spacing: -1.4px; line-height: 1.04;
+  }
+  h2.serif {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 700; color: var(--ink); letter-spacing: -0.7px; line-height: 1.08;
+    font-size: 56px;
+  }
+  .eyebrow {
+    font-family: Consolas, monospace; font-size: 16px; font-weight: 700;
+    letter-spacing: 2.2px; text-transform: uppercase; color: var(--terra); margin-bottom: 12px;
+  }
+  .sub { font-size: 26px; color: var(--muted); line-height: 1.38; font-weight: 400; }
+  .card {
+    background: var(--paper); border: 1.5px solid var(--line); border-radius: 12px;
+    box-shadow: 0 18px 44px rgba(27,45,37,0.08);
+  }
+  .badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 7px 16px; border-radius: 999px; font-size: 16px; font-weight: 700;
+    font-family: Consolas, monospace; letter-spacing: 0.4px;
+  }
+  .b-ok { background: var(--green); color: #fffefa; }
+  .b-soft { background: var(--green-soft); color: var(--green); border: 1px solid #c3d2c0; }
+  .b-bad { background: var(--bad-soft); color: var(--bad); border: 1.5px solid #dfaba6; }
+  .b-terra { background: var(--terra-soft); color: var(--terra); border: 1.5px solid #e3bdaa; }
+
+  .pdf-frame {
+    background: #fff; border: 2px solid var(--line); border-radius: 10px; overflow: hidden;
+    box-shadow: 0 22px 54px rgba(27,45,37,0.13); position: relative;
+    display: flex; flex-direction: column;
+  }
+  .pdf-frame img {
+    width: 100%; flex: 1; min-height: 0; object-fit: contain; object-position: center center;
+    display: block; background: #fff; padding: 6px;
+  }
+  .pdf-label {
+    padding: 8px 14px; background: var(--ink); color: #fffefa;
+    font-family: Consolas, monospace; font-size: 14px; font-weight: 700;
+    flex-shrink: 0;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="grid-bg"></div>
+
+  <header class="topbar">
+    <div class="brand-mini">
+      <div class="brand-mark">lp</div>
+      <span>LinkPatram</span>
+      <span style="font-weight:400;color:var(--muted);font-size:17px;">· BharatGen Patram Innovision · Track 2</span>
+    </div>
+    <div class="chapter-pill" id="chapter-pill"><b>01</b>THE PROBLEM</div>
+    <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+  </header>
+
+  <!-- ================= SCENE 1: HOOK ================= -->
+  <section class="scene" id="s1_hook">
+    <div style="display:grid;grid-template-columns:1.05fr 0.95fr;gap:48px;height:100%;align-items:center;">
+      <div>
+        <div class="eyebrow" id="s1-eyebrow">Track 2 · Read, then retrieve</div>
+        <h1 class="serif" style="font-size:88px;" id="s1-h1">
+          <div id="s1-l1">Connect the pages.</div>
+          <div id="s1-l2" style="color:var(--green);">Recover the context.</div>
+          <div id="s1-l3" style="color:var(--terra);">Verify the answer.</div>
+        </h1>
+        <p class="sub" style="margin-top:26px;max-width:740px;" id="s1-sub">
+          Public finance PDFs hide answers in annexures <b>22 pages away</b>. Flat RAG grabs adjacent pages and drops the evidence.
+        </p>
+        <div style="margin-top:34px;display:flex;gap:14px;flex-wrap:wrap;" id="s1-tags">
+          <span class="badge b-ok">Patram 1.5–7B</span>
+          <span class="badge b-soft">Param2-Embedding-1.4B</span>
+          <span class="badge b-terra">English &amp; தமிழ்</span>
+        </div>
+      </div>
+
+      <div class="card" style="padding:36px 34px;height:660px;position:relative;overflow:hidden;">
+        <div style="font-family:Consolas,monospace;font-size:15px;font-weight:700;color:var(--muted);letter-spacing:1.4px;margin-bottom:24px;">
+          UNION BUDGET SPEECH 2025–26 · 60 PAGES
+        </div>
+        <svg viewBox="0 0 740 500" width="100%" height="500">
+          <defs>
+            <marker id="mTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+              <path d="M0 1 L9 5 L0 9 z" fill="#ad5c37"/>
+            </marker>
+            <marker id="mRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+              <path d="M0 1 L9 5 L0 9 z" fill="#9e352b"/>
+            </marker>
+          </defs>
+          <!-- Filler page strip -->
+          <g id="s1-strip"></g>
+          <!-- Highlighted Page 12 -->
+          <g id="s1-p12" transform="translate(54,190)">
+            <rect width="128" height="172" rx="8" fill="#fff" stroke="#244b3c" stroke-width="3"/>
+            <rect x="14" y="16" width="60" height="10" rx="2" fill="#244b3c"/>
+            <rect x="14" y="38" width="100" height="6" rx="2" fill="#c9d3c7"/>
+            <rect x="14" y="52" width="94" height="6" rx="2" fill="#c9d3c7"/>
+            <rect x="14" y="72" width="100" height="24" rx="4" fill="#f5e9e2" stroke="#ad5c37" stroke-width="1.5"/>
+            <text x="64" y="89" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#ad5c37">Annexure E</text>
+            <rect x="14" y="108" width="98" height="6" rx="2" fill="#d9dfd6"/>
+            <rect x="14" y="122" width="80" height="6" rx="2" fill="#d9dfd6"/>
+            <text x="64" y="158" text-anchor="middle" font-family="Consolas,monospace" font-size="14" font-weight="700" fill="#244b3c">PAGE 12</text>
+          </g>
+          <!-- Wrong Flat RAG Page 13 -->
+          <g id="s1-p13" transform="translate(216,204)">
+            <rect width="104" height="144" rx="7" fill="#f7e4e2" stroke="#9e352b" stroke-width="2.5" stroke-dasharray="6,4"/>
+            <text x="52" y="68" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#9e352b">Wrong</text>
+            <text x="52" y="86" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="12" fill="#9e352b">neighbor</text>
+            <text x="52" y="130" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#9e352b">PAGE 13</text>
+          </g>
+          <!-- Target Page 34 -->
+          <g id="s1-p34" transform="translate(556,190)">
+            <rect width="128" height="172" rx="8" fill="#e6ece4" stroke="#244b3c" stroke-width="3.5"/>
+            <rect x="14" y="16" width="88" height="14" rx="3" fill="#244b3c"/>
+            <text x="58" y="27" text-anchor="middle" font-family="Consolas,monospace" font-size="9.5" font-weight="700" fill="#fff">ANNEXURE E</text>
+            <rect x="14" y="42" width="100" height="8" rx="2" fill="#8ea498"/>
+            <rect x="14" y="58" width="100" height="8" rx="2" fill="#8ea498"/>
+            <rect x="14" y="74" width="100" height="8" rx="2" fill="#8ea498"/>
+            <rect x="14" y="90" width="100" height="24" rx="4" fill="#244b3c"/>
+            <text x="64" y="106" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#fff">5 Focus Areas</text>
+            <text x="64" y="158" text-anchor="middle" font-family="Consolas,monospace" font-size="14" font-weight="700" fill="#244b3c">PAGE 34</text>
+          </g>
+
+          <!-- Flat RAG fail arc -->
+          <path id="s1-arc-bad" d="M 118 364 Q 190 436 268 352" fill="none" stroke="#9e352b" stroke-width="3.5" stroke-dasharray="7,6" marker-end="url(#mRed)"/>
+          <g id="s1-lbl-bad">
+            <rect x="106" y="424" width="218" height="36" rx="18" fill="#f7e4e2" stroke="#9e352b" stroke-width="1.5"/>
+            <text x="215" y="447" text-anchor="middle" font-family="Consolas,monospace" font-size="13.5" font-weight="700" fill="#9e352b">Flat RAG · Drops p34 ✕</text>
+          </g>
+
+          <!-- LinkPatram Jump Arc -->
+          <path id="s1-arc-good" d="M 118 188 Q 370 18 620 186" fill="none" stroke="#ad5c37" stroke-width="5.5" stroke-linecap="round" marker-end="url(#mTerra)"/>
+          <g id="s1-lbl-good">
+            <rect x="262" y="64" width="218" height="40" rx="20" fill="#ad5c37"/>
+            <text x="371" y="90" text-anchor="middle" font-family="Consolas,monospace" font-size="14.5" font-weight="700" fill="#fff">LinkPatram · +22 Pages</text>
+          </g>
+        </svg>
+        <div style="font-size:18px;color:var(--muted);text-align:center;margin-top:8px;" id="s1-foot">
+          Same fixed <b>2-page evidence budget</b> · zero extra tokens passed to the reader
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SCENE 2: ARCHITECTURE ================= -->
+  <section class="scene" id="s2_arch">
+    <div class="eyebrow">System Architecture · Verified Reproducible Pipeline</div>
+    <h2 class="serif">Four stages. Heavy models isolated. Zero invented citations.</h2>
+    <p class="sub" style="margin-top:12px;">Every stage runs as a separate subprocess on Kaggle T4 × 2 so VRAM releases cleanly between models.</p>
+
+    <div style="position:relative;margin-top:68px;height:360px;">
+      <svg viewBox="0 0 1768 360" width="1768" height="360" style="position:absolute;inset:0;z-index:1;">
+        <line id="s2-l1" x1="398" y1="170" x2="452" y2="170" stroke="#244b3c" stroke-width="4" stroke-linecap="round"/>
+        <line id="s2-l2" x1="854" y1="170" x2="908" y2="170" stroke="#ad5c37" stroke-width="4" stroke-linecap="round"/>
+        <line id="s2-l3" x1="1310" y1="170" x2="1364" y2="170" stroke="#244b3c" stroke-width="4" stroke-linecap="round"/>
+        <circle id="s2-pulse" cx="40" cy="170" r="9" fill="#ad5c37"/>
+      </svg>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:54px;position:relative;z-index:2;height:100%;">
+        <div class="card" id="s2-c0" style="padding:36px 30px;display:flex;flex-direction:column;justify-content:space-between;border-top:7px solid var(--green);">
+          <div>
+            <div style="font-family:Consolas,monospace;font-size:16px;font-weight:700;color:var(--terra);">STAGE 01</div>
+            <h3 style="font-family:Georgia,serif;font-size:38px;color:var(--green);margin:14px 0 12px;">Read</h3>
+            <p style="font-size:21px;color:var(--muted);line-height:1.42;"><b>Patram 1.5–7B</b> transcribes every PDF page image into structured Markdown with bounded retries.</p>
+          </div>
+          <div class="badge b-soft" style="width:fit-content;">T4 × 2 · Visual OCR</div>
+        </div>
+        <div class="card" id="s2-c1" style="padding:36px 30px;display:flex;flex-direction:column;justify-content:space-between;border-top:7px solid var(--terra);">
+          <div>
+            <div style="font-family:Consolas,monospace;font-size:16px;font-weight:700;color:var(--terra);">STAGE 02</div>
+            <h3 style="font-family:Georgia,serif;font-size:38px;color:var(--terra);margin:14px 0 12px;">Link</h3>
+            <p style="font-size:21px;color:var(--muted);line-height:1.42;">Normalizes anchors (Annex / Annexure / Table) into a strict <b>same-doc 1-hop graph</b>.</p>
+          </div>
+          <div class="badge b-terra" style="width:fit-content;">Unambiguous Edges</div>
+        </div>
+        <div class="card" id="s2-c2" style="padding:36px 30px;display:flex;flex-direction:column;justify-content:space-between;border-top:7px solid var(--green);">
+          <div>
+            <div style="font-family:Consolas,monospace;font-size:16px;font-weight:700;color:var(--terra);">STAGE 03</div>
+            <h3 style="font-family:Georgia,serif;font-size:38px;color:var(--green);margin:14px 0 12px;">Retrieve</h3>
+            <p style="font-size:21px;color:var(--muted);line-height:1.42;"><b>Param2-1.4B</b> + BM25 script-adaptive RRF. Graph replaces rank-2 with linked target.</p>
+          </div>
+          <div class="badge b-soft" style="width:fit-content;">2048d &amp; 512d (-75%)</div>
+        </div>
+        <div class="card" id="s2-c3" style="padding:36px 30px;display:flex;flex-direction:column;justify-content:space-between;border-top:7px solid var(--ink);background:var(--green);color:#fffefa;">
+          <div>
+            <div style="font-family:Consolas,monospace;font-size:16px;font-weight:700;color:#e7c2ae;">STAGE 04</div>
+            <h3 style="font-family:Georgia,serif;font-size:38px;color:#fffefa;margin:14px 0 12px;">Verify</h3>
+            <p style="font-size:21px;color:#dce6dc;line-height:1.42;">Patram re-reads the <b>2 paired images</b> and returns 1-based <code>evidence_images</code> indices.</p>
+          </div>
+          <div class="badge" style="width:fit-content;background:#fffefa;color:var(--green);">Strict Range Check</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:68px;" id="s2-kpis">
+      <div class="card" style="padding:26px 24px;text-align:center;">
+        <div style="font-family:Georgia,serif;font-size:56px;font-weight:700;color:var(--green);" id="k-pdfs">0</div>
+        <div style="font-size:17px;color:var(--muted);margin-top:4px;">Full Public PDFs</div>
+      </div>
+      <div class="card" style="padding:26px 24px;text-align:center;">
+        <div style="font-family:Georgia,serif;font-size:56px;font-weight:700;color:var(--green);" id="k-pages">0</div>
+        <div style="font-size:17px;color:var(--muted);margin-top:4px;">Indexed Pages</div>
+      </div>
+      <div class="card" style="padding:26px 24px;text-align:center;">
+        <div style="font-family:Georgia,serif;font-size:56px;font-weight:700;color:var(--green);" id="k-qs">0</div>
+        <div style="font-size:17px;color:var(--muted);margin-top:4px;">Benchmark Questions</div>
+      </div>
+      <div class="card" style="padding:26px 24px;text-align:center;">
+        <div style="font-family:Georgia,serif;font-size:56px;font-weight:700;color:var(--terra);" id="k-runs">0</div>
+        <div style="font-size:17px;color:var(--muted);margin-top:4px;">Kaggle Iterations</div>
+      </div>
+      <div class="card" style="padding:26px 24px;text-align:center;">
+        <div style="font-family:Georgia,serif;font-size:56px;font-weight:700;color:var(--terra);" id="k-rows">0</div>
+        <div style="font-size:17px;color:var(--muted);margin-top:4px;">Audited GPU Rows</div>
+      </div>
+    </div>
+    <div style="font-family:Consolas,monospace;font-size:15px;font-weight:700;color:var(--muted);letter-spacing:1.2px;margin-top:24px;display:flex;justify-content:space-between;padding:0 8px;">
+      <span>KAGGLE T4 × 2 COMPUTE: <b style="color:var(--ink);">V2 Ingest 8,039.9s · V3 QA 2,041.2s · V4 Unseen 1,107.5s</b></span>
+      <span><b style="color:var(--green);">Total: ~3.1 hrs measured GPU execution</b> (plus V1 smoke run &amp; V2 CPU audit)</span>
+    </div>
+  </section>
+
+  <!-- ================= SCENE 3: RBI REAL CASE ================= -->
+  <section class="scene" id="s3_rbi">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:24px;">
+      <div>
+        <div class="eyebrow">Real Case Study · BCR-XR-07-en · English</div>
+        <h2 class="serif" style="font-size:48px;">RBI MSME Master Direction — 5-page Annex I jump</h2>
+      </div>
+      <div id="s3-mode-badge" class="badge b-bad">hybrid_flat (Standard RAG)</div>
+    </div>
+    <div class="card" style="padding:18px 26px;font-size:22px;margin-bottom:24px;border-left:6px solid var(--green);">
+      <b>Question:</b> “For the quarterly MSME loan application disposal display mandated on page 7, what amount unit is prescribed in the referenced Annex I format?”
+    </div>
+
+    <div style="display:grid;grid-template-columns:520px 180px 520px 1fr;gap:18px;height:620px;align-items:center;">
+      <div class="pdf-frame" style="height:600px;" id="s3-left">
+        <div class="pdf-label">Image 1 · rbi_msme p7</div>
+        <img src="../dist/video_v2/assets/rbi_p7.jpg" alt="RBI p7" />
+        <div style="background:var(--terra);color:#fff;padding:10px 14px;font-size:16px;font-weight:700;flex-shrink:0;">
+          Explicit reference detected: “Annex I”
+        </div>
+      </div>
+
+      <div style="position:relative;height:200px;display:grid;place-items:center;">
+        <svg viewBox="0 0 180 120" width="180" height="120">
+          <path id="s3-arrow" d="M 8 60 Q 90 12 162 60" fill="none" stroke="#ad5c37" stroke-width="6" stroke-linecap="round"/>
+          <polygon id="s3-head" points="168,62 150,48 152,72" fill="#ad5c37"/>
+        </svg>
+        <div id="s3-jump-txt" style="font-family:Consolas,monospace;font-size:16px;font-weight:700;color:var(--terra);margin-top:-20px;">p7 → p12</div>
+      </div>
+
+      <div style="position:relative;height:600px;">
+        <div class="pdf-frame" id="s3-p6" style="position:absolute;inset:0;border-color:var(--bad);">
+          <div class="pdf-label" style="background:var(--bad);">Image 2 · rbi_msme p6 (WRONG)</div>
+          <img src="../dist/video_v2/assets/rbi_p6.jpg" alt="RBI p6" />
+        </div>
+        <div class="pdf-frame" id="s3-p12" style="position:absolute;inset:0;border-color:var(--green);opacity:0;">
+          <div class="pdf-label" style="background:var(--green);">Image 2 · rbi_msme p12 (Annex I ✓)</div>
+          <img src="../dist/video_v2/assets/rbi_p12.jpg" alt="RBI p12" />
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:20px;padding-left:14px;">
+        <div class="card" id="s3-ans-flat" style="padding:26px;border-left:6px solid var(--bad);background:var(--bad-soft);">
+          <div style="font-family:Consolas,monospace;font-size:14px;font-weight:700;color:var(--bad);">HYBRID_FLAT · [p7, p6]</div>
+          <div style="font-family:Georgia,serif;font-size:44px;font-weight:700;color:var(--bad);margin:10px 0;">NOT_FOUND</div>
+          <div style="font-size:18px;color:var(--ink);">Missed Annex I inside fixed 2-page budget.</div>
+        </div>
+        <div class="card" id="s3-ans-graph" style="padding:26px;border-left:6px solid var(--green);background:var(--green-soft);opacity:0;">
+          <div style="font-family:Consolas,monospace;font-size:14px;font-weight:700;color:var(--green);">HYBRID_STRUCTURAL · [p7, p12]</div>
+          <div style="font-family:Georgia,serif;font-size:50px;font-weight:700;color:var(--green);margin:10px 0;">₹ Crore</div>
+          <div class="badge b-ok" style="width:fit-content;">SUPPORTED · Cite: Image 2 → p12</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SCENE 4: TAMIL CASE ================= -->
+  <section class="scene" id="s4_tamil">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:20px;">
+      <div>
+        <div class="eyebrow">Cross-Lingual Recovery · BCR-XR-04-ta · தமிழ் → English PDF</div>
+        <h2 class="serif" style="font-size:46px;">Tamil question. 22-page Budget Speech annexure jump.</h2>
+      </div>
+      <div id="s4-badge" class="badge b-terra">adaptive · 0.20 BM25 / 0.80 Param2</div>
+    </div>
+
+    <div class="card" style="padding:18px 26px;margin-bottom:24px;border-left:6px solid var(--terra);">
+      <div style="font-size:21px;font-weight:700;color:var(--ink);line-height:1.45;">
+        பத்தி 37 மற்றும் இணைப்பு E-இன் படி, தேசிய உற்பத்தி இயக்கத்தின் ஆணையில் எத்தனை கவனம் செலுத்தும் பகுதிகள் உள்ளன?
+      </div>
+      <div style="font-size:17px;color:var(--muted);margin-top:4px;">
+        “Per Paragraph 37 and its referenced Annexure E, how many focus areas are in the National Manufacturing Mission mandate?”
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:490px 260px 490px 1fr;gap:14px;height:590px;align-items:center;">
+      <div class="pdf-frame" style="height:575px;">
+        <div class="pdf-label">Image 1 · budget_speech p12</div>
+        <img src="../dist/video_v2/assets/budget_p12.jpg" alt="Budget p12" />
+      </div>
+
+      <div style="text-align:center;">
+        <svg viewBox="0 0 260 150" width="260" height="150">
+          <line x1="12" y1="80" x2="248" y2="80" stroke="#d4dad0" stroke-width="5"/>
+          <line id="s4-ruler" x1="12" y1="80" x2="12" y2="80" stroke="#ad5c37" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="14" cy="80" r="10" fill="#244b3c"/>
+          <circle cx="246" cy="80" r="10" fill="#ad5c37"/>
+          <text x="130" y="54" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-weight="700" fill="#ad5c37">+22 pages</text>
+          <text x="130" y="114" text-anchor="middle" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#244b3c">Para 37 → Annex E</text>
+        </svg>
+        <div style="font-size:16px;color:var(--muted);margin-top:6px;" id="s4-r-note">Zero translation of PDFs</div>
+      </div>
+
+      <div style="position:relative;height:575px;">
+        <div class="pdf-frame" id="s4-p41" style="position:absolute;inset:0;border-color:var(--bad);">
+          <div class="pdf-label" style="background:var(--bad);">hybrid_flat · p41 (WRONG)</div>
+          <img src="../dist/video_v2/assets/budget_p41.jpg" alt="Budget p41" />
+        </div>
+        <div class="pdf-frame" id="s4-p34" style="position:absolute;inset:0;border-color:var(--green);opacity:0;">
+          <div class="pdf-label" style="background:var(--green);">Image 2 · p34 (Annexure E ✓)</div>
+          <img src="../dist/video_v2/assets/budget_p34.jpg" alt="Budget p34" />
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:20px;padding-left:18px;">
+        <div class="card" id="s4-res-bad" style="padding:24px;border-left:6px solid var(--bad);background:var(--bad-soft);">
+          <div style="font-family:Consolas,monospace;font-size:13px;font-weight:700;color:var(--bad);">HYBRID_FLAT · [p12, p41]</div>
+          <div style="font-size:21px;font-weight:700;color:var(--bad);margin-top:8px;">“small, medium and large industries”</div>
+          <div style="font-size:16px;color:var(--muted);margin-top:6px;">Wrong answer (gold: 5)</div>
+        </div>
+        <div class="card" id="s4-res-ok" style="padding:24px;border-left:6px solid var(--green);background:var(--green-soft);opacity:0;">
+          <div style="font-family:Consolas,monospace;font-size:13px;font-weight:700;color:var(--green);">ADAPTIVE + GRAPH · [p12, p34]</div>
+          <div style="font-family:Georgia,serif;font-size:74px;font-weight:700;color:var(--green);line-height:1;margin:8px 0;">5</div>
+          <div class="badge b-ok" style="width:fit-content;">EXACT MATCH ✓ · SUPPORTED</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SCENE 5: V2 -> V3 BREAKTHROUGH ================= -->
+  <section class="scene" id="s5_fix">
+    <div class="eyebrow">Root-Cause Engineering · V2 → V3 Citation Repair</div>
+    <h2 class="serif">Why Exact Match doubled without re-ingesting a single page.</h2>
+
+    <div style="display:grid;grid-template-columns:1fr 160px 1fr;gap:28px;margin-top:46px;align-items:stretch;height:460px;">
+      <div class="card" id="s5-v2" style="padding:36px;border-top:8px solid var(--bad);display:flex;flex-direction:column;justify-content:space-between;">
+        <div>
+          <div class="badge b-bad">VERSION 2 · FREE-FORM CITATIONS</div>
+          <h3 style="font-family:Georgia,serif;font-size:36px;margin:20px 0 14px;color:var(--bad);">Printed vs. Physical Page Bug</h3>
+          <div style="font-family:Consolas,monospace;font-size:19px;background:var(--bad-soft);padding:18px 20px;border-radius:8px;color:var(--ink);line-height:1.6;">
+            Supplied: <b>physical PDF page 33</b><br/>
+            Printed on page: <b>"29"</b><br/>
+            Patram returned: <code>["budget.pdf", 29]</code><br/>
+            Validator: <b style="color:var(--bad);">ERROR · Unsupported citation</b>
+          </div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:18px;">
+          <span style="font-size:20px;color:var(--muted);">Errors per system</span>
+          <span style="font-family:Georgia,serif;font-size:52px;font-weight:700;color:var(--bad);">12 – 20</span>
+        </div>
+      </div>
+
+      <div style="display:grid;place-items:center;">
+        <svg viewBox="0 0 160 120" width="160" height="120">
+          <path id="s5-arr" d="M 10 60 L 138 60" stroke="#244b3c" stroke-width="7" stroke-linecap="round"/>
+          <polygon points="150,60 126,42 126,78" fill="#244b3c"/>
+          <text x="76" y="34" text-anchor="middle" font-family="Consolas,monospace" font-size="14" font-weight="700" fill="#244b3c">FIX CONTRACT</text>
+        </svg>
+      </div>
+
+      <div class="card" id="s5-v3" style="padding:36px;border-top:8px solid var(--green);display:flex;flex-direction:column;justify-content:space-between;">
+        <div>
+          <div class="badge b-ok">VERSION 3 · DETERMINISTIC INDICES</div>
+          <h3 style="font-family:Georgia,serif;font-size:36px;margin:20px 0 14px;color:var(--green);">1-Based Image Index Mapping</h3>
+          <div style="font-family:Consolas,monospace;font-size:19px;background:var(--green-soft);padding:18px 20px;border-radius:8px;color:var(--ink);line-height:1.6;">
+            Prompt labels: <b>Image 1</b>, <b>Image 2</b><br/>
+            Patram returns: <code>"evidence_images": [2]</code><br/>
+            Mapped deterministically → <b>[doc, page 33]</b><br/>
+            Out-of-range: <b style="color:var(--green);">Still strictly rejected</b>
+          </div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:18px;">
+          <span style="font-size:20px;color:var(--muted);">Errors (all 558 rows)</span>
+          <span style="font-family:Georgia,serif;font-size:52px;font-weight:700;color:var(--green);" id="s5-err">20</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:42px;padding:30px 44px;display:flex;align-items:center;justify-content:space-between;background:var(--green);color:#fffefa;">
+      <div>
+        <div style="font-family:Consolas,monospace;font-size:15px;color:#dce6dc;letter-spacing:1.4px;">HYBRID_STRUCTURAL EXACT MATCH (BHARATCROSSREF-V2, N=52)</div>
+        <div style="font-size:22px;color:#e7c2ae;margin-top:4px;">Zero invented citations · zero re-ingestion · audited raw outputs</div>
+      </div>
+      <div style="display:flex;align-items:baseline;gap:24px;font-family:Georgia,serif;font-weight:700;">
+        <span style="font-size:48px;color:#b8c8be;text-decoration:line-through;">30.8%</span>
+        <span style="font-size:44px;color:#e7c2ae;">→</span>
+        <span style="font-size:74px;color:#fffefa;" id="s5-em">30.8%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SCENE 6: METRICS CHARTS ================= -->
+  <section class="scene" id="s6_metrics">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;">
+      <div>
+        <div class="eyebrow">Audited Results · BharatCrossRef-v2 · Fixed 2-Page Budget</div>
+        <h2 class="serif" style="font-size:48px;">Every mechanism measured against fair baselines.</h2>
+      </div>
+      <span class="badge b-soft">474 V3 Rows · 0 Mismatches</span>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;margin-top:40px;">
+      <div class="card" style="padding:28px;">
+        <div style="font-family:Georgia,serif;font-size:26px;font-weight:700;color:var(--ink);">Overall AllEv@2</div>
+        <div style="font-family:Consolas,monospace;font-size:14px;color:var(--muted);margin-bottom:22px;">n = 52 answerable queries</div>
+        <div id="chart-overall"></div>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div style="font-family:Georgia,serif;font-size:26px;font-weight:700;color:var(--ink);">Cross-Reference</div>
+        <div style="font-family:Consolas,monospace;font-size:14px;color:var(--muted);margin-bottom:22px;">n = 16 (8 EN + 8 TA families)</div>
+        <div id="chart-xr"></div>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div style="font-family:Georgia,serif;font-size:26px;font-weight:700;color:var(--ink);">Tamil over EN PDFs</div>
+        <div style="font-family:Consolas,monospace;font-size:14px;color:var(--muted);margin-bottom:22px;">n = 26 answerable (EN ref: 65.4%)</div>
+        <div id="chart-ta"></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:34px;padding:28px 34px;" id="s6-fair">
+      <div style="font-family:Consolas,monospace;font-size:15px;font-weight:700;color:var(--green);letter-spacing:1.4px;margin-bottom:16px;">
+        FAIR READER COMPARISON — IDENTICAL PARAM2-1.4B + GRAPH + 2-PAGE BUDGET
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;">
+        <div><div style="font-size:18px;color:var(--muted);">PyMuPDF (digital)</div><div style="font-family:Georgia,serif;font-size:38px;font-weight:700;color:var(--green);">+3.8 pp</div><div style="font-size:15px;color:var(--muted);">65.4% → 69.2%</div></div>
+        <div><div style="font-size:18px;color:var(--muted);">Tesseract OCR</div><div style="font-family:Georgia,serif;font-size:38px;font-weight:700;color:var(--green);">+3.8 pp</div><div style="font-size:15px;color:var(--muted);">59.6% → 63.5%</div></div>
+        <div><div style="font-size:18px;color:var(--muted);">Patram 1.5–7B</div><div style="font-family:Georgia,serif;font-size:38px;font-weight:700;color:var(--terra);">+5.8 pp</div><div style="font-size:15px;color:var(--muted);">57.7% → 63.5%</div></div>
+        <div><div style="font-size:18px;color:var(--muted);">Param2 512d vector</div><div style="font-family:Georgia,serif;font-size:38px;font-weight:700;color:var(--ink);">−75%</div><div style="font-size:15px;color:var(--muted);">Same 63.5% AllEv@2</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SCENE 7: UNSEEN V4 + LIMITS ================= -->
+  <section class="scene" id="s7_unseen">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;">
+      <div>
+        <div class="eyebrow">Unseen Domain Test · V4 GPU Complete · 1,107.5s on T4 × 2</div>
+        <h2 class="serif" style="font-size:48px;">ISRO brochures — rasterized with no text layer.</h2>
+      </div>
+      <span class="badge b-ok">84 Answer Rows · 0 Errors</span>
+    </div>
+
+    <div style="display:grid;grid-template-columns:560px 1fr;gap:42px;margin-top:34px;align-items:center;">
+      <div style="position:relative;height:440px;">
+        <div class="pdf-frame" id="s7-aditya" style="position:absolute;left:0;top:16px;width:305px;height:345px;transform:rotate(-5deg);">
+          <div class="pdf-label">aditya_l1.pdf · p2</div>
+          <img src="../dist/video_v2/assets/aditya_p2.jpg" alt="Aditya L1" />
+        </div>
+        <div class="pdf-frame" id="s7-ch3" style="position:absolute;left:220px;top:46px;width:305px;height:345px;transform:rotate(4deg);border-color:var(--green);">
+          <div class="pdf-label" style="background:var(--green);">chandrayaan3.pdf · p8</div>
+          <img src="../dist/video_v2/assets/chandrayaan_p8.jpg" alt="Chandrayaan 3" />
+        </div>
+      </div>
+
+      <div class="card" style="padding:32px 36px;">
+        <div style="font-family:Consolas,monospace;font-size:14px;color:var(--muted);letter-spacing:1.2px;margin-bottom:20px;">
+          120-DPI RASTERIZED STRESS TEST · 20 PAGES · 12 ANSWERABLE · 2 UNANSWERABLE
+        </div>
+        <div id="chart-v4"></div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px;padding-top:22px;border-top:1.5px solid var(--line);" id="s7-stats">
+          <div><div style="font-size:15px;color:var(--muted);">Patram Exact Match</div><div style="font-family:Georgia,serif;font-size:48px;font-weight:700;color:var(--green);">91.7%</div><div style="font-size:15px;color:var(--muted);">11 / 12 exact</div></div>
+          <div><div style="font-size:15px;color:var(--muted);">Abstention F1</div><div style="font-family:Georgia,serif;font-size:48px;font-weight:700;color:var(--green);">1.000</div><div style="font-size:15px;color:var(--muted);">2 / 2 controls</div></div>
+          <div><div style="font-size:15px;color:var(--muted);">Citation Errors</div><div style="font-family:Georgia,serif;font-size:48px;font-weight:700;color:var(--terra);">0</div><div style="font-size:15px;color:var(--muted);">84 / 84 valid</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" id="s7-limits" style="margin-top:34px;padding:24px 32px;background:var(--terra-soft);border-left:7px solid var(--terra);">
+      <div style="font-family:Consolas,monospace;font-size:14px;font-weight:700;color:var(--terra);letter-spacing:1.4px;margin-bottom:10px;">
+        HONEST LIMITATIONS — DISCLOSED TRANSPARENTLY
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;font-size:17px;color:var(--ink);line-height:1.35;">
+        <div><b>ISRO-12 arithmetic:</b> Predicted 4,835.7 kg vs 5,375.7 kg gold across 2 docs.</div>
+        <div><b>Header inheritance:</b> V3 = 0 pages (CPU V4 fix recovers 2 continuations).</div>
+        <div><b>MMLongBench EM:</b> 0/11 strict (titles, charts, 5-pg query &gt; k=2).</div>
+        <div><b>Scope:</b> 6 overlapping split pages; rasters are synthetic, not archival scans.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SCENE 8: LIVE STUDIO & CLOSE ================= -->
+  <section class="scene" id="s8_close">
+    <div style="display:grid;grid-template-columns:1.18fr 0.82fr;gap:48px;height:100%;align-items:center;">
+      <div class="card" style="padding:16px;background:#e8ece3;">
+        <div style="display:flex;align-items:center;gap:8px;padding:4px 8px 12px 8px;">
+          <span style="width:12px;height:12px;border-radius:50%;background:#c9735b;"></span>
+          <span style="width:12px;height:12px;border-radius:50%;background:#d8b36a;"></span>
+          <span style="width:12px;height:12px;border-radius:50%;background:#6b9075;"></span>
+          <span style="margin-left:12px;font-family:Consolas,monospace;font-size:14px;color:var(--muted);">anand060218.github.io/LinkPatram</span>
+        </div>
+        <div style="overflow:hidden;border-radius:8px;height:640px;border:1.5px solid var(--line);">
+          <img id="s8-shot" src="../dist/video_v2/assets/live_demo.jpg" style="width:100%;height:100%;object-fit:cover;object-position:top center;transform-origin:center center;" alt="Live Evidence Demo" />
+        </div>
+      </div>
+
+      <div>
+        <div class="eyebrow">Reproducible &amp; Open Source</div>
+        <h1 class="serif" style="font-size:74px;">LinkPatram</h1>
+        <p class="sub" style="margin-top:12px;font-size:25px;">Connect the pages. Recover the context. Verify the answer.</p>
+
+        <div class="card" style="margin-top:34px;padding:24px 28px;background:#1c2d25;color:#eef2ea;font-family:Consolas,monospace;font-size:21px;line-height:1.65;">
+          <div style="color:#8da696;"># Recompute all archived metrics locally</div>
+          <div><span style="color:#e7c2ae;">$</span> <span id="s8-cmd"></span></div>
+          <div id="s8-out" style="color:#9ad5a8;margin-top:8px;opacity:0;">✓ 23 passed · V3 &amp; V4 audits: 0 mismatches</div>
+        </div>
+
+        <div style="margin-top:32px;display:flex;flex-direction:column;gap:12px;font-size:20px;">
+          <div><b style="color:var(--green);">GitHub:</b> <span style="font-family:Consolas,monospace;color:var(--ink);">github.com/ANAND060218/LinkPatram</span></div>
+          <div><b style="color:var(--green);">Interactive Demo:</b> <span style="font-family:Consolas,monospace;color:var(--ink);">anand060218.github.io/LinkPatram</span></div>
+          <div style="color:var(--muted);font-size:17px;margin-top:6px;">Built with BharatGen <b>Patram 1.5–7B</b> &amp; <b>Param2-Embedding-1.4B</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-bar">
+    <span id="foot-left">ANAND V · LINKPATRAM · BHARATGEN PATRAM INNOVISION</span>
+    <span id="foot-time">00:00 / 02:30</span>
+  </footer>
+</div>
+
+<script>
+const clamp = (x, a=0, b=1) => Math.max(a, Math.min(b, x));
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const easeInOut = t => { t = clamp(t); return t < 0.5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2; };
+const easeBack = t => { t = clamp(t); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); };
+
+const CHAPTER_NAMES = {
+  s1_hook: ["01", "THE MISSING-CONTEXT PROBLEM"],
+  s2_arch: ["02", "PIPELINE & SCALE"],
+  s3_rbi: ["03", "REAL CASE · RBI ANNEX I"],
+  s4_tamil: ["04", "TAMIL OVER ENGLISH PDF"],
+  s5_fix: ["05", "V2 → V3 CITATION REPAIR"],
+  s6_metrics: ["06", "AUDITED METRICS (K=2)"],
+  s7_unseen: ["07", "UNSEEN ISRO V4 & LIMITS"],
+  s8_close: ["08", "EVIDENCE STUDIO & REPRO"],
+};
+
+// Build static filler strip inside Scene 1
+(function initStrip() {
+  const g = document.getElementById("s1-strip");
+  for (let i = 0; i < 16; i++) {
+    const x = 44 + i * 42;
+    if ((i >= 0 && i <= 3) || (i >= 4 && i <= 6) || i >= 12) continue;
+    const r = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+    r.setAttribute("x", x); r.setAttribute("y", 232); r.setAttribute("width", 30); r.setAttribute("height", 92);
+    r.setAttribute("rx", 4); r.setAttribute("fill", "#e3e6de"); r.setAttribute("stroke", "#d2d7cc");
+    g.appendChild(r);
+  }
+})();
+
+function drawBarList(containerId, items, p) {
+  const el = document.getElementById(containerId);
+  el.innerHTML = items.map((it, idx) => {
+    const local = easeOut((p - idx * 0.10) / 0.52);
+    const val = (it.val * local);
+    return `
+      <div style="margin-bottom:20px;">
+        <div style="display:flex;justify-content:space-between;font-size:17px;margin-bottom:6px;">
+          <span style="font-family:Consolas,monospace;font-weight:${it.hl?700:500};color:${it.hl?'#1b2d25':'#5a6a61'};">${it.label}</span>
+          <span style="font-family:Consolas,monospace;font-weight:700;color:${it.color};">${val.toFixed(1)}% <span style="font-weight:400;color:#5a6a61;font-size:14px;">${it.sub||''}</span></span>
+        </div>
+        <div style="height:24px;background:#e4e8e0;border-radius:6px;overflow:hidden;">
+          <div style="height:100%;width:${val}%;background:${it.color};border-radius:6px;"></div>
+        </div>
+      </div>`;
+  }).join("");
+}
+
+function setPathDraw(id, p) {
+  const el = document.getElementById(id);
+  const len = el.getTotalLength();
+  el.style.strokeDasharray = len;
+  el.style.strokeDashoffset = len * (1 - clamp(p));
+}
+
+function fmtMMSS(s) {
+  const m = Math.floor(s / 60), sec = Math.floor(s % 60);
+  return `${String(m).padStart(2,"0")}:${String(sec).padStart(2,"0")}`;
+}
+
+window.TIMELINE = null;
+window.setTimeline = function(tl) { window.TIMELINE = tl; };
+
+window.renderAt = function(t) {
+  const tl = window.TIMELINE;
+  const total = tl.total_dur;
+  document.getElementById("progress-fill").style.width = `${clamp(t / total) * 100}%`;
+  document.getElementById("foot-time").textContent = `${fmtMMSS(t)} / ${fmtMMSS(total)}`;
+
+  // Gentle grid parallax
+  document.getElementById("grid-bg").style.transform = `translate(${-t * 4 % 64}px, ${-t * 2 % 64}px)`;
+
+  for (const sc of tl.scenes) {
+    const el = document.getElementById(sc.id);
+    const fadeIn = easeOut((t - sc.start) / 0.45);
+    const fadeOut = 1 - easeOut((t - (sc.end - 0.35)) / 0.35);
+    const active = t >= sc.start && t <= sc.end + 0.01;
+    const vis = active ? Math.min(fadeIn, fadeOut) : 0;
+    el.style.opacity = vis;
+    el.style.transform = `translateY(${(1 - fadeIn) * 20}px)`;
+    if (!active) continue;
+
+    const [num, name] = CHAPTER_NAMES[sc.id];
+    document.getElementById("chapter-pill").innerHTML = `<b>${num}</b>${name}`;
+    const lt = t - sc.start;
+    const u = clamp(lt / sc.dur);
+
+    if (sc.id === "s1_hook") {
+      ["s1-l1","s1-l2","s1-l3"].forEach((id, i) => {
+        const p = easeOut((u - 0.02 - i * 0.06) / 0.12);
+        const n = document.getElementById(id);
+        n.style.opacity = p; n.style.transform = `translateY(${(1 - p) * 26}px)`;
+      });
+      document.getElementById("s1-sub").style.opacity = easeOut((u - 0.18) / 0.14);
+      document.getElementById("s1-tags").style.opacity = easeOut((u - 0.25) / 0.14);
+      const badP = easeOut((u - 0.34) / 0.14);
+      document.getElementById("s1-arc-bad").style.opacity = badP;
+      document.getElementById("s1-lbl-bad").style.opacity = easeOut((u - 0.42) / 0.10);
+      document.getElementById("s1-p13").style.opacity = badP;
+      const goodP = easeInOut((u - 0.56) / 0.20);
+      setPathDraw("s1-arc-good", goodP);
+      document.getElementById("s1-lbl-good").style.opacity = easeOut((u - 0.68) / 0.10);
+      const s = 1 + 0.06 * easeBack((u - 0.72) / 0.10) * (u > 0.72 ? 1 : 0);
+      document.getElementById("s1-p34").setAttribute("transform", `translate(${556 - (s-1)*64},${190 - (s-1)*86}) scale(${s})`);
+      document.getElementById("s1-foot").style.opacity = easeOut((u - 0.74) / 0.12);
+    }
+
+    if (sc.id === "s2_arch") {
+      ["s2-c0","s2-c1","s2-c2","s2-c3"].forEach((id, i) => {
+        const p = easeBack((u - 0.05 - i * 0.11) / 0.10);
+        const n = document.getElementById(id);
+        n.style.opacity = clamp(p); n.style.transform = `translateY(${(1 - p) * 30}px)`;
+      });
+      setPathDraw("s2-l1", (u - 0.14) / 0.06);
+      setPathDraw("s2-l2", (u - 0.25) / 0.06);
+      setPathDraw("s2-l3", (u - 0.36) / 0.06);
+      const pulseX = 120 + ((lt * 320) % 1540);
+      document.getElementById("s2-pulse").setAttribute("cx", pulseX);
+      const kp = easeOut((u - 0.56) / 0.24);
+      document.getElementById("s2-kpis").style.opacity = easeOut((u - 0.52) / 0.08);
+      document.getElementById("k-pdfs").textContent = Math.round(13 * kp);
+      document.getElementById("k-pages").textContent = Math.round(185 * kp);
+      document.getElementById("k-qs").textContent = Math.round(93 * kp);
+      document.getElementById("k-runs").textContent = Math.round(4 * kp);
+      document.getElementById("k-rows").textContent = Math.round(558 * kp);
+    }
+
+    if (sc.id === "s3_rbi") {
+      const swap = easeInOut((u - 0.50) / 0.09);
+      document.getElementById("s3-p6").style.opacity = 1 - swap;
+      document.getElementById("s3-p6").style.transform = `translateX(${-swap * 40}px) scale(${1 - swap * 0.04})`;
+      document.getElementById("s3-p12").style.opacity = swap;
+      document.getElementById("s3-p12").style.transform = `translateX(${(1 - swap) * 40}px) scale(${0.96 + swap * 0.04})`;
+      setPathDraw("s3-arrow", (u - 0.44) / 0.08);
+      document.getElementById("s3-head").style.opacity = easeOut((u - 0.50) / 0.04);
+      document.getElementById("s3-jump-txt").style.opacity = easeOut((u - 0.44) / 0.07);
+      document.getElementById("s3-ans-flat").style.opacity = easeOut((u - 0.16) / 0.08);
+      document.getElementById("s3-ans-graph").style.opacity = easeOut((u - 0.62) / 0.08);
+      const b = document.getElementById("s3-mode-badge");
+      if (swap > 0.5) { b.className = "badge b-ok"; b.textContent = "hybrid_structural (LinkPatram)"; }
+      else { b.className = "badge b-bad"; b.textContent = "hybrid_flat (Standard RAG)"; }
+    }
+
+    if (sc.id === "s4_tamil") {
+      document.getElementById("s4-res-bad").style.opacity = easeOut((u - 0.15) / 0.08);
+      const jp = easeInOut((u - 0.45) / 0.14);
+      document.getElementById("s4-ruler").setAttribute("x2", 12 + 236 * jp);
+      document.getElementById("s4-p41").style.opacity = 1 - jp;
+      document.getElementById("s4-p34").style.opacity = jp;
+      document.getElementById("s4-res-ok").style.opacity = easeOut((u - 0.66) / 0.08);
+      const s = 1 + 0.06 * (u > 0.68 && u < 0.78 ? Math.sin((u - 0.68) * Math.PI / 0.10) : 0);
+      document.getElementById("s4-res-ok").style.transform = `scale(${s})`;
+    }
+
+    if (sc.id === "s5_fix") {
+      document.getElementById("s5-v2").style.opacity = easeOut((u - 0.04) / 0.08);
+      setPathDraw("s5-arr", (u - 0.36) / 0.08);
+      document.getElementById("s5-v3").style.opacity = easeOut((u - 0.40) / 0.08);
+      const ep = easeOut((u - 0.56) / 0.12);
+      document.getElementById("s5-err").textContent = Math.round(20 * (1 - ep));
+      const em = 30.8 + (63.5 - 30.8) * easeOut((u - 0.62) / 0.14);
+      document.getElementById("s5-em").textContent = `${em.toFixed(1)}%`;
+    }
+
+    if (sc.id === "s6_metrics") {
+      drawBarList("chart-overall", [
+        { label: "flat (BM25)", val: 36.5, sub: "(19/52)", color: "#a8b3a6" },
+        { label: "hybrid_flat", val: 57.7, sub: "(30/52)", color: "#6c8779" },
+        { label: "hybrid_struct.", val: 63.5, sub: "(33/52)", color: "#244b3c", hl: true },
+        { label: "adaptive", val: 69.2, sub: "(36/52)", color: "#ad5c37", hl: true },
+      ], clamp((u - 0.05) / 0.32));
+      drawBarList("chart-xr", [
+        { label: "flat (BM25)", val: 37.5, sub: "(6/16)", color: "#a8b3a6" },
+        { label: "hybrid_flat", val: 50.0, sub: "(8/16)", color: "#6c8779" },
+        { label: "hybrid_struct.", val: 68.8, sub: "(11/16)", color: "#244b3c", hl: true },
+        { label: "adaptive", val: 87.5, sub: "(14/16)", color: "#ad5c37", hl: true },
+      ], clamp((u - 0.32) / 0.24));
+      drawBarList("chart-ta", [
+        { label: "flat (BM25)", val: 15.4, sub: "(4/26)", color: "#a8b3a6" },
+        { label: "hybrid_flat", val: 50.0, sub: "(13/26)", color: "#6c8779" },
+        { label: "hybrid_struct.", val: 57.7, sub: "(15/26)", color: "#244b3c", hl: true },
+        { label: "adaptive (TA)", val: 73.1, sub: "(19/26)", color: "#ad5c37", hl: true },
+      ], clamp((u - 0.48) / 0.24));
+      const fp = easeOut((u - 0.70) / 0.10);
+      document.getElementById("s6-fair").style.opacity = fp;
+      document.getElementById("s6-fair").style.transform = `translateY(${(1-fp)*20}px)`;
+    }
+
+    if (sc.id === "s7_unseen") {
+      const fan = easeOut((u - 0.04) / 0.10);
+      document.getElementById("s7-aditya").style.transform = `rotate(${-5 * fan}deg) translateX(${(1-fan)*-30}px)`;
+      document.getElementById("s7-ch3").style.transform = `rotate(${4 * fan}deg) translateX(${(1-fan)*30}px)`;
+      drawBarList("chart-v4", [
+        { label: "PyMuPDF (raster)", val: 25.0, sub: "(3/12)", color: "#9e352b" },
+        { label: "Tesseract (raster)", val: 100.0, sub: "(12/12)", color: "#6c8779" },
+        { label: "Patram + Graph", val: 100.0, sub: "(12/12)", color: "#244b3c", hl: true },
+      ], clamp((u - 0.22) / 0.24));
+      document.getElementById("s7-stats").style.opacity = easeOut((u - 0.46) / 0.10);
+      document.getElementById("s7-limits").style.opacity = easeOut((u - 0.68) / 0.10);
+    }
+
+    if (sc.id === "s8_close") {
+      const z = 1.0 + 0.06 * easeInOut(u);
+      document.getElementById("s8-shot").style.transform = `scale(${z}) translateY(${-38 * easeInOut(u)}px)`;
+      const cmd = "python run_evaluation.py";
+      const chars = Math.floor(clamp((u - 0.24) / 0.18) * cmd.length);
+      document.getElementById("s8-cmd").textContent = cmd.slice(0, chars);
+      document.getElementById("s8-out").style.opacity = easeOut((u - 0.46) / 0.08);
+    }
+  }
+};
+</script>
+</body>
+</html>
