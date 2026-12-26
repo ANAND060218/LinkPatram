@@ -29,7 +29,17 @@ T4 x2, Internet, and existing HF_TOKEN. It runs 14 frozen English questions over
 The local CPU run is complete; GPU results are **pending**. Rasterized copies are
 synthetic stress tests, not archival scans. See [benchmark protocol](benchmarks/unseen_v4/README.md).
 
-For the exact remaining submission work, see [NEXT_STEPS.md](NEXT_STEPS.md).
+For the exact remaining submission work, see [NEXT_STEPS.md](NEXT_STEPS.md).  
+**Two-page technical report (PDF):** [LinkPatram_2Page_Report.pdf](LinkPatram_2Page_Report.pdf) (source: [report/LinkPatram_2Page_Report.html](report/LinkPatram_2Page_Report.html)).
+
+### Corpus & Evaluation Coverage (13 Full PDFs · 185 Pages · 93 Questions)
+
+| Benchmark | PDFs Included (page counts) | PDFs | Pages | Questions | Status |
+|---|---|---:|---:|---:|---|
+| **BharatCrossRef-v2** | `budget_speech_2025_26.pdf` (60), `receipt_budget_annex7_2026.pdf` (24), `rbi_msme_master_direction_2026.pdf` (15), `pmkisan_guidelines.pdf` (12), `key_to_budget_2026.pdf` (10), `budget_stat4a.pdf` (7), `budget_stat7.pdf` (2), `budget_stat2a.pdf` (1), `budget_stat2b.pdf` (1) | 9 | 132 | 60 (30 EN+TA pairs) | **V3 GPU Complete** (0 errors) |
+| **MMLongBench-Doc** | `05-03-18-political-release.pdf` (17), `0b85477387a9d0cc33fca0f4becaa0e5.pdf` (16) | 2 | 33 | 19 (11 answerable) | **V3 GPU Complete** (0 errors) |
+| **Unseen V4 (ISRO)** | `aditya_l1.pdf` (8), `chandrayaan3.pdf` (12) | 2 | 20 | 14 (12 answerable) | **CPU Complete** / GPU pending |
+| **Total** | — | **13** | **185** | **93** | — |
 
 A document's question context may live on page 7 or 12, while the required answer is buried in an annexure 22–26 pages later (page 33 or 34). LinkPatram parses pages with **Patram 1.5–7B**, embeds them with **Param2-Embedding-1.4B**, builds an explicit **same-document cross-reference graph**, and feeds the structurally paired page images back into Patram for grounded, citation-verified visual answering in **English and Tamil**.
 
