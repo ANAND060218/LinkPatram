@@ -4,6 +4,17 @@ from pathlib import Path
 import numpy as np
 from rank_bm25 import BM25Okapi
 from linkpatram import graph,tokens
+
+INDIC_RANGES = ((0x0900,0x097F),(0x0980,0x09FF),(0x0A00,0x0A7F),
+                (0x0A80,0x0AFF),(0x0B00,0x0B7F),(0x0B80,0x0BFF),
+                (0x0C00,0x0C7F),(0x0C80,0x0CFF),(0x0D00,0x0D7F),
+                (0x0D80,0x0DFF),(0x0600,0x06FF))
+
+def fusion_weight(question):
+    """Choose a retrieval weight from script alone, without claiming accuracy."""
+    if any(start <= ord(ch) <= end for ch in question for start,end in INDIC_RANGES):
+        return .2
+    return .75 if re.search(r'\d',question) else .5
 def identity(p):return (p["doc"],int(p["page"]))
 def enrich(pages):
     result=[]; previous=None; origin=None
@@ -63,7 +74,7 @@ def rank(pages,q,k=3,structured=True,vectors=None,qvector=None,dimensions=None,a
     ranks=[sorted(range(len(pages)),key=lambda i:(-lexical[i],i))]
     weight=.5
     if adaptive:
-        weight=.2 if re.search(r"[\u0900-\u097f\u0b80-\u0bff]",q) else .75 if re.search(r"\d",q) else .5
+        weight=fusion_weight(q)
     weights=[weight]
     if vectors is not None:
         matrix,owners=vectors

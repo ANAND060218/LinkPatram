@@ -16,6 +16,15 @@ The public walkthrough uses recorded predictions. The local Evidence Studio can
 inspect uploaded PDFs using CPU text extraction. Patram inference runs in the
 Kaggle notebook. The [published walkthrough](https://anand060218.github.io/LinkPatram/) runs recorded cases in the browser.
 
+## Language coverage
+
+The adaptive retriever now detects Devanagari, Bengali, Gurmukhi, Gujarati,
+Odia, Tamil, Telugu, Kannada, Malayalam, Sinhala and Arabic-script questions
+and gives semantic retrieval more weight. This is code-level routing support,
+not a measured accuracy claim. The saved GPU evaluation measures English and
+Tamil questions only. Other languages require labelled tests and GPU runs
+before a performance claim can be made.
+
 ## Verified addition prototype
 
 The current pipeline includes an optional addition step for two-document sum
