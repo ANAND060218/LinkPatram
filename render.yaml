@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: linkpatram-studio
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-ui.txt
+    startCommand: uvicorn ui_app:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
