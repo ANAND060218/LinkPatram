@@ -8,13 +8,16 @@
 ## Submission materials
 
 - [Two-page technical report](LinkPatram_2Page_Report.pdf)
-- [Narrated animated walkthrough (1080p)](docs/demo-walkthrough.mp4) · 2 minutes 57 seconds · neural male voiceover
-- [Live interactive evidence demo](https://anand060218.github.io/LinkPatram/) · recorded cases
+- [Narrated animated walkthrough (YouTube, 1080p)](https://youtu.be/Ns7fOR4rD6A) · 2 minutes 57 seconds · neural male voiceover ([local copy](docs/demo-walkthrough.mp4))
+- [Live Evidence Studio (Render)](https://linkpatram.onrender.com) · full 4-view sidebar UI + CPU PDF upload *(may take ~30–50s to wake on free tier)*
+- [Instant recorded walkthrough (GitHub Pages)](https://anand060218.github.io/LinkPatram/) · embedded PDF page images (no cold start)
 - [Audit V4 predictions](audit_v4.py) with `python audit_v4.py`
 
-The public walkthrough uses recorded predictions. The local Evidence Studio can
-inspect uploaded PDFs using CPU text extraction. Patram inference runs in the
-Kaggle notebook. The [published walkthrough](https://anand060218.github.io/LinkPatram/) runs recorded cases in the browser.
+The public walkthrough uses recorded predictions. The live Evidence Studio on
+[Render](https://linkpatram.onrender.com) (or locally via `python ui_app.py`)
+can inspect uploaded PDFs using CPU text extraction. Patram inference runs in the
+Kaggle notebook. The [GitHub Pages walkthrough](https://anand060218.github.io/LinkPatram/)
+serves recorded cases with embedded source-page images immediately in the browser.
 
 ## Language coverage
 
@@ -159,7 +162,7 @@ pip install -r requirements-ui.txt
 python ui_app.py
 ```
 
-Open `http://127.0.0.1:8000` to explore:
+Open `http://127.0.0.1:8000` (or the live deployment at https://linkpatram.onrender.com) to explore:
 - **Ask**: Recorded evaluation replay with English/Tamil queries, answers, explicit `SUPPORTED`/`NOT_FOUND` status, and validated physical page citations.
 - **Evidence**: Side-by-side rendered PDF page images with the resolved cross-reference graph link (`budget_speech_2025_26.pdf p12 → p34`, `rbi_msme_master_direction_2026.pdf p7 → p12`, etc.).
 - **Compare**: Fixed 2-page budget comparison (`hybrid_flat` vs `hybrid_structural` vs `adaptive`).
